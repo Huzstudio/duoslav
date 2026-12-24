@@ -5,7 +5,7 @@
 - Scope covers `duoslav.com`, `duoslav.ru`, and their existing `www` redirects. The separate `test` environment remains on its current host.
 - The active `lingo-platform` release uses PostgreSQL 17 and separate worker processes. Preserve its installed images, runtime settings, data volumes, current media manifests, and provider configuration for the host move.
 - A PostgreSQL custom-format backup from the live database passed checksum verification and restored 51 public tables in an isolated PostgreSQL instance using the live database image. Take a fresh backup after write traffic and workers are quiesced for the final cutover.
-- The destination has 4 GB of RAM and had about 870 MB available during the audit. Duoslav's live containers used about 600 MB at idle. A capacity change is awaiting approval before the live stack is started on the destination. The existing DNS credential could not enumerate either Duoslav zone. Confirm DNS access before cutover.
+- The destination has 4 GB of RAM and had about 870 MB available during the audit. Duoslav's live containers used about 600 MB at idle. The owner declined the capacity change and elected to keep Duoslav on the current host. The owner confirmed access to both Duoslav DNS zones for a future migration. The existing migration credential could not enumerate those zones.
 - Production routes and data remain on the current server. Verify both live domains and their provider callbacks on the destination before changing DNS, then confirm the test routes still use the original host.
 
 ## Repository consolidation
