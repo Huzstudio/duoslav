@@ -108,9 +108,12 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         return Ok(());
     }
     // Warm local language resources before readiness can accept learner requests.
-    duoslav_api::writing_feedback::evaluate("This is a short warm-up sentence.".into(), "tr".into())
-        .await
-        .map_err(|_| std::io::Error::other("local writing engine unavailable"))?;
+    duoslav_api::writing_feedback::evaluate(
+        "This is a short warm-up sentence.".into(),
+        "tr".into(),
+    )
+    .await
+    .map_err(|_| std::io::Error::other("local writing engine unavailable"))?;
     let listener = tokio::net::TcpListener::bind(
         std::env::var("BIND_ADDR").unwrap_or_else(|_| "127.0.0.1:8080".into()),
     )

@@ -335,7 +335,8 @@ mod transport_tests {
     #[tokio::test]
     async fn only_catalogued_bytes_are_public_cacheable_and_range_safe() {
         use sha2::{Digest, Sha256};
-        let root = std::env::temp_dir().join(format!("duoslav-ready-test-{}", uuid::Uuid::new_v4()));
+        let root =
+            std::env::temp_dir().join(format!("duoslav-ready-test-{}", uuid::Uuid::new_v4()));
         std::fs::create_dir(&root).unwrap();
         let data = vec![21u8; 128];
         let sha = hex::encode(Sha256::digest(&data));

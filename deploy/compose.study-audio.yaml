@@ -3,6 +3,6 @@
 services:
   backend:
     environment:
-      STUDY_AUDIO_DIR: /opt/lingo/study-audio
+      STUDY_AUDIO_DIR: /opt/duoslav/study-audio
     volumes:
-      - ${STUDY_AUDIO_HOST_DIR:?Set an absolute path to a complete study audio pack}:/opt/lingo/study-audio:ro
+      - ${STUDY_AUDIO_HOST_DIR:?Set an absolute path to a complete study audio pack}:/opt/duoslav/study-audio:ro

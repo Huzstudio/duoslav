@@ -4,12 +4,12 @@ use axum::{
     body::Body,
     http::{Request, StatusCode},
 };
-use http_body_util::BodyExt;
 use duoslav_api::{
     app,
     config::{Config, TEST_SECRETS},
     state,
 };
+use http_body_util::BodyExt;
 use serde_json::{Value, json};
 use sqlx::postgres::{PgConnectOptions, PgPoolOptions};
 use std::str::FromStr;
@@ -136,7 +136,11 @@ async fn official_keys_enable_api_registration_login_without_auth_seeding() {
     assert_ne!(hash, "a-real-test-password");
     let jobs:i64=sqlx::query_scalar("SELECT count(*) FROM email_jobs WHERE status='pending' AND attempts=0 AND provider_id IS NULL").fetch_one(&pool).await.unwrap();
     assert_eq!(jobs, 1);
-    assert!(!duoslav_api::email::deliver_one(&success_state).await.unwrap());
+    assert!(
+        !duoslav_api::email::deliver_one(&success_state)
+            .await
+            .unwrap()
+    );
     let mut wrong = credentials.clone();
     wrong["password"] = json!("the-wrong-password");
     assert_eq!(
@@ -197,8 +201,12 @@ async fn official_keys_enable_api_registration_login_without_auth_seeding() {
         .unwrap();
     assert_eq!(me.status(), StatusCode::OK);
     duoslav_api::content::import(&pool).await.unwrap();
-    duoslav_api::test_fixture::seed(&success_state).await.unwrap();
-    duoslav_api::test_fixture::seed(&success_state).await.unwrap();
+    duoslav_api::test_fixture::seed(&success_state)
+        .await
+        .unwrap();
+    duoslav_api::test_fixture::seed(&success_state)
+        .await
+        .unwrap();
     let get = |uri: &str| {
         Request::builder()
             .uri(uri)

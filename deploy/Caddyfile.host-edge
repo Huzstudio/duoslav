@@ -1,4 +1,4 @@
-# Existing host edge owns public ports. Keep HTTPS to the isolated Lingo gateway too.
+# Existing host edge owns public ports. Keep HTTPS to the isolated Duoslav gateway too.
 {$DOMAIN} {
 	tls internal
 	encode zstd gzip

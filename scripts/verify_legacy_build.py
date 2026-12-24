@@ -11,7 +11,7 @@ SOURCE = ROOT / ".assets/lingo-legacy"
 
 
 def main():
-    with tempfile.TemporaryDirectory(prefix="lingo-source-parity-") as name:
+    with tempfile.TemporaryDirectory(prefix="duoslav-source-parity-") as name:
         target = pathlib.Path(name)
         for folder in ["scripts", "content/ru", "src/data/units"]:
             (target / folder).mkdir(parents=True, exist_ok=True)
