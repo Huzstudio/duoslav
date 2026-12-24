@@ -7,7 +7,7 @@ Duoslav is an English-learning application for Turkish and Russian speakers. The
 | Path | Responsibility |
 | --- | --- |
 | [`frontend/`](./frontend) | Next.js web app and browser tests |
-| [`backend/`](./backend) | Rust API, PostgreSQL migrations, and reviewed curriculum inputs |
+| [`backend/`](./backend) | Rust API, PostgreSQL migrations, and curriculum inputs |
 | [`contracts/`](./contracts) | Shared OpenAPI contract consumed by the frontend |
 | [`deploy/`](./deploy) | Compose overrides and operational templates |
 | [`docs/`](./docs) | Architecture, release checks, and handoff notes |

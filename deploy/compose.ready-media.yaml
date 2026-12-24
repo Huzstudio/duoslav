@@ -14,7 +14,7 @@ services:
     environment:
       APP_ENV: ${APP_ENV:-production}
       APP_BASE_URL: ${APP_BASE_URL:?Production origin required}
-      DATABASE_URL: postgres://${POSTGRES_USER:-lingo}:${POSTGRES_PASSWORD:?Database password required}@db:5432/${POSTGRES_DB:-lingo}
+      DATABASE_URL: postgres://${POSTGRES_USER:-duoslav}:${POSTGRES_PASSWORD:?Database password required}@db:5432/${POSTGRES_DB:-duoslav}
       WHISPER_MODEL: /opt/duoslav/speech-models/ggml-base.en-q5_1.bin
       RUST_LOG: info
       TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:?Production configuration required}
