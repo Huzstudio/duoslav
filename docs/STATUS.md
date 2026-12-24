@@ -9,6 +9,14 @@
 - Both public sites and their read-only API readiness endpoints responded with HTTP 200 before the move. This source-only change has no deployment step. The exact installed revisions and production resource identities must be confirmed separately before any scheduled cutover.
 - Local evidence: frontend lint, TypeScript and 62 unit tests passed. The Compose templates rendered, shell syntax checks passed, the OpenAPI validator checked 75 operations, and the expansion fixture check passed. Additional build and isolated database results are recorded separately as they complete.
 
+### Consolidation verification
+
+- The new repository's `main` branch contains both the frontend and backend. Its GitHub Actions jobs only verify source and disposable services.
+- After the push, `duoslav.ru` and `duoslav.com` still returned HTTP 200 for the home page and API readiness endpoint. They retained the same CSS bundle as before the push and rendered Russian and Turkish respectively. No hosting, DNS, database or deployment changes were made.
+- The original Next.js 16.4.3 production build reported a security advisory. The new source pins Next.js 16.5.3 and the matching ESLint configuration. This update has not been applied on the live server.
+- The frontend workflow passed API type generation, lint, TypeScript, 62 tests and a Linux production build on Next.js 16.5.3. Component tests clear local storage after each case to isolate persisted choices.
+- The native Rust formatter check passed on GitHub Actions. Known Clippy warnings in the imported backend are reported without preventing the integration checks. Backend integration verification uses disposable PostgreSQL.
+
 ### Earlier upstream evidence
 
 The status entries below describe the original Lingo workstreams and previous deployments. Their revision and server references are historical.
