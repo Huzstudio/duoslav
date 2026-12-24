@@ -1,0 +1,2402 @@
+[
+  {
+    "slug": "qualified-claims",
+    "title": [
+      "İddiaları kanıt düzeyine göre sınırlama",
+      "Ограничение утверждений силой данных"
+    ],
+    "outcome": [
+      "Bir iddiayı gereksiz kesinlik veya belirsizlik yaratmadan niteleyebilirim.",
+      "Могу квалифицировать тезис без лишней категоричности или размытости."
+    ],
+    "rule": [
+      "Hedging iddianın kanıtla uyumunu kurar: may, appears to, is consistent with. Her cümleyi belirsizleştirmek amaç değildir. Ölçülen bulgu doğrudan verilebilir; açıklama ve genelleme ayrıca sınırlanır. Correlation ile cause ayrımı korunmalıdır.",
+      "Hedging согласует тезис с данными: may, appears to, is consistent with. Цель не в размытости каждого предложения. Измеренный результат можно сообщить прямо, ограничив объяснение и обобщение. Сохраняйте различие связи и причины."
+    ],
+    "form": "appears to / may reflect / is consistent with",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The pattern may reflect differences in recruitment.",
+        "Örüntü katılımcı seçimi farklarını yansıtıyor olabilir.",
+        "Картина может отражать различия в наборе участников."
+      ],
+      [
+        "The result is consistent with, but does not prove, that explanation.",
+        "Sonuç bu açıklamayla uyumlu ama onu kanıtlamıyor.",
+        "Результат согласуется с объяснением, но не доказывает его."
+      ],
+      [
+        "The report records twelve interviews.",
+        "Rapor on iki görüşme kaydediyor.",
+        "Отчёт фиксирует двенадцать интервью."
+      ]
+    ],
+    "reading": "A fictional evaluation compares attendance before and after a community centre introduced evening workshops. Attendance increased, and several interviewees described the later time as convenient. The evaluation notes, however, that the centre also reduced fees and advertised through a new partner. An initial draft claims that evening scheduling transformed participation across the district. The editor narrows this to the observed centre and period, reports the numerical change directly, and treats the explanation cautiously. Later scheduling may have contributed, but the evidence cannot isolate its effect from price or publicity. The revision is not weaker simply because it avoids a sweeping claim: it distinguishes what was measured, what participants reported and what the authors inferred. It also identifies the comparison needed to examine the proposed explanation more rigorously.",
+    "dialogue": [
+      "Author: Can we say the timetable caused the increase?",
+      "Editor: We can report the increase, but several conditions changed.",
+      "Author: Would may have contributed be more accurate?",
+      "Editor: Yes, provided we also state the competing explanations."
+    ],
+    "vocab": [
+      [
+        "qualify",
+        "sınırlandırarak ifade etmek",
+        "оговаривать",
+        "Qualify the claim to match the evidence."
+      ],
+      [
+        "isolate",
+        "ayrıştırmak",
+        "выделять",
+        "The design cannot isolate one effect."
+      ],
+      [
+        "inference",
+        "çıkarım",
+        "умозаключение",
+        "Separate observation from inference."
+      ],
+      [
+        "sweeping",
+        "aşırı genelleyici",
+        "широкий и безоговорочный",
+        "Avoid a sweeping claim about the whole district."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Düzeltmenin temel katkısı ne?",
+          "Каков главный результат правки?"
+        ],
+        [
+          "Separating measurement, reports and inference"
+        ],
+        [
+          "Üç bilgi türü ayrı güven düzeyi taşır.",
+          "Три типа сведений имеют разный статус."
+        ],
+        [
+          "Separating measurement, reports and inference",
+          "Making every sentence uncertain",
+          "Removing the measured increase"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hangi açıklama dışlanamıyor?",
+          "Какое объяснение нельзя исключить?"
+        ],
+        [
+          "Lower fees and new publicity"
+        ],
+        [
+          "Birden fazla koşul aynı anda değişmiş.",
+          "Несколько условий изменились одновременно."
+        ],
+        [
+          "Lower fees and new publicity",
+          "The centre never opened",
+          "No one attended any session"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The pattern may ___ recruitment differences. (reflect)",
+          "Дополните: The pattern may ___ recruitment differences. (reflect)"
+        ],
+        [
+          "reflect"
+        ],
+        [
+          "Modal ardından yalın fiil; may olasılık bildirir.",
+          "После modal исходная форма; may выражает возможность."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The result is consistent ___ this explanation.",
+          "Дополните: The result is consistent ___ this explanation."
+        ],
+        [
+          "with"
+        ],
+        [
+          "Consistent with kalıp birlikteliğidir.",
+          "Устойчивое сочетание: consistent with."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The result proves the policy transformed the district.",
+      "The result suggests a possible contribution at this centre.",
+      "Kapsamı ölçümün dışına taşırma.",
+      "Не расширяйте вывод за пределы измерений."
+    ],
+    "writing": [
+      {
+        "tr": "180–220 sözcüklük değerlendirme paragrafı yaz: gözlem, olası mekanizma, iki alternatif açıklama ve sonraki araştırma.",
+        "ru": "Напишите 180–220 слов: наблюдение, возможный механизм, два альтернативных объяснения и дальнейшая проверка.",
+        "model": "Attendance increased during the trial. Later sessions may have helped, but lower fees and wider advertising also changed. A comparison holding those conditions stable would help distinguish their contributions.",
+        "feedback_tr": "Model yapı örneğidir. İddiayı ne fazla güçlü ne de gereksiz belirsiz kur; tüm kanıt türlerini tam metinde ayır.",
+        "feedback_ru": "Модель показывает структуру. В полном тексте различайте данные, объяснение и степень уверенности."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A fictional evaluation compares attendance before and after a community centre introduced evening workshops. Attendance increased, and several interviewees described the later time as convenient. The evaluation notes, however, that the centre also reduced fees and advertised through a new partner. An initial draft claims that evening scheduling transformed participation across the district. The editor narrows this to the observed centre and period, reports the numerical change directly, and treats the explanation cautiously. Later scheduling may have contributed, but the evidence cannot isolate its effect from price or publicity. The revision is not weaker simply because it avoids a sweeping claim: it distinguishes what was measured, what participants reported and what the authors inferred. It also identifies the comparison needed to examine the proposed explanation more rigorously.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "negative-inversion",
+    "title": [
+      "Olumsuz zarflarla vurgu",
+      "Инверсия после отрицательных наречий"
+    ],
+    "outcome": [
+      "Resmî bir anlatıda vurgu için doğru inversion kullanabilirim.",
+      "Могу корректно использовать инверсию для акцента в формальном тексте."
+    ],
+    "rule": [
+      "Never/rarely/not until gibi olumsuz veya sınırlayıcı ifadeler başa geldiğinde uygun yardımcı fiil öznenin önüne geçer. Present/past simple için do/does/did desteği gerekir. Not until yan cümlesinde değil ana cümlede inversion olur.",
+      "При начальных never/rarely/not until вспомогательный глагол предшествует подлежащему. В present/past simple нужен do/does/did. С not until инверсия происходит в главной, не придаточной части."
+    ],
+    "form": "Rarely have we … / Not until … did we …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Rarely have we received such detailed feedback.",
+        "Nadiren bu kadar ayrıntılı geri bildirim aldık.",
+        "Редко мы получали столь подробный отзыв."
+      ],
+      [
+        "Not until the review ended did we understand the pattern.",
+        "İnceleme bitene kadar örüntüyü anlamadık.",
+        "Лишь после завершения обзора мы поняли закономерность."
+      ],
+      [
+        "Under no circumstances should private records be shared.",
+        "Hiçbir koşulda özel kayıtlar paylaşılmamalı.",
+        "Ни при каких обстоятельствах нельзя передавать личные записи."
+      ]
+    ],
+    "reading": "A fictional archive publishes a review of how access requests were handled. The writer wants to emphasise that the team understood a recurring delay only after comparing several months of records. She drafts, 'Not until the comparison was complete did the pattern become clear.' A colleague asks whether the same inversion belongs inside the until-clause. The editor explains that the ordinary order remains there; the main clause carries the inversion. They also consider whether the emphatic opening is needed in every paragraph. They retain it for the turning point but use ordinary statements elsewhere. The result highlights the important change without turning the report into a sequence of elaborate constructions that distract from the evidence or make a routine administrative point sound dramatic.",
+    "dialogue": [
+      "Writer: Not until was the comparison complete, we understood it?",
+      "Editor: Keep ordinary order after until.",
+      "Writer: Not until the comparison was complete did we understand it.",
+      "Editor: Exactly. Use the emphasis where it serves the argument."
+    ],
+    "vocab": [
+      [
+        "recurring",
+        "tekrarlayan",
+        "повторяющийся",
+        "They noticed a recurring delay."
+      ],
+      [
+        "turning point",
+        "dönüm noktası",
+        "поворотный момент",
+        "This finding was the turning point."
+      ],
+      [
+        "emphatic",
+        "vurgulu",
+        "эмфатический",
+        "The opening is deliberately emphatic."
+      ],
+      [
+        "elaborate",
+        "fazla karmaşık",
+        "сложный",
+        "Avoid an unnecessarily elaborate construction."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Inversion hangi bölümde?",
+          "Где происходит инверсия?"
+        ],
+        [
+          "The main clause after the until-clause"
+        ],
+        [
+          "Not until … did we biçiminde ana cümlede.",
+          "В конструкции Not until … did we — в главной части."
+        ],
+        [
+          "The main clause after the until-clause",
+          "Inside every clause",
+          "Only in the noun phrase"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Neden her paragrafta kullanılmıyor?",
+          "Почему приём не используют в каждом абзаце?"
+        ],
+        [
+          "Excessive emphasis can distract from the argument"
+        ],
+        [
+          "Biçim iletişim amacına hizmet etmeli.",
+          "Форма должна служить цели высказывания."
+        ],
+        [
+          "Excessive emphasis can distract from the argument",
+          "It is always ungrammatical",
+          "It removes all evidence"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Rarely ___ we received such detailed feedback.",
+          "Дополните: Rarely ___ we received such detailed feedback."
+        ],
+        [
+          "have"
+        ],
+        [
+          "Present perfect yardımcı fiili öne geçer.",
+          "Вспомогательный present perfect переносится вперёд."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Not until Friday ___ we notice the error.",
+          "Дополните: Not until Friday ___ we notice the error."
+        ],
+        [
+          "did"
+        ],
+        [
+          "Past simple inversion için did desteği.",
+          "Для инверсии past simple нужен did."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Not until did the review end we understood.",
+      "Not until the review ended did we understand.",
+      "Inversion yerini ana cümlede tut.",
+      "Сохраните инверсию в главной части."
+    ],
+    "writing": [
+      {
+        "tr": "Bir inceleme raporunun dönüm noktasını 150–180 sözcükle anlat. Bir olumsuz inversion kullan, kalanını sade tut.",
+        "ru": "Опишите переломный момент обзора в 150–180 словах. Используйте одну отрицательную инверсию, остальное изложите прямо.",
+        "model": "Not until the team compared the records did the repeated delay become clear. Earlier examples had looked unrelated. The comparison changed what they investigated next.",
+        "feedback_tr": "Vurgu sadece yapısal gösteri değil, önemli bilgiye odak sağlamalı.",
+        "feedback_ru": "Инверсия должна выделять важную информацию, а не демонстрировать сложность."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A fictional archive publishes a review of how access requests were handled. The writer wants to emphasise that the team understood a recurring delay only after comparing several months of records. She drafts, 'Not until the comparison was complete did the pattern become clear.' A colleague asks whether the same inversion belongs inside the until-clause. The editor explains that the ordinary order remains there; the main clause carries the inversion. They also consider whether the emphatic opening is needed in every paragraph. They retain it for the turning point but use ordinary statements elsewhere. The result highlights the important change without turning the report into a sequence of elaborate constructions that distract from the evidence or make a routine administrative point sound dramatic.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "conditional-inversion",
+    "title": [
+      "Resmî koşullarda inversion",
+      "Инверсия в формальных условиях"
+    ],
+    "outcome": [
+      "Had, were ve should ile if kullanmadan koşul kurabilirim.",
+      "Могу строить условия без if через had, were и should."
+    ],
+    "rule": [
+      "Had we known = if we had known; were it possible = if it were possible; should you need = if you should need. Yardımcı fiil öznenin önüne gelir, if çıkar. Her koşul zamanını ve gerçekleşme durumunu korur.",
+      "Had we known соответствует if we had known; were it possible — if it were possible; should you need — if you should need. If опускается, глагол переносится перед подлежащим. Временной и модальный смысл сохраняется."
+    ],
+    "form": "Had we known … / Were it possible … / Should you need …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Had we known earlier, we could have adjusted the plan.",
+        "Daha önce bilseydik planı ayarlayabilirdik.",
+        "Если бы узнали раньше, могли бы изменить план."
+      ],
+      [
+        "Should you need assistance, contact the team.",
+        "Yardıma ihtiyacınız olursa ekiple iletişime geçin.",
+        "Если понадобится помощь, свяжитесь с командой."
+      ],
+      [
+        "Were the room larger, we could accommodate everyone.",
+        "Oda daha büyük olsa herkesi alabilirdik.",
+        "Если бы зал был больше, мы смогли бы разместить всех."
+      ]
+    ],
+    "reading": "An organiser revises a formal letter after an event venue becomes unavailable. The letter explains that, had the team received earlier notice, it could have arranged an alternative without changing the date. This does not claim that earlier notice was actually given; it describes an unreal past possibility. A separate paragraph offers help: should participants need assistance with new travel plans, they can contact a named team. The editor checks that the two conditions are not confused. One concerns a missed past opportunity, while the other concerns a possible future need. She keeps the formal inversion in the letter but uses simpler if-clauses in the quick message sent to volunteers, where speed and accessibility matter more than a ceremonial tone.",
+    "dialogue": [
+      "Organiser: Had we known, we could have kept the date.",
+      "Editor: That is a past condition, not a future offer.",
+      "Organiser: Should participants need help, they can contact us.",
+      "Editor: Yes. Keep the two time frames distinct."
+    ],
+    "vocab": [
+      [
+        "accommodate",
+        "yer sağlamak",
+        "размещать",
+        "The room cannot accommodate everyone."
+      ],
+      [
+        "assistance",
+        "yardım",
+        "помощь",
+        "Contact us for assistance."
+      ],
+      [
+        "time frame",
+        "zaman çerçevesi",
+        "временные рамки",
+        "Check the time frame of each condition."
+      ],
+      [
+        "ceremonial",
+        "resmiyet vurgulu",
+        "церемониальный",
+        "A ceremonial tone may not suit a quick message."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Had the team received earlier notice neyi anlatıyor?",
+          "Что выражает Had the team received earlier notice?"
+        ],
+        [
+          "An unreal past possibility"
+        ],
+        [
+          "Gerçekleşmemiş geçmiş koşuldur.",
+          "Это нереализованное прошлое условие."
+        ],
+        [
+          "An unreal past possibility",
+          "A confirmed earlier warning",
+          "A future need for help"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Gönüllü mesajında neden if kullanılıyor?",
+          "Почему в сообщении волонтёрам используют if?"
+        ],
+        [
+          "It is more accessible for a quick message"
+        ],
+        [
+          "Biçim alıcı ve kanala uyarlanıyor.",
+          "Форма адаптируется к адресату и каналу."
+        ],
+        [
+          "It is more accessible for a quick message",
+          "Inversion is never grammatical",
+          "The past event changes into a fact"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "If we had known yerine: ___ we known, we could have acted.",
+          "Вместо If we had known: ___ we known, we could have acted."
+        ],
+        [
+          "Had"
+        ],
+        [
+          "Past perfect inversion had ile başlar.",
+          "Инверсия past perfect начинается с had."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "If you should need help yerine: ___ you need help, contact us.",
+          "Вместо If you should need help: ___ you need help, contact us."
+        ],
+        [
+          "Should"
+        ],
+        [
+          "Should koşul yardımcısı öne gelir.",
+          "Условное should ставится перед подлежащим."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Had we would know earlier, we could have acted.",
+      "Had we known earlier, we could have acted.",
+      "Had + özne + participle kullan.",
+      "Используйте had + подлежащее + причастие."
+    ],
+    "writing": [
+      {
+        "tr": "Bir iptal duyurusunda geçmiş alternatif ve gelecekte yardım koşulu yaz; sonra ikisini daha sade if cümleleriyle yeniden yaz.",
+        "ru": "В уведомлении об отмене напишите прошлую альтернативу и условие будущей помощи, затем перепишите через if.",
+        "model": "Had we received notice, we could have kept the date. Should you need assistance, please contact us. If we had received notice, we could have kept the date. If you need assistance, please contact us.",
+        "feedback_tr": "Yeniden yazımda zaman ve anlam değişmesin.",
+        "feedback_ru": "При перефразировании не меняйте время и смысл."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "An organiser revises a formal letter after an event venue becomes unavailable. The letter explains that, had the team received earlier notice, it could have arranged an alternative without changing the date. This does not claim that earlier notice was actually given; it describes an unreal past possibility. A separate paragraph offers help: should participants need assistance with new travel plans, they can contact a named team. The editor checks that the two conditions are not confused. One concerns a missed past opportunity, while the other concerns a possible future need. She keeps the formal inversion in the letter but uses simpler if-clauses in the quick message sent to volunteers, where speed and accessibility matter more than a ceremonial tone.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "cleft-focus",
+    "title": [
+      "Bilginin odağını değiştirme",
+      "Изменение информационного фокуса"
+    ],
+    "outcome": [
+      "Cleft yapılarla önemli ayrıntıyı vurgulayabilirim.",
+      "Могу выделить важную деталь расщеплённым предложением."
+    ],
+    "rule": [
+      "It is/was … that/who ve What … is/was … yapıları odağı değiştirir. Yeni bilgi veya düzeltme vurgulanabilir. Cleft cümle gerçek iddiayı güçlendirmez; hangi kısmın öne çıkarıldığını değiştirir.",
+      "It is/was … that/who и What … is/was … меняют фокус. Можно выделить новую информацию или поправку. Cleft не усиливает доказанность тезиса, а меняет выделенный компонент."
+    ],
+    "form": "It was … that … / What we need is …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "It was the timing that caused confusion.",
+        "Kafa karışıklığına yol açan zamanlamaydı.",
+        "Путаницу вызвало именно время."
+      ],
+      [
+        "What we need is a clearer process.",
+        "İhtiyacımız olan daha açık bir süreç.",
+        "Нам нужен более ясный процесс."
+      ],
+      [
+        "It was Lina who raised the issue.",
+        "Konuyu gündeme getiren Lina’ydı.",
+        "Именно Лина подняла вопрос."
+      ]
+    ],
+    "reading": "During a review meeting, several colleagues assume that the project failed because the team lacked technical skills. The project lead disagrees with that account. The team had built and tested the required parts, but nobody had agreed who could approve a change to the deadline. She says, 'What we lacked was a clear decision process.' This shifts the focus from a general judgement about ability to a specific coordination problem. Another colleague adds, 'It was the approval delay that affected the launch.' The group checks whether the records support that interpretation before accepting it. The emphatic structures help distinguish competing explanations, but the discussion still needs dates, decisions and evidence rather than relying on a memorable sentence alone.",
+    "dialogue": [
+      "Colleague: Was the problem technical ability?",
+      "Lead: What we lacked was a clear approval process.",
+      "Colleague: So it was the approval delay that affected the launch?",
+      "Lead: That is our interpretation; let’s check the record."
+    ],
+    "vocab": [
+      [
+        "approval",
+        "onay",
+        "согласование",
+        "The change needed approval."
+      ],
+      [
+        "account",
+        "olay açıklaması",
+        "версия событий",
+        "That account leaves out the delay."
+      ],
+      [
+        "coordination",
+        "eşgüdüm",
+        "координация",
+        "It was a coordination problem."
+      ],
+      [
+        "interpretation",
+        "yorum",
+        "интерпретация",
+        "Check whether the interpretation fits the records."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "What we lacked yapısı neyi öne çıkarıyor?",
+          "Что выделяет What we lacked?"
+        ],
+        [
+          "A missing decision process"
+        ],
+        [
+          "Odağı süreç eksikliğine taşıyor.",
+          "Фокус переносится на отсутствие процедуры."
+        ],
+        [
+          "A missing decision process",
+          "A lack of every technical skill",
+          "The absence of any finished work"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Vurgu sonrasında hâlâ ne gerekiyor?",
+          "Что всё ещё нужно после эмфатической формулировки?"
+        ],
+        [
+          "Evidence from the project record"
+        ],
+        [
+          "Vurgu kanıt değildir.",
+          "Акцент не является доказательством."
+        ],
+        [
+          "Evidence from the project record",
+          "Only a stronger adjective",
+          "A more memorable slogan"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: What we need ___ a clearer process.",
+          "Дополните: What we need ___ a clearer process."
+        ],
+        [
+          "is"
+        ],
+        [
+          "What-clause bu yapıda is ile tamamlanır.",
+          "В этой конструкции what-clause дополняется is."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: It was the timing ___ caused confusion.",
+          "Дополните: It was the timing ___ caused confusion."
+        ],
+        [
+          "that"
+        ],
+        [
+          "It-cleft bağlantısı that.",
+          "Связка it-cleft — that."
+        ]
+      ]
+    ],
+    "mistake": [
+      "What we need a clearer process.",
+      "What we need is a clearer process.",
+      "Cleft yapının bağlayıcı be fiilini atlama.",
+      "Не пропускайте связку be в cleft."
+    ],
+    "writing": [
+      {
+        "tr": "Bir sorunun iki rakip açıklamasını ele al. İki cleft ile odağı belirt, sonra hangi kanıtı arayacağını yaz.",
+        "ru": "Сопоставьте два объяснения проблемы. Двумя cleft выделите фокус и укажите нужные доказательства.",
+        "model": "What we lacked was a shared approval process. It was the late decision that affected the schedule. To support this interpretation, we would need the dates of requests and replies.",
+        "feedback_tr": "Vurgulanan açıklamayı doğrulanmış gerçek gibi sunma.",
+        "feedback_ru": "Не выдавайте выделенную версию за доказанный факт."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "During a review meeting, several colleagues assume that the project failed because the team lacked technical skills. The project lead disagrees with that account. The team had built and tested the required parts, but nobody had agreed who could approve a change to the deadline. She says, 'What we lacked was a clear decision process.' This shifts the focus from a general judgement about ability to a specific coordination problem. Another colleague adds, 'It was the approval delay that affected the launch.' The group checks whether the records support that interpretation before accepting it. The emphatic structures help distinguish competing explanations, but the discussion still needs dates, decisions and evidence rather than relying on a memorable sentence alone.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "participle-control",
+    "title": [
+      "Participle yan cümlelerinde özne",
+      "Подлежащее в причастных конструкциях"
+    ],
+    "outcome": [
+      "Kısaltılmış yan cümleleri belirsiz özne yaratmadan kullanabilirim.",
+      "Могу использовать сокращённые конструкции без неясного субъекта."
+    ],
+    "rule": [
+      "Having + participle önceki işi, -ing eşzamanlı veya neden ilişkisini anlatabilir. Örtük özne genellikle ana cümlenin öznesidir. Bu ilişki bozulursa dangling modifier oluşur; gerekirse tam yan cümleye dön.",
+      "Having + причастие может выражать предшествование, -ing — одновременность или причину. Неявный субъект обычно совпадает с подлежащим главной части. Иначе возникает dangling modifier; при необходимости используйте полное придаточное."
+    ],
+    "form": "Having checked …, we … / After we checked …, …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Having checked the figures, we revised the summary.",
+        "Rakamları kontrol ettikten sonra özeti düzelttik.",
+        "Проверив цифры, мы пересмотрели резюме."
+      ],
+      [
+        "Walking into the room, I noticed the new display.",
+        "Odaya girerken yeni panoyu fark ettim.",
+        "Войдя в комнату, я заметил(а) новый стенд."
+      ],
+      [
+        "After we checked the figures, the summary was revised.",
+        "Rakamları kontrol ettikten sonra özet düzeltildi.",
+        "После нашей проверки резюме было исправлено."
+      ]
+    ],
+    "reading": "An editor reads the sentence, 'Having checked the figures, the summary was revised.' Grammatically, the opening appears to describe the summary as the thing that checked the figures. The writer actually means that the research team performed the check. The editor offers two repairs: 'Having checked the figures, the team revised the summary', or a full clause that names the team before the passive main clause. Neither version is automatically better in every context. If responsibility is important, naming the team may be clearer; if the paragraph already focuses on the document, a full subordinate clause may preserve that organisation. The aim is not to eliminate complex sentences, but to make their relations accurate and easy to recover.",
+    "dialogue": [
+      "Writer: Can the summary check the figures?",
+      "Editor: No, but the reduced clause makes it look that way.",
+      "Writer: Then I should name the team.",
+      "Editor: Yes, or use a full clause with an explicit subject."
+    ],
+    "vocab": [
+      [
+        "implicit",
+        "örtük",
+        "неявный",
+        "The subject is implicit in the opening."
+      ],
+      [
+        "subordinate",
+        "yan cümleye ait",
+        "подчинённый",
+        "Use a full subordinate clause."
+      ],
+      [
+        "responsibility",
+        "sorumluluk",
+        "ответственность",
+        "The wording should make responsibility clear."
+      ],
+      [
+        "recover",
+        "bağlamdan çıkarmak",
+        "восстанавливать",
+        "The reader should recover the intended relation."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk cümledeki temel sorun ne?",
+          "Какова главная проблема исходной фразы?"
+        ],
+        [
+          "The implied subject does not match the intended actor"
+        ],
+        [
+          "Örtük özne eşleşmesi bozuk.",
+          "Нарушено соответствие неявного субъекта."
+        ],
+        [
+          "The implied subject does not match the intended actor",
+          "Every passive is wrong",
+          "The figures have no number"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hangi düzeltme uygun?",
+          "Какое исправление допустимо?"
+        ],
+        [
+          "Having checked the figures, the team revised the summary."
+        ],
+        [
+          "Kontrol eden özne team olarak açık.",
+          "Проверяющая сторона названа: team."
+        ],
+        [
+          "Having checked the figures, the team revised the summary.",
+          "Having checked the figures, the room was quiet.",
+          "Having checked, the figures checked."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Having ___ the figures, we revised the summary. (check)",
+          "Дополните: Having ___ the figures, we revised the summary. (check)"
+        ],
+        [
+          "checked"
+        ],
+        [
+          "Having + participle önceki işi verir.",
+          "Having + причастие выражает предшествование."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ we checked the figures, the summary was revised.",
+          "Дополните: ___ we checked the figures, the summary was revised."
+        ],
+        [
+          "After"
+        ],
+        [
+          "Tam zaman yan cümlesi özneyi açık tutar.",
+          "Полное временное придаточное сохраняет субъект."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Walking into the room, the display surprised me.",
+      "Walking into the room, I was surprised by the display.",
+      "Odaya giren kişi ana cümlenin öznesi olmalı.",
+      "Входящий должен быть подлежащим главной части."
+    ],
+    "writing": [
+      {
+        "tr": "Bir süreç hakkında üç cümle yaz: doğru participle, öznesi hatalı örnek ve tam yan cümleyle düzeltme.",
+        "ru": "Напишите о процессе: корректную причастную конструкцию, ошибочную и исправление полным придаточным.",
+        "model": "Having reviewed the notes, we changed the plan. A poor version would imply that the plan reviewed the notes. After we reviewed the notes, the plan was changed.",
+        "feedback_tr": "Özne ilişkisini açıklayabildiğini göster.",
+        "feedback_ru": "Покажите, что можете объяснить связь субъектов."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "An editor reads the sentence, 'Having checked the figures, the summary was revised.' Grammatically, the opening appears to describe the summary as the thing that checked the figures. The writer actually means that the research team performed the check. The editor offers two repairs: 'Having checked the figures, the team revised the summary', or a full clause that names the team before the passive main clause. Neither version is automatically better in every context. If responsibility is important, naming the team may be clearer; if the paragraph already focuses on the document, a full subordinate clause may preserve that organisation. The aim is not to eliminate complex sentences, but to make their relations accurate and easy to recover.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "nominalisation",
+    "title": [
+      "İsimleştirme ve sorumluluğu görünür tutma",
+      "Номинализация и ясность ответственности"
+    ],
+    "outcome": [
+      "Soyut isimlerle kısa yazarken eylemi ve sorumluluğu gizlemeyebilirim.",
+      "Могу сжато использовать абстрактные имена без сокрытия действия и ответственности."
+    ],
+    "rule": [
+      "Nominalisation bir fiil/sıfatı isimle ifade eder: decide→decision. Bilinen bilgiyi toplamak için yararlıdır; aşırı kullanım eylemi ve yapanı gizler. Gerektiğinde who did what sorusunu yanıtlayan fiilli cümleye dön.",
+      "Номинализация превращает действие/признак в имя: decide→decision. Она полезна для обобщения, но избыток скрывает действие и исполнителя. При необходимости вернитесь к конструкции, отвечающей кто что сделал."
+    ],
+    "form": "implementation / decision / we decided to …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The committee decided to postpone the launch.",
+        "Komite açılışı ertelemeye karar verdi.",
+        "Комитет решил отложить запуск."
+      ],
+      [
+        "The postponement affected training.",
+        "Erteleme eğitimi etkiledi.",
+        "Отсрочка повлияла на обучение."
+      ],
+      [
+        "Implementation requires a named owner.",
+        "Uygulama için adı belli bir sorumlu gerekir.",
+        "Для внедрения нужен назначенный ответственный."
+      ]
+    ],
+    "reading": "A draft report states that 'the implementation of the postponement of the introduction of the service was undertaken'. The sentence contains several abstract nouns but leaves the reader unsure who decided what. The editor asks the author to reconstruct the action: the committee postponed the launch, and the operations team changed the training dates. Once those actions are clear, a later paragraph can refer economically to 'the postponement' without repeating the whole story. The revision therefore keeps useful nominalisation while removing layers that obscure responsibility. It also distinguishes making a decision from carrying it out. This matters because a reader assessing the process needs to know where approval, communication and implementation occurred, not merely that an abstract event somehow happened.",
+    "dialogue": [
+      "Editor: Who actually made the decision?",
+      "Writer: The committee postponed the launch.",
+      "Editor: And who changed the training dates?",
+      "Writer: The operations team carried that out."
+    ],
+    "vocab": [
+      [
+        "nominalisation",
+        "isimleştirme",
+        "номинализация",
+        "Nominalisation can condense known information."
+      ],
+      [
+        "obscure",
+        "belirsizleştirmek",
+        "затемнять",
+        "The sentence may obscure responsibility."
+      ],
+      [
+        "implementation",
+        "uygulama",
+        "внедрение",
+        "Implementation followed the decision."
+      ],
+      [
+        "condense",
+        "yoğunlaştırmak",
+        "сжимать",
+        "Condense only information the reader can identify."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk taslağın sorunu ne?",
+          "В чём проблема первого варианта?"
+        ],
+        [
+          "Abstract nouns obscure actors and actions"
+        ],
+        [
+          "İsimleşmeler eylem zincirini saklıyor.",
+          "Номинализации скрывают цепочку действий."
+        ],
+        [
+          "Abstract nouns obscure actors and actions",
+          "It names too many specific people",
+          "It uses no nouns"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "The postponement ne zaman yararlı olabilir?",
+          "Когда the postponement может быть полезно?"
+        ],
+        [
+          "After the decision has been clearly identified"
+        ],
+        [
+          "Bilinen bilgiyi kısa referansla toplar.",
+          "Кратко отсылает к уже установленному событию."
+        ],
+        [
+          "After the decision has been clearly identified",
+          "Before any action is explained",
+          "Only when the actor must remain hidden"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The committee ___ to postpone the launch. (decide)",
+          "Дополните: The committee ___ to postpone the launch. (decide)"
+        ],
+        [
+          "decided"
+        ],
+        [
+          "Eylemi belirginleştirmek için finite verb.",
+          "Личный глагол проясняет действие."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Decide fiilinin isim biçimi: ___",
+          "Именная форма decide: ___"
+        ],
+        [
+          "decision"
+        ],
+        [
+          "Decision karar adıdır.",
+          "Decision — существительное решения."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The implementation of the postponement was undertaken.",
+      "The operations team changed the dates after the committee postponed the launch.",
+      "Belirsiz isim zincirini somut eylemlere aç.",
+      "Разверните неясную цепочку имён в конкретные действия."
+    ],
+    "writing": [
+      {
+        "tr": "Bir bürokratik duyuruyu iki sürümle yaz: önce isim ağırlıklı, sonra kim-ne yaptı açık bir sürüm. Tercihini gerekçelendir.",
+        "ru": "Напишите две версии объявления: номинализованную и ясную с исполнителями. Обоснуйте выбор.",
+        "model": "The postponement of implementation was approved. Clearer: The committee approved a delay, and the operations team revised the schedule. The second version makes responsibility easier to identify.",
+        "feedback_tr": "Sadelik uğruna önemli süreç ayrımını kaybetme.",
+        "feedback_ru": "Не теряйте важное различие этапов ради простоты."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A draft report states that 'the implementation of the postponement of the introduction of the service was undertaken'. The sentence contains several abstract nouns but leaves the reader unsure who decided what. The editor asks the author to reconstruct the action: the committee postponed the launch, and the operations team changed the training dates. Once those actions are clear, a later paragraph can refer economically to 'the postponement' without repeating the whole story. The revision therefore keeps useful nominalisation while removing layers that obscure responsibility. It also distinguishes making a decision from carrying it out. This matters because a reader assessing the process needs to know where approval, communication and implementation occurred, not merely that an abstract event somehow happened.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "ellipsis-and-substitution",
+    "title": [
+      "Tekrarı azaltırken anlamı koruma",
+      "Сокращение повторов без потери смысла"
+    ],
+    "outcome": [
+      "Ellipsis ve substitution ile tekrarı azaltıp belirsizlikten kaçınabilirim.",
+      "Могу уменьшать повторы эллипсисом и заменой без двусмысленности."
+    ],
+    "rule": [
+      "So/not ve do so daha önceki içeriğin yerine geçebilir; neyin yerini aldığı açık olmalı. I think so olumlu görüşü, I hope not olumsuz umudu aktarır. Birden fazla olası öncül varsa tam ifadeyi yinelemek daha açıktır.",
+      "So/not и do so могут заменять предыдущую информацию, если отсылка ясна. I think so выражает согласие, I hope not — надежду на отрицание. При нескольких возможных антецедентах лучше повторить выражение."
+    ],
+    "form": "I think so / I hope not / those who do so",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Will the change be delayed? I hope not.",
+        "Değişiklik gecikecek mi? Umarım gecikmez.",
+        "Изменение задержится? Надеюсь, нет."
+      ],
+      [
+        "Some members agreed; others did not.",
+        "Bazı üyeler kabul etti; diğerleri etmedi.",
+        "Некоторые согласились, другие — нет."
+      ],
+      [
+        "Anyone who wishes to appeal may do so.",
+        "İtiraz etmek isteyen bunu yapabilir.",
+        "Желающие обжаловать решение могут это сделать."
+      ]
+    ],
+    "reading": "A committee is editing a long email about two proposals: moving a meeting and changing the booking system. One sentence says, 'Members who wish to do so should reply by Friday.' Because both actions have just been mentioned, readers cannot tell what do so replaces. The editor names the action in that sentence, while retaining shorter forms elsewhere where the reference is obvious. In a later exchange, 'Will the meeting be cancelled?' is answered with 'We hope not', which is clear because only one proposition is under discussion. The revision shows that avoiding repetition is not an absolute goal. Repeating a key phrase can cost a few words but prevent an expensive misunderstanding about consent, timing or responsibility.",
+    "dialogue": [
+      "Member: What does do so refer to here?",
+      "Editor: That is unclear because two actions are possible.",
+      "Member: Should we repeat the action?",
+      "Editor: Yes. Elsewhere we can keep ellipsis when the reference is obvious."
+    ],
+    "vocab": [
+      [
+        "antecedent",
+        "öncül ifade",
+        "антецедент",
+        "The antecedent must be clear."
+      ],
+      [
+        "proposition",
+        "önerme",
+        "высказывание",
+        "Only one proposition is under discussion."
+      ],
+      [
+        "substitution",
+        "yerine geçirme",
+        "замещение",
+        "Substitution can reduce repetition."
+      ],
+      [
+        "consent",
+        "rıza",
+        "согласие",
+        "The wording must not confuse consent with attendance."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Do so neden belirsiz?",
+          "Почему do so неоднозначно?"
+        ],
+        [
+          "Two possible actions were mentioned"
+        ],
+        [
+          "Birden fazla öncül var.",
+          "Есть два возможных антецедента."
+        ],
+        [
+          "Two possible actions were mentioned",
+          "It can never replace a verb phrase",
+          "Friday has no meaning"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Editörün önceliği ne?",
+          "Каков приоритет редактора?"
+        ],
+        [
+          "Clarity over automatic avoidance of repetition"
+        ],
+        [
+          "Amaç anlamın güvenilir aktarımı.",
+          "Цель — надёжная передача смысла."
+        ],
+        [
+          "Clarity over automatic avoidance of repetition",
+          "Removing all repeated words",
+          "Using the shortest sentence at any cost"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Will it be cancelled? I hope ___. (iptal olmasın)",
+          "Дополните: Will it be cancelled? I hope ___. (надеюсь, не отменят)"
+        ],
+        [
+          "not"
+        ],
+        [
+          "Hope not önceki olumlu önermenin olumsuzunu ister.",
+          "Hope not выражает надежду на отрицание предыдущего."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Some agreed; others did ___.",
+          "Дополните: Some agreed; others did ___."
+        ],
+        [
+          "not"
+        ],
+        [
+          "Did not önceki agree eylemini tekrar etmeden olumsuzlar.",
+          "Did not отрицает agree без повторения."
+        ]
+      ]
+    ],
+    "mistake": [
+      "They moved the meeting and changed the system. I opposed doing so. (hangi karara karşı olduğu belirsiz)",
+      "They moved the meeting and changed the system. I opposed changing the system.",
+      "Birden fazla öncül varsa adı yeniden ver.",
+      "При нескольких антецедентах назовите действие."
+    ],
+    "writing": [
+      {
+        "tr": "İki öneriyi içeren bir e-posta yaz; bir belirsiz do so örneğini düzelt, bir açık ellipsis örneğini koru.",
+        "ru": "Напишите письмо с двумя предложениями, исправьте неоднозначное do so и сохраните ясный эллипсис.",
+        "model": "We propose moving the meeting and updating the booking form. Please confirm whether you support moving the meeting. Will the form update be delayed? We hope not.",
+        "feedback_tr": "Kısa ifade ile açık referansın dengesini açıkla.",
+        "feedback_ru": "Объясните баланс краткости и ясной отсылки."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A committee is editing a long email about two proposals: moving a meeting and changing the booking system. One sentence says, 'Members who wish to do so should reply by Friday.' Because both actions have just been mentioned, readers cannot tell what do so replaces. The editor names the action in that sentence, while retaining shorter forms elsewhere where the reference is obvious. In a later exchange, 'Will the meeting be cancelled?' is answered with 'We hope not', which is clear because only one proposition is under discussion. The revision shows that avoiding repetition is not an absolute goal. Repeating a key phrase can cost a few words but prevent an expensive misunderstanding about consent, timing or responsibility.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "concession-and-rebuttal",
+    "title": [
+      "Güçlü karşı görüşe yanıt verme",
+      "Ответ на сильный контраргумент"
+    ],
+    "outcome": [
+      "Karşı görüşün haklı yanını kabul edip sonucuna gerekçeyle itiraz edebilirim.",
+      "Могу признать сильную сторону возражения и аргументированно оспорить вывод."
+    ],
+    "rule": [
+      "Much as/while/even if gibi yapılar farklı türden kabul ve koşul kurar. Even if varsayımsal taviz olabilir; even though gerçek kabulünü daha açık taşır. Karşı görüşü zayıf gösterip yenmek yerine en güçlü biçimini ele al.",
+      "Much as/while/even if выражают разные уступки и условия. Even if может допускать гипотезу, even though обычно признаёт факт. Отвечайте на сильную версию аргумента, а не на искусственно ослабленную."
+    ],
+    "form": "Much as … / Even if … / That does not necessarily …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Much as I value speed, the checks remain necessary.",
+        "Hıza değer versem de kontroller gerekli.",
+        "Хотя я ценю скорость, проверки необходимы."
+      ],
+      [
+        "Even if costs fall, access may remain unequal.",
+        "Maliyetler düşse bile erişim eşitsiz kalabilir.",
+        "Даже если расходы снизятся, доступ может остаться неравным."
+      ],
+      [
+        "That does not necessarily justify removing support.",
+        "Bu, desteği kaldırmayı mutlaka haklı çıkarmaz.",
+        "Это не обязательно оправдывает отмену поддержки."
+      ]
+    ],
+    "reading": "A proposal would replace staffed information desks with self-service screens. Its strongest argument is that screens can remain available when staff are busy, reducing some queues. Critics who simply say that technology is impersonal miss that practical benefit. A more careful response accepts the benefit but questions whether it justifies removing all human assistance. Even if average waiting times fall, visitors with unfamiliar languages or access needs may still require support. The revised proposal therefore combines screens with a smaller staffed help point and reviews where queues actually form. The argument is not that self-service is inherently good or bad. It is that the evidence for one benefit does not automatically settle a broader decision affecting different groups in different ways.",
+    "dialogue": [
+      "Supporter: Screens could reduce queues.",
+      "Critic: I accept that benefit, but it does not settle every access issue.",
+      "Supporter: What alternative would preserve the benefit?",
+      "Critic: Keep a staffed help point alongside the screens."
+    ],
+    "vocab": [
+      [
+        "concession",
+        "kabul edilen karşı nokta",
+        "уступка",
+        "Begin with a genuine concession."
+      ],
+      [
+        "rebuttal",
+        "gerekçeli karşılık",
+        "опровержение",
+        "A rebuttal should address the real argument."
+      ],
+      [
+        "justify",
+        "haklı çıkarmak",
+        "оправдывать",
+        "One benefit may not justify the whole change."
+      ],
+      [
+        "inherently",
+        "doğası gereği",
+        "по своей природе",
+        "The tool is not inherently sufficient."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Daha dikkatli itiraz neyi kabul ediyor?",
+          "Что признаёт более точное возражение?"
+        ],
+        [
+          "Screens may reduce some queues"
+        ],
+        [
+          "Karşı tarafın gerçek yararı kabul ediliyor.",
+          "Признаётся реальная польза аргумента."
+        ],
+        [
+          "Screens may reduce some queues",
+          "Every visitor needs identical help",
+          "No technology is useful"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Genel karar neden açık kalıyor?",
+          "Почему общий вопрос остаётся открытым?"
+        ],
+        [
+          "One benefit does not settle all access effects"
+        ],
+        [
+          "Dar bulgudan geniş karar çıkmaz.",
+          "Узкий результат не решает широкую задачу."
+        ],
+        [
+          "One benefit does not settle all access effects",
+          "Average waiting time never matters",
+          "No alternative exists"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Much ___ I value speed, checks remain necessary.",
+          "Дополните: Much ___ I value speed, checks remain necessary."
+        ],
+        [
+          "as"
+        ],
+        [
+          "Much as taviz bildiren kalıptır.",
+          "Much as вводит уступку."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Even ___ costs fall, access may remain unequal. (varsayımsal)",
+          "Дополните: Even ___ costs fall, access may remain unequal. (гипотеза)"
+        ],
+        [
+          "if"
+        ],
+        [
+          "Varsayımsal kabul even if ile.",
+          "Гипотетическая уступка — even if."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The proposal saves time, so it solves every access problem.",
+      "The proposal may save time, but other access needs remain.",
+      "Bir yararı tüm ölçütlere genişletme.",
+      "Не распространяйте одну выгоду на все критерии."
+    ],
+    "writing": [
+      {
+        "tr": "180–220 sözcüklük bir yanıt yaz: karşı görüşün en güçlü noktası, sınırı ve yararı koruyan alternatif.",
+        "ru": "Напишите ответ 180–220 слов: сильный аргумент оппонента, его пределы и сохраняющая пользу альтернатива.",
+        "model": "Self-service may reduce queues, and that benefit matters. Even if average waiting falls, some visitors will still need assistance. A combined system could preserve convenience while reducing exclusion.",
+        "feedback_tr": "Karşı görüşü karikatürleştirme; iddia ve karar kapsamını ayır.",
+        "feedback_ru": "Не искажайте позицию оппонента; различайте масштаб тезиса и решения."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A proposal would replace staffed information desks with self-service screens. Its strongest argument is that screens can remain available when staff are busy, reducing some queues. Critics who simply say that technology is impersonal miss that practical benefit. A more careful response accepts the benefit but questions whether it justifies removing all human assistance. Even if average waiting times fall, visitors with unfamiliar languages or access needs may still require support. The revised proposal therefore combines screens with a smaller staffed help point and reviews where queues actually form. The argument is not that self-service is inherently good or bad. It is that the evidence for one benefit does not automatically settle a broader decision affecting different groups in different ways.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "reporting-stance",
+    "title": [
+      "Kaynakların tutumunu doğru aktarma",
+      "Точная передача позиции источников"
+    ],
+    "outcome": [
+      "Kaynakların iddia gücünü uygun reporting verb ile koruyabilirim.",
+      "Могу сохранить силу утверждений источников подходящими reporting verbs."
+    ],
+    "rule": [
+      "Suggest, argue, demonstrate, concede ve allege farklı kanıt/tutum etkisi taşır. Reporting verb seçimi yazarın söylemediği kesinliği eklememeli. Kaynak bir itirazı kabul ediyorsa bunu tüm görüşünden vazgeçmiş gibi aktarma.",
+      "Suggest, argue, demonstrate, concede и allege по-разному передают доказательность и позицию. Глагол передачи не должен усиливать источник. Признание отдельного возражения не означает отказа от всей позиции."
+    ],
+    "form": "argues that / suggests that / concedes that",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The author argues that support should remain.",
+        "Yazar desteğin korunması gerektiğini savunuyor.",
+        "Автор утверждает необходимость поддержки."
+      ],
+      [
+        "The report suggests a possible association.",
+        "Rapor olası bir ilişkiye işaret ediyor.",
+        "Отчёт указывает на возможную связь."
+      ],
+      [
+        "She concedes that the trial was short.",
+        "Denemenin kısa olduğunu kabul ediyor.",
+        "Она признаёт, что проба была короткой."
+      ]
+    ],
+    "reading": "A student summarises two fictional reports about a training scheme. The first records that participants completed more tasks, but says the sample is too small to establish a causal effect. The second argues that the scheme should continue because it is practical and inexpensive, while conceding that independent evaluation is still needed. The student's draft says both reports 'demonstrate that the scheme improves performance'. A tutor asks her to revise the reporting verbs. The first suggests an association; the second makes a policy argument under acknowledged uncertainty. By distinguishing these positions, the student can explain why continued use and further evaluation might both be recommended without pretending that the empirical question has already been settled.",
+    "dialogue": [
+      "Student: Can I say both reports demonstrate success?",
+      "Tutor: Not when one only suggests an association.",
+      "Student: And the other argues for continuation?",
+      "Tutor: Yes, while conceding the need for independent evaluation."
+    ],
+    "vocab": [
+      [
+        "concede",
+        "bir noktayı kabul etmek",
+        "признавать оговорку",
+        "The author concedes a limitation."
+      ],
+      [
+        "empirical",
+        "gözleme dayalı",
+        "эмпирический",
+        "The empirical question remains open."
+      ],
+      [
+        "association",
+        "ilişki",
+        "связь",
+        "The report suggests an association."
+      ],
+      [
+        "acknowledge",
+        "açıkça kabul etmek",
+        "признавать",
+        "Acknowledge the uncertainty."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk rapor ne sunuyor?",
+          "Что даёт первый отчёт?"
+        ],
+        [
+          "A possible association with a sample limitation"
+        ],
+        [
+          "Gözlem nedensel kanıt değil.",
+          "Наблюдение не является причинным доказательством."
+        ],
+        [
+          "A possible association with a sample limitation",
+          "A settled causal effect",
+          "A recommendation to stop every course"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "İkinci raporun konumu ne?",
+          "Какова позиция второго отчёта?"
+        ],
+        [
+          "Continue while evaluating independently"
+        ],
+        [
+          "Politika savunusu belirsizliği kabul ediyor.",
+          "Практическая рекомендация признаёт неопределённость."
+        ],
+        [
+          "Continue while evaluating independently",
+          "No further evaluation is needed",
+          "Every uncertainty has disappeared"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The author ___ that independent evaluation is needed. (concede)",
+          "Дополните: The author ___ that independent evaluation is needed. (concede)"
+        ],
+        [
+          "concedes"
+        ],
+        [
+          "Tekil özneyle concedes.",
+          "С единственным числом — concedes."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The report suggests ___ possible association.",
+          "Дополните: The report suggests ___ possible association."
+        ],
+        [
+          "a"
+        ],
+        [
+          "Tekil sayılabilir association için a gerekir.",
+          "Для единичного association нужен a."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The study demonstrates a benefit. (yalnız olası ilişki bulunmuşsa)",
+      "The study suggests a possible association.",
+      "Reporting verb kanıt düzeyini değiştirmemeli.",
+      "Глагол передачи не должен усиливать доказанность."
+    ],
+    "writing": [
+      {
+        "tr": "İki kurgusal kaynağı 180–220 sözcükle karşılaştır. Biri bulgu, biri öneri sunsun; reporting verb seçimlerini gerekçelendir.",
+        "ru": "Сопоставьте два вымышленных источника в 180–220 словах: данные и рекомендацию; обоснуйте глаголы передачи.",
+        "model": "The first report suggests an association but does not establish causation. The second argues for continued use while conceding that independent evaluation remains necessary. Their recommendations need not imply equal evidential strength.",
+        "feedback_tr": "Kaynakları gerçekte yayımlanmış çalışma diye sunma; burada kurgu kaynak sentezi yapılıyor.",
+        "feedback_ru": "Не представляйте вымышленные источники как реальные исследования."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A student summarises two fictional reports about a training scheme. The first records that participants completed more tasks, but says the sample is too small to establish a causal effect. The second argues that the scheme should continue because it is practical and inexpensive, while conceding that independent evaluation is still needed. The student's draft says both reports 'demonstrate that the scheme improves performance'. A tutor asks her to revise the reporting verbs. The first suggests an association; the second makes a policy argument under acknowledged uncertainty. By distinguishing these positions, the student can explain why continued use and further evaluation might both be recommended without pretending that the empirical question has already been settled.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "synthesising-sources",
+    "title": [
+      "Birden fazla kaynağı sentezleme",
+      "Синтез нескольких источников"
+    ],
+    "outcome": [
+      "Kaynakları arka arkaya sıralamak yerine ortak soruya göre birleştirebilirim.",
+      "Могу объединять источники по общему вопросу, а не просто перечислять."
+    ],
+    "rule": [
+      "Sentez ortak nokta, ayrım, kapsam ve gerilimi açıklar. Similarly ortaklığı, whereas ayrımı, taken together ortak değerlendirmeyi kurabilir. Kaynakların ölçtüğü şeyler farklıysa tek bir sonucu varmış gibi birleştirme.",
+      "Синтез объясняет общее, различия, масштаб и напряжение. Similarly обозначает сходство, whereas — различие, taken together — совместную оценку. Не объединяйте разные измерения в один якобы общий результат."
+    ],
+    "form": "Taken together … / whereas … / both …, but …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Both reports discuss access, but they measure different things.",
+        "İki rapor erişimi tartışıyor ama farklı şeyler ölçüyor.",
+        "Оба отчёта обсуждают доступ, но измеряют разное."
+      ],
+      [
+        "Taken together, they identify a practical gap.",
+        "Birlikte değerlendirildiğinde pratik bir boşluk gösteriyorlar.",
+        "Вместе они выявляют практический пробел."
+      ],
+      [
+        "The findings should not be treated as interchangeable.",
+        "Bulgular birbirinin yerine kullanılmamalı.",
+        "Результаты нельзя считать взаимозаменяемыми."
+      ]
+    ],
+    "reading": "Two fictional sources examine access to evening education. A survey counts how many current students prefer later classes. Interviews with people who never enrolled describe transport difficulties and caring responsibilities. A weak synthesis says both sources prove that later classes would solve low participation. A stronger synthesis separates preference among existing students from barriers faced by non-participants. The sources share a concern with timing, but they do not measure the same population or establish the same outcome. Taken together, they suggest that timetable changes should be considered alongside transport and support, then tested with groups who are currently excluded. The synthesis creates a useful combined question while preserving the distinct contribution and limitations of each source, rather than averaging unlike claims into a false consensus.",
+    "dialogue": [
+      "Writer: Both sources mention timing, so do they agree on a solution?",
+      "Tutor: Not necessarily. Who was included in each?",
+      "Writer: Current students in one, non-participants in the other.",
+      "Tutor: Use that difference to organise the synthesis."
+    ],
+    "vocab": [
+      [
+        "synthesis",
+        "sentez",
+        "синтез",
+        "A synthesis explains relationships between sources."
+      ],
+      [
+        "interchangeable",
+        "birbirinin yerine kullanılabilir",
+        "взаимозаменяемый",
+        "The findings are not interchangeable."
+      ],
+      [
+        "non-participant",
+        "katılmayan kişi",
+        "неучастник",
+        "Interview a non-participant about barriers."
+      ],
+      [
+        "consensus",
+        "görüş birliği",
+        "консенсус",
+        "Do not invent a consensus."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İki kaynak arasındaki temel fark ne?",
+          "Каково ключевое различие источников?"
+        ],
+        [
+          "They include different populations and questions"
+        ],
+        [
+          "Örneklem ve soru farkı sentezi belirler.",
+          "Различия выборок и вопросов определяют синтез."
+        ],
+        [
+          "They include different populations and questions",
+          "Only one uses English",
+          "They contain identical samples"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Daha güçlü sentez ne öneriyor?",
+          "Что предлагает более сильный синтез?"
+        ],
+        [
+          "Consider timing alongside transport and support"
+        ],
+        [
+          "Ortak soru farklı engelleri birlikte ele alır.",
+          "Общий вопрос учитывает разные препятствия."
+        ],
+        [
+          "Consider timing alongside transport and support",
+          "Assume later classes solve everything",
+          "Ignore non-participants"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Taken ___, the sources identify a gap.",
+          "Дополните: Taken ___, the sources identify a gap."
+        ],
+        [
+          "together"
+        ],
+        [
+          "Taken together ortak değerlendirmedir.",
+          "Taken together вводит совместную оценку."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Both sources discuss access, ___ they measure different groups.",
+          "Дополните: Both sources discuss access, ___ they measure different groups."
+        ],
+        [
+          "but"
+        ],
+        [
+          "But ortaklık içindeki ayrımı belirtir.",
+          "But указывает различие внутри общего."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Both sources prove one universal solution.",
+      "The sources highlight related but distinct barriers.",
+      "Ortak temayı sahte görüş birliğine dönüştürme.",
+      "Не превращайте общую тему в ложный консенсус."
+    ],
+    "writing": [
+      {
+        "tr": "İki kurgusal veri kaynağını 200–250 sözcükle sentezle: ortak soru, farklı örneklem, katkılar ve birlikte sınanacak öneri.",
+        "ru": "Синтезируйте два вымышленных источника в 200–250 словах: вопрос, разные выборки, вклад и проверяемое предложение.",
+        "model": "One source reports preferences among current students, whereas the other identifies barriers among non-participants. Taken together, they suggest testing timetable changes with practical support rather than assuming one change will suit everyone.",
+        "feedback_tr": "Her kaynağın katkısını ayrı koruyarak ortak bir argüman kur.",
+        "feedback_ru": "Сохраните вклад каждого источника в общей аргументации."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Two fictional sources examine access to evening education. A survey counts how many current students prefer later classes. Interviews with people who never enrolled describe transport difficulties and caring responsibilities. A weak synthesis says both sources prove that later classes would solve low participation. A stronger synthesis separates preference among existing students from barriers faced by non-participants. The sources share a concern with timing, but they do not measure the same population or establish the same outcome. Taken together, they suggest that timetable changes should be considered alongside transport and support, then tested with groups who are currently excluded. The synthesis creates a useful combined question while preserving the distinct contribution and limitations of each source, rather than averaging unlike claims into a false consensus.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "diplomatic-escalation",
+    "title": [
+      "Sorunu diplomatik biçimde üst kademeye taşıma",
+      "Дипломатическая эскалация проблемы"
+    ],
+    "outcome": [
+      "Önceki girişimleri belgeleyip ölçülü ama net bir talep yazabilirim.",
+      "Могу зафиксировать прошлые обращения и сформулировать сдержанную ясную просьбу."
+    ],
+    "rule": [
+      "Diplomatik dil gerçeği gizlemek değil, olgu ve yorum ayrımı kurmaktır. To date, despite previous requests ve I would welcome … gibi kalıplar süreç ve talebi düzenler. Suçlama yerine tarih, etki ve istenen eylemi açıkla.",
+      "Дипломатичность не скрывает факт, а отделяет его от оценки. To date, despite previous requests, I would welcome … структурируют ход дела и просьбу. Укажите дату, последствия и действие вместо неподтверждённого обвинения."
+    ],
+    "form": "To date … / Despite previous requests … / I would welcome …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "To date, we have not received confirmation.",
+        "Bugüne kadar onay almadık.",
+        "До настоящего момента подтверждение не получено."
+      ],
+      [
+        "I would welcome a clear timetable for resolution.",
+        "Çözüm için açık bir takvim memnuniyetle karşılanır.",
+        "Буду признателен/признательна за ясный срок решения."
+      ],
+      [
+        "The delay is affecting the agreed training plan.",
+        "Gecikme kararlaştırılan eğitim planını etkiliyor.",
+        "Задержка влияет на согласованный план обучения."
+      ]
+    ],
+    "reading": "A project partner has twice requested confirmation of access arrangements for a public event. The event is approaching, but no responsible contact has been named. In an escalation email, the partner lists the dates of the requests, describes the impact on travel and support planning, and asks for a named contact and a reply by a specific date. The draft originally described the organisation as 'uninterested in access'. An editor removes that judgement because the available record establishes missing replies, not the organisation's motives. The revised message is firmer, not weaker: its requested action and deadline are easier to identify. It also states what practical decision the partner will need to make if confirmation does not arrive, without inventing legal consequences or making a threat.",
+    "dialogue": [
+      "Partner: I want the email to sound serious.",
+      "Editor: Specify the unanswered requests and the impact.",
+      "Partner: Should I say they do not care?",
+      "Editor: No. Ask for an accountable contact and a dated reply."
+    ],
+    "vocab": [
+      [
+        "escalation",
+        "üst kademeye taşıma",
+        "эскалация",
+        "The escalation records previous requests."
+      ],
+      [
+        "accountable",
+        "sorumluluğu belli",
+        "подотчётный",
+        "We need an accountable contact."
+      ],
+      [
+        "resolution",
+        "çözüm",
+        "разрешение проблемы",
+        "Please provide a timetable for resolution."
+      ],
+      [
+        "motive",
+        "niyet",
+        "мотив",
+        "Do not invent a motive."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Editör hangi ifadeyi çıkarıyor?",
+          "Какую формулировку убирает редактор?"
+        ],
+        [
+          "An unsupported judgement about motives"
+        ],
+        [
+          "Kayıt yanıtsızlığı gösterir, niyeti değil.",
+          "Документы показывают отсутствие ответа, не мотив."
+        ],
+        [
+          "An unsupported judgement about motives",
+          "The dates of unanswered requests",
+          "The requested reply date"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Mesajı daha güçlü yapan ne?",
+          "Что делает письмо сильнее?"
+        ],
+        [
+          "A clear action, owner and deadline"
+        ],
+        [
+          "Somut sorumluluk ve tarih yanıtlanabilir talep yaratır.",
+          "Конкретные ответственный и срок делают запрос выполнимым."
+        ],
+        [
+          "A clear action, owner and deadline",
+          "A vague threat",
+          "More insulting adjectives"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: To ___, we have not received confirmation.",
+          "Дополните: To ___, we have not received confirmation."
+        ],
+        [
+          "date"
+        ],
+        [
+          "To date bugüne kadar demektir.",
+          "To date означает до настоящего момента."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I would ___ a clear timetable.",
+          "Дополните: I would ___ a clear timetable."
+        ],
+        [
+          "welcome"
+        ],
+        [
+          "Would welcome ölçülü bir taleptir.",
+          "Would welcome выражает сдержанную просьбу."
+        ]
+      ]
+    ],
+    "mistake": [
+      "You obviously do not care about access.",
+      "We have not received replies to our two requests about access.",
+      "Gözlenebilir kaydı bilinmeyen niyetten ayır.",
+      "Отделите наблюдаемый факт от неизвестного мотива."
+    ],
+    "writing": [
+      {
+        "tr": "200–250 sözcüklük üst-kademe e-postası yaz: iki önceki girişim, etki, istenen sorumlu, tarih ve pratik sonraki adım.",
+        "ru": "Напишите письмо 200–250 слов: два предыдущих обращения, последствия, ответственный, срок и практический следующий шаг.",
+        "model": "To date, we have not received confirmation despite two requests. This affects our support arrangements. Please name a contact and confirm the plan by Friday so that we can finalise attendance.",
+        "feedback_tr": "Kısa modeldeki unsurları kanıta dayalı ayrıntılarla geliştir; hukuki tehdit uydurma.",
+        "feedback_ru": "Разверните элементы фактами; не придумывайте юридические угрозы."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A project partner has twice requested confirmation of access arrangements for a public event. The event is approaching, but no responsible contact has been named. In an escalation email, the partner lists the dates of the requests, describes the impact on travel and support planning, and asks for a named contact and a reply by a specific date. The draft originally described the organisation as 'uninterested in access'. An editor removes that judgement because the available record establishes missing replies, not the organisation's motives. The revised message is firmer, not weaker: its requested action and deadline are easier to identify. It also states what practical decision the partner will need to make if confirmation does not arrive, without inventing legal consequences or making a threat.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "tradeoffs-in-policy",
+    "title": [
+      "Politika kararında ödünleşimler",
+      "Компромиссы в политическом решении"
+    ],
+    "outcome": [
+      "Bir seçeneğin yararını ve bedelini ölçütlere göre tartabilirim.",
+      "Могу оценить выгоду и цену варианта по явным критериям."
+    ],
+    "rule": [
+      "Insofar as, to the extent that ve provided that iddianın geçerlilik koşulunu belirler. All else being equal diğer koşulların sabitliği varsayımıdır. Karar ölçütlerini ve kimin hangi maliyeti taşıdığını görünür tut.",
+      "Insofar as, to the extent that, provided that ограничивают применимость тезиса. All else being equal предполагает равенство прочих условий. Покажите критерии и то, кто несёт издержки."
+    ],
+    "form": "to the extent that / at the expense of / provided that",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The option is attractive to the extent that it preserves access.",
+        "Seçenek erişimi koruduğu ölçüde cazip.",
+        "Вариант привлекателен в той мере, в какой сохраняет доступ."
+      ],
+      [
+        "Speed should not come at the expense of clarity.",
+        "Hız açıklık pahasına gelmemeli.",
+        "Скорость не должна достигаться ценой ясности."
+      ],
+      [
+        "The decision depends on which costs are included.",
+        "Karar hangi maliyetlerin dahil edildiğine bağlı.",
+        "Решение зависит от учтённых издержек."
+      ]
+    ],
+    "reading": "A fictional council must choose between a single central advice office and several smaller local sessions. The central office would simplify staffing, but some residents would travel farther and pay more for transport. Local sessions would reduce those journeys, yet maintaining consistent specialist support would be harder. A policy note lists both direct administrative costs and costs shifted onto users. It recommends a mixed arrangement provided that referral routes and responsibilities are clear. The note does not label one option efficient merely because it lowers the council's own budget. Instead, it defines the relevant criteria, identifies who bears each cost and explains what evidence would justify changing the balance later. The conclusion remains conditional because the alternatives distribute benefits and burdens differently.",
+    "dialogue": [
+      "Member: The central office is cheaper for us.",
+      "Analyst: Does that include the cost to residents?",
+      "Member: No, only our staffing budget.",
+      "Analyst: Then we need a wider comparison before calling it more efficient."
+    ],
+    "vocab": [
+      [
+        "trade-off",
+        "ödünleşim",
+        "компромисс между выгодами",
+        "The policy involves a trade-off."
+      ],
+      [
+        "burden",
+        "yük",
+        "бремя",
+        "Consider who carries the burden."
+      ],
+      [
+        "referral",
+        "yönlendirme",
+        "направление",
+        "Keep the referral route clear."
+      ],
+      [
+        "criterion",
+        "ölçüt",
+        "критерий",
+        "Access is an important criterion."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Dar bütçe karşılaştırması neyi dışarıda bırakıyor?",
+          "Что исключает узкое бюджетное сравнение?"
+        ],
+        [
+          "Costs shifted onto residents"
+        ],
+        [
+          "Kullanıcı maliyeti kurum bütçesinde görünmeyebilir.",
+          "Издержки пользователей не видны в бюджете организации."
+        ],
+        [
+          "Costs shifted onto residents",
+          "Every staffing cost",
+          "The existence of an office"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Karışık model hangi koşula bağlı?",
+          "От какого условия зависит смешанная модель?"
+        ],
+        [
+          "Clear referrals and responsibilities"
+        ],
+        [
+          "Öneri belirli uygulama koşulları içerir.",
+          "Рекомендация содержит условия реализации."
+        ],
+        [
+          "Clear referrals and responsibilities",
+          "No specialist support",
+          "Identical travel for everyone"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Speed should not come at the ___ of clarity.",
+          "Дополните: Speed should not come at the ___ of clarity."
+        ],
+        [
+          "expense"
+        ],
+        [
+          "At the expense of bedel/paha bildirir.",
+          "At the expense of — ценой чего-либо."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The option works to the ___ that access is preserved.",
+          "Дополните: The option works to the ___ that access is preserved."
+        ],
+        [
+          "extent"
+        ],
+        [
+          "To the extent that sınır bildirir.",
+          "To the extent that ограничивает применимость."
+        ]
+      ]
+    ],
+    "mistake": [
+      "It costs us less, therefore it has no costs.",
+      "It lowers our spending but may shift costs onto users.",
+      "Maliyeti aktarmak ortadan kaldırmak değildir.",
+      "Перенос издержек не равен их исчезновению."
+    ],
+    "writing": [
+      {
+        "tr": "İki kamu hizmeti seçeneğini 220–260 sözcükle karşılaştır: ölçüt, iki paydaş, ödünleşim ve koşullu öneri.",
+        "ru": "Сравните два варианта услуги в 220–260 словах: критерии, две стороны, компромисс и условная рекомендация.",
+        "model": "A central office may simplify staffing while increasing travel costs for residents. Local sessions improve proximity but complicate specialist support. A mixed model is defensible provided that referral responsibilities are explicit.",
+        "feedback_tr": "Tek paydaşın maliyetini toplam etki gibi sunma.",
+        "feedback_ru": "Не выдавайте издержки одного участника за совокупный эффект."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A fictional council must choose between a single central advice office and several smaller local sessions. The central office would simplify staffing, but some residents would travel farther and pay more for transport. Local sessions would reduce those journeys, yet maintaining consistent specialist support would be harder. A policy note lists both direct administrative costs and costs shifted onto users. It recommends a mixed arrangement provided that referral routes and responsibilities are clear. The note does not label one option efficient merely because it lowers the council's own budget. Instead, it defines the relevant criteria, identifies who bears each cost and explains what evidence would justify changing the balance later. The conclusion remains conditional because the alternatives distribute benefits and burdens differently.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "collocation-precision",
+    "title": [
+      "Kalıp birliktelikleriyle anlam hassasiyeti",
+      "Точность устойчивых сочетаний"
+    ],
+    "outcome": [
+      "Yakın anlamlı kelimeleri doğal birliktelik ve bağlama göre seçebilirim.",
+      "Могу выбирать близкие слова по сочетаемости и контексту."
+    ],
+    "rule": [
+      "Collocation sözcüklerin doğal birlikte kullanımıdır: raise a concern, reach a conclusion, draw a distinction. Eş anlamlı görünen fiiller her isimle değiştirilemez. Sözlük kontrolünde anlam, yapı, register ve örneği birlikte incele; tek çeviri eşitlik değildir.",
+      "Collocation — естественная сочетаемость: raise a concern, reach a conclusion, draw a distinction. Близкие глаголы не взаимозаменяемы с любым именем. В словаре проверяйте смысл, конструкцию, регистр и пример, не только перевод."
+    ],
+    "form": "raise a concern / reach a conclusion / draw a distinction",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "We need to draw a distinction between access and availability.",
+        "Erişim ile mevcut olma arasında ayrım yapmalıyız.",
+        "Нужно провести различие между доступом и наличием."
+      ],
+      [
+        "Several members raised concerns.",
+        "Birkaç üye kaygılarını dile getirdi.",
+        "Несколько участников выразили опасения."
+      ],
+      [
+        "We have not reached a conclusion.",
+        "Henüz sonuca varmadık.",
+        "Мы ещё не пришли к выводу."
+      ]
+    ],
+    "reading": "A translator is revising a policy summary for a mixed international audience. The draft says that the committee 'made a worry' and 'arrived a result'. Readers may infer the intended meaning, but the phrases do not match the usual patterns needed here. She revises them to 'raised a concern' and 'reached a conclusion', then checks whether the selected meanings fit the context. The concern is about access, while the conclusion concerns the next trial, so neither phrase can be replaced by a generic word for feeling or outcome without losing precision. She also keeps the distinction between 'provide access' and 'guarantee access'. The revision treats vocabulary as a network of meanings and grammatical patterns rather than a list of interchangeable translations.",
+    "dialogue": [
+      "Translator: Should I replace every occurrence with a synonym?",
+      "Editor: Not unless the meaning and pattern still fit.",
+      "Translator: Raised a concern sounds more precise here.",
+      "Editor: Yes. Then check what the concern was actually about."
+    ],
+    "vocab": [
+      [
+        "collocation",
+        "sözcük birlikteliği",
+        "сочетаемость",
+        "Check the collocation in context."
+      ],
+      [
+        "distinction",
+        "ayrım",
+        "различие",
+        "Draw a distinction between two concepts."
+      ],
+      [
+        "precision",
+        "anlam kesinliği",
+        "точность",
+        "The revision improves precision."
+      ],
+      [
+        "interchangeable",
+        "birbirinin yerine geçebilir",
+        "взаимозаменяемый",
+        "These expressions are not always interchangeable."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Yalnız eş anlamlı değiştirmek neden yetmez?",
+          "Почему простой замены синонимом недостаточно?"
+        ],
+        [
+          "Meaning and grammatical pattern may change"
+        ],
+        [
+          "Anlam, yapı ve register birlikte kontrol edilmeli.",
+          "Нужно проверять смысл, конструкцию и регистр."
+        ],
+        [
+          "Meaning and grammatical pattern may change",
+          "All synonyms are identical",
+          "Dictionaries never show patterns"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Provide ile guarantee neden ayrılıyor?",
+          "Почему различают provide и guarantee?"
+        ],
+        [
+          "They commit to different strengths of outcome"
+        ],
+        [
+          "Taahhüt gücü farklı olabilir.",
+          "Сила обязательства различается."
+        ],
+        [
+          "They commit to different strengths of outcome",
+          "They are always exact synonyms",
+          "Only one is an English word"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We need to ___ a distinction.",
+          "Дополните: We need to ___ a distinction."
+        ],
+        [
+          "draw"
+        ],
+        [
+          "Draw a distinction doğal birlikteliktir.",
+          "Устойчивое сочетание: draw a distinction."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The committee has not ___ a conclusion. (reach)",
+          "Дополните: The committee has not ___ a conclusion. (reach)"
+        ],
+        [
+          "reached"
+        ],
+        [
+          "Reach a conclusion; perfectte reached.",
+          "Reach a conclusion; в perfect — reached."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The committee made a worry.",
+      "The committee raised a concern.",
+      "Bu anlamda raise a concern doğal kalıptır.",
+      "Для этого смысла естественно raise a concern."
+    ],
+    "writing": [
+      {
+        "tr": "Bir karar notunda üç kalıp kullan: raise a concern, draw a distinction, reach a conclusion. Her birini farklı işlevde kullan.",
+        "ru": "Используйте в записке raise a concern, draw a distinction, reach a conclusion с разными функциями.",
+        "model": "Members raised a concern about access. We drew a distinction between service availability and practical usability. We have not reached a conclusion because the trial did not include all user groups.",
+        "feedback_tr": "Kalıpları anlamlı bağlamda kullan; yalnız yan yana listeleme.",
+        "feedback_ru": "Включите сочетания в связный контекст, не перечисляйте их."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A translator is revising a policy summary for a mixed international audience. The draft says that the committee 'made a worry' and 'arrived a result'. Readers may infer the intended meaning, but the phrases do not match the usual patterns needed here. She revises them to 'raised a concern' and 'reached a conclusion', then checks whether the selected meanings fit the context. The concern is about access, while the conclusion concerns the next trial, so neither phrase can be replaced by a generic word for feeling or outcome without losing precision. She also keeps the distinction between 'provide access' and 'guarantee access'. The revision treats vocabulary as a network of meanings and grammatical patterns rather than a list of interchangeable translations.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "cohesion-and-ambiguity",
+    "title": [
+      "Metinde referans ve belirsizlik",
+      "Связность и неоднозначные отсылки"
+    ],
+    "outcome": [
+      "This, which ve they gibi referansları okur için açık tutabilirim.",
+      "Могу сохранять ясные отсылки this, which, they."
+    ],
+    "rule": [
+      "Cohesion sözcük tekrarı, zamir, bağlaç ve bilgi sırasıyla kurulur. This + isim önceki önermeyi daha açık sınıflandırabilir: this delay. Bir zamir iki gruba da gidebiliyorsa adı yinele. Akıcılık ve açıklık aynı ölçüt değildir.",
+      "Связность создаётся повторами, местоимениями, союзами и порядком информации. This + имя может уточнить предыдущую мысль: this delay. Если местоимение относится к двум группам, повторите имя. Плавность не равна ясности."
+    ],
+    "form": "this delay / this proposal / they → name the group",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "This delay affected the training schedule.",
+        "Bu gecikme eğitim takvimini etkiledi.",
+        "Эта задержка повлияла на расписание обучения."
+      ],
+      [
+        "The tutors contacted the students because the students needed help.",
+        "Öğrenciler yardıma ihtiyaç duyduğu için eğitmenler onlarla iletişime geçti.",
+        "Преподаватели связались со студентами, потому что студентам нужна была помощь."
+      ],
+      [
+        "The proposal, not the finding, was rejected.",
+        "Bulgu değil öneri reddedildi.",
+        "Отклонили предложение, не результат исследования."
+      ]
+    ],
+    "reading": "A report says that tutors contacted students after they missed two sessions. The writer means the students missed the sessions, but the pronoun could point to the tutors. In another paragraph, 'This was rejected' follows both a finding and a proposed response, leaving the reader unsure what the committee rejected. An editor replaces the first pronoun with the relevant group and writes 'This proposal was rejected' in the second sentence. The added words make the logic easier to follow without changing the evidence. She then checks the whole paragraph, since fixing one sentence can reveal another unclear link. The exercise illustrates why advanced editing is not merely shortening: sometimes precision requires deliberate repetition and an explicit label for the relationship between ideas.",
+    "dialogue": [
+      "Writer: They refers to the students, of course.",
+      "Editor: You know that, but the sentence allows another reading.",
+      "Writer: Should I repeat the group name?",
+      "Editor: Yes, especially where responsibility changes the meaning."
+    ],
+    "vocab": [
+      [
+        "cohesion",
+        "metin bağlaşıklığı",
+        "связность",
+        "Cohesion helps the reader follow references."
+      ],
+      [
+        "referent",
+        "gönderilen varlık",
+        "референт",
+        "The referent of they is unclear."
+      ],
+      [
+        "ambiguity",
+        "anlam belirsizliği",
+        "неоднозначность",
+        "Remove an unintended ambiguity."
+      ],
+      [
+        "deliberate",
+        "bilinçli",
+        "намеренный",
+        "Deliberate repetition can improve clarity."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "They hangi iki gruba gönderilebilir?",
+          "К каким двум группам может относиться they?"
+        ],
+        [
+          "Tutors or students"
+        ],
+        [
+          "İki çoğul isim aynı bağlamda var.",
+          "В контексте есть две группы во множественном числе."
+        ],
+        [
+          "Tutors or students",
+          "Only buildings",
+          "Only documents"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "This proposal neyi düzeltiyor?",
+          "Что исправляет This proposal?"
+        ],
+        [
+          "Whether the rejected item was a finding or response"
+        ],
+        [
+          "Önceki iki önerme arasından nesneyi seçer.",
+          "Выбирает предмет из двух предыдущих идей."
+        ],
+        [
+          "Whether the rejected item was a finding or response",
+          "The number of sessions",
+          "The spelling of tutors"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: This ___ affected the training schedule. (gecikme)",
+          "Дополните: This ___ affected the training schedule. (задержка)"
+        ],
+        [
+          "delay"
+        ],
+        [
+          "İsim eklemek referansı sınıflandırır.",
+          "Существительное уточняет отсылку."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The referent of the pronoun is ___. (açık değil)",
+          "Дополните: The referent of the pronoun is ___. (неясный)"
+        ],
+        [
+          "unclear"
+        ],
+        [
+          "Unclear açık olmayan demektir.",
+          "Unclear означает неясный."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Tutors contacted students after they missed sessions. (kimin kaçırdığı önemliyse)",
+      "Tutors contacted students after the students missed sessions.",
+      "Kritik özne ilişkisinde grubu adlandır.",
+      "Назовите группу, если субъект важен для смысла."
+    ],
+    "writing": [
+      {
+        "tr": "İki grup ve iki öneri içeren 150–180 sözcüklük bir paragraf yaz; zamir referanslarını kontrol edip iki düzeltmeni açıkla.",
+        "ru": "Напишите 150–180 слов с двумя группами и предложениями; проверьте местоимения и объясните две правки.",
+        "model": "The tutors contacted the students after the students missed two sessions. The committee considered a finding and a proposed response. This proposal, rather than the finding, was rejected.",
+        "feedback_tr": "Okur hangi kişi/önermeye gidileceğini tahmin etmek zorunda kalmasın.",
+        "feedback_ru": "Не заставляйте читателя угадывать адресат отсылки."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A report says that tutors contacted students after they missed two sessions. The writer means the students missed the sessions, but the pronoun could point to the tutors. In another paragraph, 'This was rejected' follows both a finding and a proposed response, leaving the reader unsure what the committee rejected. An editor replaces the first pronoun with the relevant group and writes 'This proposal was rejected' in the second sentence. The added words make the logic easier to follow without changing the evidence. She then checks the whole paragraph, since fixing one sentence can reveal another unclear link. The exercise illustrates why advanced editing is not merely shortening: sometimes precision requires deliberate repetition and an explicit label for the relationship between ideas.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "capstone-briefing",
+    "title": [
+      "C1 bütünleşik karar brifingi",
+      "Итоговая аналитическая записка C1"
+    ],
+    "outcome": [
+      "Kanıt, karşı görüş ve uygulama koşullarını bütünleşik bir öneride kullanabilirim.",
+      "Могу объединить данные, возражения и условия реализации в рекомендации."
+    ],
+    "rule": [
+      "İleri düzey görev tek bir zor yapıyı sergilemek değil; doğru bilgi seçimi, tutarlı argüman, uygun register ve anlamı koruyan sentezdir. Öneriyi bulgudan ayır, belirsizliği açıkla ve uygulamada kimin ne yapacağını belirt.",
+      "Продвинутая задача требует не демонстрации одной сложной формы, а отбора информации, связного аргумента, регистра и точного синтеза. Разделите рекомендацию и данные, объясните неопределённость и ответственность."
+    ],
+    "form": "Evidence → options → trade-offs → conditional recommendation → review",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The evidence supports a limited trial, not immediate replacement.",
+        "Kanıt hemen değiştirmeyi değil sınırlı denemeyi destekliyor.",
+        "Данные поддерживают ограниченную пробу, не немедленную замену."
+      ],
+      [
+        "What matters is whether excluded users can access support.",
+        "Önemli olan dışarıda kalanların desteğe erişebilmesi.",
+        "Важно, смогут ли исключённые пользователи получить помощь."
+      ],
+      [
+        "Should the review reveal unequal access, the plan must be revised.",
+        "İnceleme eşitsiz erişim gösterirse plan düzeltilmeli.",
+        "Если обзор выявит неравный доступ, план нужно пересмотреть."
+      ]
+    ],
+    "reading": "A fictional adult-learning centre is considering replacing printed information packs with an online portal. A survey of current students favours the portal, while interviews with potential learners reveal concerns about internet access and unfamiliar forms. Staff expect faster updates, but they also identify additional support work. The director requests a briefing that distinguishes evidence from preference, recognises the convenience argument and considers who might be excluded. A useful recommendation could propose a limited trial with printed alternatives, a named support contact and agreed review criteria. It should state what would count as success, what information remains missing and what would trigger revision. No source establishes that a portal alone improves learning. The briefing's task is therefore to support a proportionate decision under uncertainty, not to produce a confident slogan for a solution that has already been chosen.",
+    "dialogue": [
+      "Director: Do the sources justify immediate replacement?",
+      "Analyst: They support a trial, not a guarantee of equal access.",
+      "Director: What would make the trial accountable?",
+      "Analyst: Clear alternatives, a named owner and criteria for revision."
+    ],
+    "vocab": [
+      [
+        "proportionate",
+        "ölçülü",
+        "соразмерный",
+        "The response should be proportionate to the evidence."
+      ],
+      [
+        "briefing",
+        "karar brifingi",
+        "аналитическая записка",
+        "Prepare a briefing for the director."
+      ],
+      [
+        "trigger",
+        "tetiklemek",
+        "запускать",
+        "Define what would trigger a review."
+      ],
+      [
+        "criterion",
+        "ölçüt",
+        "критерий",
+        "Choose a criterion before evaluating success."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Kaynaklar neyi kanıtlamıyor?",
+          "Чего источники не устанавливают?"
+        ],
+        [
+          "That a portal alone improves learning"
+        ],
+        [
+          "Tercih ve öğrenme sonucu aynı ölçüm değildir.",
+          "Предпочтение и результат обучения — разные измерения."
+        ],
+        [
+          "That a portal alone improves learning",
+          "That some students prefer a portal",
+          "That access concerns exist"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hesap verebilir deneme için ne gerekir?",
+          "Что нужно для подотчётной пробы?"
+        ],
+        [
+          "Named responsibility and agreed review criteria"
+        ],
+        [
+          "Sorumlu ve ölçütler sonradan uydurulmamalı.",
+          "Ответственность и критерии задаются заранее."
+        ],
+        [
+          "Named responsibility and agreed review criteria",
+          "Only a confident slogan",
+          "Removing every alternative first"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: What matters ___ whether support is accessible.",
+          "Дополните: What matters ___ whether support is accessible."
+        ],
+        [
+          "is"
+        ],
+        [
+          "What-cleft is ile tamamlanır.",
+          "What-cleft дополняется is."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ the review reveal unequal access, revise the plan.",
+          "Дополните: ___ the review reveal unequal access, revise the plan."
+        ],
+        [
+          "Should"
+        ],
+        [
+          "Gelecek olasılık için should inversion.",
+          "Для возможного условия — инверсия с should."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Students prefer the portal, so it proves learning will improve.",
+      "Student preference supports considering a portal, but learning effects require separate evidence.",
+      "Tercih ölçümünü öğrenme kazanımı diye etiketleme.",
+      "Не переименовывайте предпочтение в учебный результат."
+    ],
+    "writing": [
+      {
+        "tr": "250–300 sözcüklük yönetici brifingi yaz: iki kaynağın sentezi, karşı görüş, koşullu öneri, sorumlu ve gözden geçirme ölçütleri.",
+        "ru": "Напишите записку 250–300 слов: синтез двух источников, возражение, условная рекомендация, ответственный и критерии пересмотра.",
+        "model": "The available evidence supports a limited portal trial with printed alternatives. Current students value convenience, whereas potential learners identify access barriers. A named support lead should record unresolved requests. Should the review reveal unequal access, the plan must be revised before wider adoption.",
+        "feedback_tr": "İnsan değerlendirmesi; görev, anlam/kanıt doğruluğu, örgü ve dil/register ölçütleriyle ayrı geri bildirim verilir. Bu görev CEFR sertifikası değildir.",
+        "feedback_ru": "Оценка человеком по задаче, смыслу/данным, организации и языку/регистру; это не сертификация CEFR."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A fictional adult-learning centre is considering replacing printed information packs with an online portal. A survey of current students favours the portal, while interviews with potential learners reveal concerns about internet access and unfamiliar forms. Staff expect faster updates, but they also identify additional support work. The director requests a briefing that distinguishes evidence from preference, recognises the convenience argument and considers who might be excluded. A useful recommendation could propose a limited trial with printed alternatives, a named support contact and agreed review criteria. It should state what would count as success, what information remains missing and what would trigger revision. No source establishes that a portal alone improves learning. The briefing's task is therefore to support a proportionate decision under uncertainty, not to produce a confident slogan for a solution that has already been chosen.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  }
+]

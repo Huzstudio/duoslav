@@ -1,0 +1,2402 @@
+[
+  {
+    "slug": "new-neighbour",
+    "title": [
+      "Yeni komşuyla tanışma",
+      "Знакомство с новым соседом"
+    ],
+    "outcome": [
+      "Adını, nereli olduğunu ve yaşadığın yeri söyleyebilirim.",
+      "Могу представиться, назвать страну и место жительства."
+    ],
+    "rule": [
+      "Kimlik ve durum için be kullan: I am, you are, he/she is. Nereli olduğun from, yaşadığın şehir in ile gelir. Soru kurarken be öznenin önüne geçer; ayrıca do eklenmez.",
+      "Для имени и состояния используйте be: I am, you are, he/she is. Происхождение выражается с from, город проживания — с in. В вопросе be стоит перед подлежащим без do."
+    ],
+    "form": "I am … / Where are you from? / Are you new here?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I'm Deniz.",
+        "Ben Deniz.",
+        "Я Дениз."
+      ],
+      [
+        "She is from Ankara.",
+        "O Ankaralı.",
+        "Она из Анкары."
+      ],
+      [
+        "Are you our new neighbour?",
+        "Yeni komşumuz sen misin?",
+        "Вы наш новый сосед?"
+      ]
+    ],
+    "reading": "Deniz is new in Bristol. She is from Ankara, but her home is now in a small street near the station. Her neighbour is Leo. He is a teacher. They are not colleagues, but they are both new to the street. Leo says hello and asks her name.",
+    "dialogue": [
+      "Leo: Hello! Are you new here?",
+      "Deniz: Yes, I am. My name is Deniz.",
+      "Leo: Nice to meet you. Where are you from?",
+      "Deniz: I am from Ankara. And you?"
+    ],
+    "vocab": [
+      [
+        "neighbour",
+        "komşu",
+        "сосед",
+        "My neighbour is Leo."
+      ],
+      [
+        "street",
+        "sokak",
+        "улица",
+        "Our street is near the station."
+      ],
+      [
+        "colleague",
+        "iş arkadaşı",
+        "коллега",
+        "Leo is not my colleague."
+      ],
+      [
+        "both",
+        "her ikisi",
+        "оба",
+        "We are both new here."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Deniz şimdi nerede yaşıyor?",
+          "Где сейчас живёт Дениз?"
+        ],
+        [
+          "Bristol"
+        ],
+        [
+          "Metin eski memleketle yeni evi ayırıyor.",
+          "В тексте различаются родной город и новый дом."
+        ],
+        [
+          "Bristol",
+          "Ankara",
+          "London"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Leo kim?",
+          "Кто такой Лео?"
+        ],
+        [
+          "A teacher"
+        ],
+        [
+          "He is a teacher açıkça verilmiş.",
+          "В тексте прямо сказано He is a teacher."
+        ],
+        [
+          "A teacher",
+          "A doctor",
+          "A student"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: She ___ from Ankara.",
+          "Дополните: She ___ from Ankara."
+        ],
+        [
+          "is"
+        ],
+        [
+          "She ile is kullanılır.",
+          "С she используется is."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Soru yap: You are new here.",
+          "Задайте вопрос: You are new here."
+        ],
+        [
+          "Are you new here?"
+        ],
+        [
+          "Be öznenin önüne geçer.",
+          "Be переносится перед подлежащим."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Do you are new?",
+      "Are you new?",
+      "Be sorusunda do yoktur.",
+      "В вопросе с be нет do."
+    ],
+    "writing": [
+      {
+        "tr": "Yeni komşuna üç cümleyle kendini tanıt: ad, şehir ve bir meslek. Gerçek kişisel bilgi vermek zorunda değilsin.",
+        "ru": "Представьтесь новому соседу в трёх предложениях: имя, город, профессия. Можно выдумать данные.",
+        "model": "My name is Lina. I am from Izmir. I am a designer.",
+        "feedback_tr": "Üç bilgi de var mı? I am yapısına bak.",
+        "feedback_ru": "Есть ли все три пункта? Проверьте I am."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Deniz is new in Bristol. She is from Ankara, but her home is now in a small street near the station. Her neighbour is Leo. He is a teacher. They are not colleagues, but they are both new to the street. Leo says hello and asks her name.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "morning-routine",
+    "title": [
+      "Bir iş gününü anlatma",
+      "Описание рабочего дня"
+    ],
+    "outcome": [
+      "Günlük rutinimi anlatıp birine rutinini sorabilirim.",
+      "Могу рассказать о распорядке и спросить о чужом."
+    ],
+    "rule": [
+      "Rutinlerde present simple kullanılır. I/you/we/they ile yalın fiil, he/she/it ile genellikle -s gelir. Soruda do/does kullan; does sonrasında fiile ikinci kez -s ekleme.",
+      "Для привычных действий используется present simple. С he/she/it обычно добавляется -s. В вопросах нужен do/does; после does глагол остаётся без -s."
+    ],
+    "form": "I start / She starts / Does she start?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I start work at nine.",
+        "İşe dokuzda başlarım.",
+        "Я начинаю работу в девять."
+      ],
+      [
+        "Mira walks to work.",
+        "Mira işe yürür.",
+        "Мира ходит на работу пешком."
+      ],
+      [
+        "Does she work on Sundays?",
+        "Pazarları çalışır mı?",
+        "Она работает по воскресеньям?"
+      ]
+    ],
+    "reading": "Mira works in a bookshop. She opens the shop at nine and has lunch at one. She walks to work because the shop is near her flat. Her brother starts work at seven. They have dinner together, but they do not work in the same place.",
+    "dialogue": [
+      "Ali: What time do you start work?",
+      "Mira: I start at nine.",
+      "Ali: Does your brother start at nine too?",
+      "Mira: No, he starts at seven."
+    ],
+    "vocab": [
+      [
+        "routine",
+        "rutin",
+        "распорядок",
+        "My morning routine is simple."
+      ],
+      [
+        "together",
+        "birlikte",
+        "вместе",
+        "We have dinner together."
+      ],
+      [
+        "start",
+        "başlamak",
+        "начинать",
+        "I start work at nine."
+      ],
+      [
+        "bookshop",
+        "kitapçı",
+        "книжный магазин",
+        "She works in a bookshop."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Mira işe nasıl gidiyor?",
+          "Как Мира добирается на работу?"
+        ],
+        [
+          "She walks."
+        ],
+        [
+          "Shop evine yakın; walks ifadesi kullanılmış.",
+          "Магазин рядом, и в тексте сказано walks."
+        ],
+        [
+          "She walks.",
+          "She takes a taxi.",
+          "She drives."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Kardeşi kaçta başlıyor?",
+          "Когда начинает её брат?"
+        ],
+        [
+          "At seven"
+        ],
+        [
+          "Mira ile kardeşinin saatlerini karıştırma.",
+          "Не путайте время Миры и её брата."
+        ],
+        [
+          "At seven",
+          "At nine",
+          "At one"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Mira ___ in a bookshop. (work)",
+          "Дополните: Mira ___ in a bookshop. (work)"
+        ],
+        [
+          "works"
+        ],
+        [
+          "Tekil üçüncü kişi work+s.",
+          "Третье лицо: work+s."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ your brother start at seven?",
+          "Дополните: ___ your brother start at seven?"
+        ],
+        [
+          "Does"
+        ],
+        [
+          "Your brother tekil; does ardından start yalındır.",
+          "Your brother — единственное число; после does стоит start."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Does she starts at nine?",
+      "Does she start at nine?",
+      "Does kişi ekini taşır.",
+      "Показатель лица уже в does."
+    ],
+    "writing": [
+      {
+        "tr": "Kendi kurgusal iş gününü dört cümleyle anlat. Başlama saati, öğle yemeği ve ulaşım biçimini ekle.",
+        "ru": "Опишите вымышленный рабочий день в четырёх предложениях: начало, обед и дорога.",
+        "model": "I start work at eight. I take the bus. I have lunch at twelve. I finish at five.",
+        "feedback_tr": "Rutinlerde yalın fiil; saatlerden önce at kullan.",
+        "feedback_ru": "Проверьте present simple и at перед временем."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Mira works in a bookshop. She opens the shop at nine and has lunch at one. She walks to work because the shop is near her flat. Her brother starts work at seven. They have dinner together, but they do not work in the same place.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "cafe-order",
+    "title": [
+      "Kafede sipariş verme",
+      "Заказ в кафе"
+    ],
+    "outcome": [
+      "Kibarca içecek isteyip fiyat sorabilirim.",
+      "Могу вежливо заказать напиток и спросить цену."
+    ],
+    "rule": [
+      "İstekte I would like kibar bir kalıptır. Sayılabilir tekil ürünle a/an kullan. How much is it? tek ürünün fiyatını sorar. Can I have …? sipariş için doğal bir alternatiftir.",
+      "I would like — вежливая просьба. Перед исчисляемым предметом в единственном числе нужен a/an. How much is it? спрашивает цену. Can I have …? — ещё один естественный вариант."
+    ],
+    "form": "I'd like a tea, please. / How much is it?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I would like a coffee.",
+        "Bir kahve istiyorum.",
+        "Я хотел(а) бы кофе."
+      ],
+      [
+        "Can I have an orange juice?",
+        "Bir portakal suyu alabilir miyim?",
+        "Можно апельсиновый сок?"
+      ],
+      [
+        "How much is it?",
+        "Ne kadar?",
+        "Сколько это стоит?"
+      ]
+    ],
+    "reading": "Nora visits a small cafe before work. She asks for a tea and a cheese sandwich. The tea is two pounds, and the sandwich is four pounds. She pays six pounds in total. She wants to sit inside because it is cold outside. The server gives her a cup and a plate.",
+    "dialogue": [
+      "Server: What would you like?",
+      "Nora: A tea and a cheese sandwich, please.",
+      "Server: Eat in or take away?",
+      "Nora: Eat in, please."
+    ],
+    "vocab": [
+      [
+        "sandwich",
+        "sandviç",
+        "сэндвич",
+        "The sandwich is four pounds."
+      ],
+      [
+        "inside",
+        "içeride",
+        "внутри",
+        "I want to sit inside."
+      ],
+      [
+        "cup",
+        "fincan",
+        "чашка",
+        "Here is your cup."
+      ],
+      [
+        "total",
+        "toplam",
+        "итог",
+        "The total is six pounds."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Nora neden içeride oturuyor?",
+          "Почему Нора садится внутри?"
+        ],
+        [
+          "It is cold outside."
+        ],
+        [
+          "Because gerekçeyi verir.",
+          "Причина указана после because."
+        ],
+        [
+          "It is cold outside.",
+          "It is sunny outside.",
+          "The cafe is closed."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Toplam ne ödüyor?",
+          "Сколько она платит всего?"
+        ],
+        [
+          "Six pounds"
+        ],
+        [
+          "İki artı dört altı eder.",
+          "Два плюс четыре равно шести."
+        ],
+        [
+          "Six pounds",
+          "Two pounds",
+          "Four pounds"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I would ___ a tea, please.",
+          "Дополните: I would ___ a tea, please."
+        ],
+        [
+          "like"
+        ],
+        [
+          "Would like istek bildirir.",
+          "Would like выражает желание."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Can I have ___ orange juice?",
+          "Дополните: Can I have ___ orange juice?"
+        ],
+        [
+          "an"
+        ],
+        [
+          "Orange sesli bir sesle başlar.",
+          "Orange начинается с гласного звука."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I like a tea, please.",
+      "I would like a tea, please.",
+      "Like genel beğeni; would like şimdiki istektir.",
+      "Like — предпочтение, would like — текущий заказ."
+    ],
+    "writing": [
+      {
+        "tr": "Bir içecek ve yiyecek sipariş et; paket istediğini söyle ve fiyatı sor.",
+        "ru": "Закажите напиток и еду, попросите навынос и спросите цену.",
+        "model": "Can I have a coffee and a sandwich, please? To take away, please. How much is it?",
+        "feedback_tr": "Kibarlık, ürünler ve fiyat sorusu mevcut mu?",
+        "feedback_ru": "Проверьте вежливость, заказ и вопрос о цене."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Nora visits a small cafe before work. She asks for a tea and a cheese sandwich. The tea is two pounds, and the sandwich is four pounds. She pays six pounds in total. She wants to sit inside because it is cold outside. The server gives her a cup and a plate.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "find-library",
+    "title": [
+      "Kütüphaneye yol sorma",
+      "Дорога в библиотеку"
+    ],
+    "outcome": [
+      "Basit yön tarifini anlayıp yer sorabilirim.",
+      "Могу спросить дорогу и понять простые указания."
+    ],
+    "rule": [
+      "Konum için next to, opposite ve between kullanılır. Yol tarifinde yalın fiille başla: Turn left, go straight. Where is …? tek bir yerin konumunu sorar. Between iki dayanak ister.",
+      "Для положения подходят next to, opposite, between. Указания начинаются с глагола: Turn left, go straight. Where is …? спрашивает о месте. Between требует двух ориентиров."
+    ],
+    "form": "Where is …? / Turn left. / It is next to …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Where is the library?",
+        "Kütüphane nerede?",
+        "Где библиотека?"
+      ],
+      [
+        "Turn right at the bank.",
+        "Bankadan sağa dön.",
+        "Поверните направо у банка."
+      ],
+      [
+        "It is opposite the park.",
+        "Parkın karşısında.",
+        "Это напротив парка."
+      ]
+    ],
+    "reading": "The town library is not near the station. To get there, go straight along King Street and turn left at the bank. The library is between a bakery and a post office. The park is opposite the library. A bus stops outside the post office every morning.",
+    "dialogue": [
+      "Visitor: Excuse me, where is the library?",
+      "Local: Go straight and turn left at the bank.",
+      "Visitor: Is it next to the bakery?",
+      "Local: Yes, between the bakery and the post office."
+    ],
+    "vocab": [
+      [
+        "opposite",
+        "karşısında",
+        "напротив",
+        "The park is opposite the library."
+      ],
+      [
+        "between",
+        "arasında",
+        "между",
+        "The library is between two shops."
+      ],
+      [
+        "straight",
+        "dümdüz",
+        "прямо",
+        "Go straight along King Street."
+      ],
+      [
+        "bakery",
+        "fırın",
+        "пекарня",
+        "The bakery sells bread."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Bankada ne yapmalısın?",
+          "Что нужно сделать у банка?"
+        ],
+        [
+          "Turn left"
+        ],
+        [
+          "Metindeki yön left.",
+          "В тексте указано left."
+        ],
+        [
+          "Turn left",
+          "Turn right",
+          "Stop and go home"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Kütüphanenin karşısında ne var?",
+          "Что напротив библиотеки?"
+        ],
+        [
+          "The park"
+        ],
+        [
+          "Bakery yanındadır, park karşısındadır.",
+          "Пекарня рядом, парк напротив."
+        ],
+        [
+          "The park",
+          "The station",
+          "The bank"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The library is ___ the bakery and the post office.",
+          "Дополните: The library is ___ the bakery and the post office."
+        ],
+        [
+          "between"
+        ],
+        [
+          "İki yerin arasında: between.",
+          "Между двумя объектами: between."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Nazik başlangıç: ___ me, where is the library?",
+          "Вежливое начало: ___ me, where is the library?"
+        ],
+        [
+          "Excuse"
+        ],
+        [
+          "Excuse me dikkat istemenin kibar yoludur.",
+          "Excuse me — вежливое привлечение внимания."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Where the library is?",
+      "Where is the library?",
+      "Doğrudan soruda be öznenin önüne gelir.",
+      "В прямом вопросе be стоит перед подлежащим."
+    ],
+    "writing": [
+      {
+        "tr": "İstasyondan bir mağazaya üç adımda yol tarif et. En az bir dönüş ve bir konum ifadesi kullan.",
+        "ru": "Опишите дорогу от вокзала до магазина в три шага, используя поворот и положение.",
+        "model": "Go straight along Green Street. Turn right at the cafe. The shop is next to the bank.",
+        "feedback_tr": "Yönler tutarlı mı? Turn ve go yalın mı?",
+        "feedback_ru": "Логичны ли указания? Используются ли go и turn?"
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "The town library is not near the station. To get there, go straight along King Street and turn left at the bank. The library is between a bakery and a post office. The park is opposite the library. A bus stops outside the post office every morning.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "home-tour",
+    "title": [
+      "Evi gezdirme",
+      "Экскурсия по дому"
+    ],
+    "outcome": [
+      "Bir evde nelerin bulunduğunu söyleyebilirim.",
+      "Могу рассказать, что есть в доме."
+    ],
+    "rule": [
+      "There is tekil, there are çoğul varlıkları tanıtır. Olumsuzda is not/are not kullanılır. Soru Is there …? veya Are there …? olur; çoğul isimde -s unutulmamalıdır.",
+      "There is вводит единственное число, there are — множественное. В отрицании используются is not/are not. Вопросы: Is there …? и Are there …? Не забывайте множественное -s."
+    ],
+    "form": "There is a … / There are two … / Is there …?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "There is a small kitchen.",
+        "Küçük bir mutfak var.",
+        "Есть маленькая кухня."
+      ],
+      [
+        "There are two bedrooms.",
+        "İki yatak odası var.",
+        "Есть две спальни."
+      ],
+      [
+        "There isn't a garden.",
+        "Bahçe yok.",
+        "Сада нет."
+      ]
+    ],
+    "reading": "Lina lives in a flat above a shop. There are two bedrooms and a small kitchen. There is a desk in the living room, but there is not a desk in her bedroom. The bathroom is next to the kitchen. There is no garden, but there is a balcony with three plants.",
+    "dialogue": [
+      "Sam: Is there a garden?",
+      "Lina: No, but there is a balcony.",
+      "Sam: Are there two bedrooms?",
+      "Lina: Yes, one is mine and one is for guests."
+    ],
+    "vocab": [
+      [
+        "bedroom",
+        "yatak odası",
+        "спальня",
+        "There are two bedrooms."
+      ],
+      [
+        "balcony",
+        "balkon",
+        "балкон",
+        "There are plants on the balcony."
+      ],
+      [
+        "above",
+        "üstünde",
+        "над",
+        "The flat is above a shop."
+      ],
+      [
+        "guest",
+        "misafir",
+        "гость",
+        "This room is for a guest."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Lina nerede çalışabilir?",
+          "Где Лина может работать за столом?"
+        ],
+        [
+          "In the living room"
+        ],
+        [
+          "Desk oturma odasında.",
+          "Стол находится в гостиной."
+        ],
+        [
+          "In the living room",
+          "In the garden",
+          "In the bathroom"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Balkonda kaç bitki var?",
+          "Сколько растений на балконе?"
+        ],
+        [
+          "Three"
+        ],
+        [
+          "Three plants ifadesine dikkat.",
+          "В тексте three plants."
+        ],
+        [
+          "Three",
+          "Two",
+          "One"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: There ___ two bedrooms.",
+          "Дополните: There ___ two bedrooms."
+        ],
+        [
+          "are"
+        ],
+        [
+          "Two bedrooms çoğul.",
+          "Two bedrooms — множественное число."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Soru yap: There is a balcony.",
+          "Поставьте вопрос: There is a balcony."
+        ],
+        [
+          "Is there a balcony?"
+        ],
+        [
+          "Is ile there yer değiştirir.",
+          "Is и there меняются местами."
+        ]
+      ]
+    ],
+    "mistake": [
+      "There is two bedrooms.",
+      "There are two bedrooms.",
+      "Çoğul varlıkla are gerekir.",
+      "Для множественного числа нужно are."
+    ],
+    "writing": [
+      {
+        "tr": "Bir evi dört cümleyle tanıt. En az iki var olan ve bir bulunmayan özellik belirt.",
+        "ru": "Опишите дом в четырёх предложениях: минимум два имеющихся объекта и один отсутствующий.",
+        "model": "There is a kitchen. There are three bedrooms. There is a table by the window. There is not a garage.",
+        "feedback_tr": "Tekil/çoğul uyumunu ve olumsuz bilgiyi kontrol et.",
+        "feedback_ru": "Проверьте число и отрицание."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Lina lives in a flat above a shop. There are two bedrooms and a small kitchen. There is a desk in the living room, but there is not a desk in her bedroom. The bathroom is next to the kitchen. There is no garden, but there is a balcony with three plants.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "market-list",
+    "title": [
+      "Pazarda alışveriş listesi",
+      "Список покупок на рынке"
+    ],
+    "outcome": [
+      "Yiyecek miktarı sorup ihtiyaçlarımı söyleyebilirim.",
+      "Могу спросить количество продуктов и сказать, что нужно."
+    ],
+    "rule": [
+      "Sayılabilir isimlerle many, sayı ve çoğul kullanılır; sayılamayanlarla much kullanılır. Some olumlu miktar, any çoğu olumsuz ve soruda görülür. Ekmek gibi maddelerde a loaf of gibi birim ekleyebilirsin.",
+      "С исчисляемыми существительными используются many, числа и множественное число; с неисчисляемыми — much. Some обычно вводит количество в утверждении, any — в вопросах и отрицаниях. Единицы вроде a loaf of помогают считать вещество."
+    ],
+    "form": "How many apples? / How much rice? / some / any",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "We need some rice.",
+        "Biraz pirince ihtiyacımız var.",
+        "Нам нужен рис."
+      ],
+      [
+        "How many apples do you want?",
+        "Kaç elma istiyorsun?",
+        "Сколько яблок вы хотите?"
+      ],
+      [
+        "We don't have any milk.",
+        "Hiç sütümüz yok.",
+        "У нас нет молока."
+      ]
+    ],
+    "reading": "Omar and his sister go to the market on Saturday. They need six apples, some rice and a loaf of bread. They do not buy milk because there is some at home. The apples are for a picnic. They have a bag, so they do not need a new one.",
+    "dialogue": [
+      "Seller: How many apples would you like?",
+      "Omar: Six, please. And some rice.",
+      "Seller: Do you need a bag?",
+      "Omar: No, thanks. We have one."
+    ],
+    "vocab": [
+      [
+        "rice",
+        "pirinç",
+        "рис",
+        "We need some rice."
+      ],
+      [
+        "loaf",
+        "somun",
+        "буханка",
+        "I buy a loaf of bread."
+      ],
+      [
+        "bag",
+        "çanta",
+        "сумка",
+        "We have a shopping bag."
+      ],
+      [
+        "market",
+        "pazar",
+        "рынок",
+        "We go to the market on Saturday."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Neden süt almıyorlar?",
+          "Почему они не покупают молоко?"
+        ],
+        [
+          "There is some at home."
+        ],
+        [
+          "Metin yalnızca evde süt olduğunu söyler.",
+          "В тексте сказано только, что молоко есть дома."
+        ],
+        [
+          "There is some at home.",
+          "They dislike milk.",
+          "The market has no milk."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Elmalar ne için?",
+          "Для чего яблоки?"
+        ],
+        [
+          "A picnic"
+        ],
+        [
+          "Apples are for a picnic.",
+          "Яблоки предназначены для пикника."
+        ],
+        [
+          "A picnic",
+          "A shop window",
+          "A school test"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: How ___ apples do you want?",
+          "Дополните: How ___ apples do you want?"
+        ],
+        [
+          "many"
+        ],
+        [
+          "Apples sayılabilir çoğuldur.",
+          "Apples — исчисляемое множественное."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: How ___ rice do we need?",
+          "Дополните: How ___ rice do we need?"
+        ],
+        [
+          "much"
+        ],
+        [
+          "Rice bu bağlamda sayılamaz.",
+          "Rice здесь неисчисляемое."
+        ]
+      ]
+    ],
+    "mistake": [
+      "six rice",
+      "some rice",
+      "Rice tane sayısıyla kullanılmaz; ölçü belirt.",
+      "Для rice нужна мера, а не число без единицы."
+    ],
+    "writing": [
+      {
+        "tr": "Piknik için alışveriş listeni üç tam cümleyle yaz. Sayılabilir ve sayılamayan ürün ekle.",
+        "ru": "Напишите список для пикника тремя полными предложениями с исчисляемыми и неисчисляемыми продуктами.",
+        "model": "We need four apples. We need some bread. We do not need any milk.",
+        "feedback_tr": "Miktar kelimelerinin isimlerle uyumuna bak.",
+        "feedback_ru": "Проверьте согласование количества с существительными."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Omar and his sister go to the market on Saturday. They need six apples, some rice and a loaf of bread. They do not buy milk because there is some at home. The apples are for a picnic. They have a bag, so they do not need a new one.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "family-photo",
+    "title": [
+      "Aile fotoğrafını anlatma",
+      "Описание семейной фотографии"
+    ],
+    "outcome": [
+      "Akrabalığı ve kime ait olduğunu açıklayabilirim.",
+      "Могу объяснить родственные связи и принадлежность."
+    ],
+    "rule": [
+      "My/your/his/her/our/their isimden önce gelir. Tekil kişinin sahipliğini ad + apostrof s ile gösteririz. He ile his, she ile her eşleşir; sahip olunan nesnenin cinsiyeti belirleyici değildir.",
+      "My/your/his/her/our/their стоят перед существительным. Принадлежность одному человеку выражает имя с апострофом s. His/her выбираются по владельцу, а не по предмету."
+    ],
+    "form": "my sister / her son / Leo's father",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "This is my sister.",
+        "Bu benim kız kardeşim.",
+        "Это моя сестра."
+      ],
+      [
+        "Leo's father is a cook.",
+        "Leo’nun babası aşçı.",
+        "Отец Лео — повар."
+      ],
+      [
+        "Her son is six.",
+        "Onun oğlu altı yaşında.",
+        "Её сыну шесть."
+      ]
+    ],
+    "reading": "This is a photo of Ben's family. His sister Eva is a nurse. Her son Max is six years old. Ben's parents live in York, but Eva and Max live in Leeds. In the photo, Max is next to his grandfather. Ben takes the photo, so he is not in it.",
+    "dialogue": [
+      "Amy: Is this your brother?",
+      "Ben: No, that is my father.",
+      "Amy: Who is the little boy?",
+      "Ben: He is my sister’s son, Max."
+    ],
+    "vocab": [
+      [
+        "sister",
+        "kız kardeş",
+        "сестра",
+        "Eva is my sister."
+      ],
+      [
+        "parent",
+        "ebeveyn",
+        "родитель",
+        "Each parent lives in York."
+      ],
+      [
+        "grandfather",
+        "büyükbaba",
+        "дедушка",
+        "Max is next to his grandfather."
+      ],
+      [
+        "nurse",
+        "hemşire",
+        "медсестра",
+        "Eva is a nurse."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Max, Ben’in nesi?",
+          "Кем Макс приходится Бену?"
+        ],
+        [
+          "His sister’s son"
+        ],
+        [
+          "Eva Ben’in kız kardeşi, Max Eva’nın oğlu.",
+          "Эва — сестра Бена, Макс — сын Эвы."
+        ],
+        [
+          "His sister’s son",
+          "His father",
+          "His brother"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Ben neden fotoğrafta yok?",
+          "Почему Бена нет на фотографии?"
+        ],
+        [
+          "He takes the photo."
+        ],
+        [
+          "Son cümle gerekçeyi verir.",
+          "Причина дана в последнем предложении."
+        ],
+        [
+          "He takes the photo.",
+          "He lives in Leeds.",
+          "He is at work."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Eva is a nurse. ___ son is six.",
+          "Дополните: Eva is a nurse. ___ son is six."
+        ],
+        [
+          "Her"
+        ],
+        [
+          "Eva için sahiplik her.",
+          "Для Эвы используется her."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Ben and Eva visit ___ parents.",
+          "Дополните: Ben and Eva visit ___ parents."
+        ],
+        [
+          "their"
+        ],
+        [
+          "İki kişi için their kullanılır.",
+          "Для двух людей используется their."
+        ]
+      ]
+    ],
+    "mistake": [
+      "She son is six.",
+      "Her son is six.",
+      "İsimden önce sahiplik sıfatı gerekir.",
+      "Перед существительным нужно притяжательное слово."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal aile fotoğrafındaki üç kişiyi tanıt. Bir akrabalık ve iki sahiplik ifadesi kullan.",
+        "ru": "Представьте трёх людей на вымышленном семейном фото с родственными и притяжательными выражениями.",
+        "model": "This is my brother. His name is Dan. Our father is next to him.",
+        "feedback_tr": "My/his/our ardından isim geldiğini kontrol et.",
+        "feedback_ru": "Проверьте существительные после my/his/our."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "This is a photo of Ben's family. His sister Eva is a nurse. Her son Max is six years old. Ben's parents live in York, but Eva and Max live in Leeds. In the photo, Max is next to his grandfather. Ben takes the photo, so he is not in it.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "weekend-invitation",
+    "title": [
+      "Hafta sonu daveti",
+      "Приглашение на выходные"
+    ],
+    "outcome": [
+      "Davet edip saat ve gün üzerinde anlaşabilirim.",
+      "Могу пригласить и договориться о дне и времени."
+    ],
+    "rule": [
+      "Let’s + yalın fiil ortak öneri sunar. Günlerde on, saatlerde at kullan. Would you like to + fiil bir davettir; I’d love to olumlu, Sorry, I can’t kibar olumsuz yanıttır.",
+      "Let’s + глагол предлагает совместное действие. Перед днями ставится on, перед временем at. Would you like to + глагол — приглашение; I’d love to — согласие, Sorry, I can’t — вежливый отказ."
+    ],
+    "form": "Let's meet on Saturday at two.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Let's go to the park.",
+        "Parka gidelim.",
+        "Давай пойдём в парк."
+      ],
+      [
+        "Would you like to join us?",
+        "Bize katılmak ister misin?",
+        "Хочешь присоединиться?"
+      ],
+      [
+        "See you at two.",
+        "İkide görüşürüz.",
+        "Увидимся в два."
+      ]
+    ],
+    "reading": "Aya wants to meet her friend on Saturday. She suggests the park at two o'clock, but Tim works until three. They agree to meet at four instead. Aya brings a ball, and Tim brings some water. If it rains, they can meet in the cafe next to the park.",
+    "dialogue": [
+      "Aya: Would you like to go to the park on Saturday?",
+      "Tim: Yes, but I work until three.",
+      "Aya: Let’s meet at four, then.",
+      "Tim: Great. See you there."
+    ],
+    "vocab": [
+      [
+        "join",
+        "katılmak",
+        "присоединяться",
+        "Would you like to join us?"
+      ],
+      [
+        "instead",
+        "onun yerine",
+        "вместо этого",
+        "We meet at four instead."
+      ],
+      [
+        "until",
+        "-e kadar",
+        "до",
+        "Tim works until three."
+      ],
+      [
+        "bring",
+        "getirmek",
+        "приносить",
+        "Please bring some water."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Sonunda kaçta buluşuyorlar?",
+          "Во сколько они в итоге встречаются?"
+        ],
+        [
+          "At four"
+        ],
+        [
+          "İlk öneriyle son kararı ayır.",
+          "Отличайте первое предложение от решения."
+        ],
+        [
+          "At four",
+          "At two",
+          "At three"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Yağmur yağarsa nerede buluşabilirler?",
+          "Где они могут встретиться в дождь?"
+        ],
+        [
+          "In the cafe"
+        ],
+        [
+          "Cafe alternatif buluşma yeridir.",
+          "Кафе — запасное место встречи."
+        ],
+        [
+          "In the cafe",
+          "At Tim’s office",
+          "At the station"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We meet ___ Saturday.",
+          "Дополните: We meet ___ Saturday."
+        ],
+        [
+          "on"
+        ],
+        [
+          "Günlerle on kullanılır.",
+          "Перед днями ставится on."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Let’s ___ at four. (meet)",
+          "Дополните: Let’s ___ at four. (meet)"
+        ],
+        [
+          "meet"
+        ],
+        [
+          "Let’s sonrasında yalın fiil.",
+          "После let’s стоит исходная форма."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Let’s to meet.",
+      "Let’s meet.",
+      "Let’s ardından to gelmez.",
+      "После let’s нет to."
+    ],
+    "writing": [
+      {
+        "tr": "Arkadaşını bir etkinliğe davet et, gün ve saat ver, başka bir saat önerisine yanıt yaz.",
+        "ru": "Пригласите друга на мероприятие, укажите день и время и ответьте на другое предложение времени.",
+        "model": "Would you like to visit the museum on Sunday at ten? Eleven is fine too. See you there.",
+        "feedback_tr": "Davet ve zaman bilgisi açık olmalı.",
+        "feedback_ru": "Приглашение и время должны быть понятны."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Aya wants to meet her friend on Saturday. She suggests the park at two o'clock, but Tim works until three. They agree to meet at four instead. Aya brings a ball, and Tim brings some water. If it rains, they can meet in the cafe next to the park.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "bus-ticket",
+    "title": [
+      "Otobüs bileti alma",
+      "Покупка автобусного билета"
+    ],
+    "outcome": [
+      "Varış yeri, saat ve tek/çift yön bileti sorabilirim.",
+      "Могу спросить маршрут, время и тип билета."
+    ],
+    "rule": [
+      "Where varış yeri, when/what time zaman sorar. A single tek yön, a return gidiş-dönüş bilettir; Amerikan kullanımında one-way/round-trip de görülür. Kısa cevaplarda yer ve zaman bilgisi yeterli olabilir.",
+      "Where спрашивает место, when/what time — время. A single — билет в одну сторону, a return — туда и обратно; в США также one-way/round-trip. В кратком ответе достаточно места или времени."
+    ],
+    "form": "A single to …, please. / What time does it leave?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "A return to Bath, please.",
+        "Bath’a gidiş-dönüş, lütfen.",
+        "Билет в Бат и обратно, пожалуйста."
+      ],
+      [
+        "What time does it leave?",
+        "Saat kaçta kalkıyor?",
+        "Во сколько отправляется?"
+      ],
+      [
+        "Which platform?",
+        "Hangi peron?",
+        "Какая платформа?"
+      ]
+    ],
+    "reading": "Jin buys a single ticket to Bath. The next bus leaves at ten fifteen from stop four. A return ticket is twelve pounds, but his single ticket is seven pounds. He has a small bag and no suitcase. He waits at stop four and checks the destination on the bus.",
+    "dialogue": [
+      "Jin: A single to Bath, please.",
+      "Clerk: Seven pounds. The bus leaves at ten fifteen.",
+      "Jin: Which stop is it?",
+      "Clerk: Stop four, outside."
+    ],
+    "vocab": [
+      [
+        "single",
+        "tek yön bilet",
+        "билет в одну сторону",
+        "I need a single to Bath."
+      ],
+      [
+        "leave",
+        "kalkmak",
+        "отправляться",
+        "The bus leaves at ten fifteen."
+      ],
+      [
+        "destination",
+        "varış yeri",
+        "пункт назначения",
+        "Check the destination on the bus."
+      ],
+      [
+        "suitcase",
+        "bavul",
+        "чемодан",
+        "He has no suitcase."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Jin ne kadar ödüyor?",
+          "Сколько платит Джин?"
+        ],
+        [
+          "Seven pounds"
+        ],
+        [
+          "Single fiyatı seven; return fiyatı twelve.",
+          "Single стоит seven, return — twelve."
+        ],
+        [
+          "Seven pounds",
+          "Twelve pounds",
+          "Four pounds"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Nerede bekliyor?",
+          "Где он ждёт?"
+        ],
+        [
+          "At stop four"
+        ],
+        [
+          "Stop four konum bilgisidir.",
+          "Stop four указывает место."
+        ],
+        [
+          "At stop four",
+          "At platform twelve",
+          "At stop seven"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: What ___ does the bus leave?",
+          "Дополните: What ___ does the bus leave?"
+        ],
+        [
+          "time"
+        ],
+        [
+          "What time saat sorar.",
+          "What time спрашивает о часе."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The bus ___ at ten fifteen. (leave)",
+          "Дополните: The bus ___ at ten fifteen. (leave)"
+        ],
+        [
+          "leaves"
+        ],
+        [
+          "Bus tekil olduğundan -s.",
+          "Bus — единственное число, нужно -s."
+        ]
+      ]
+    ],
+    "mistake": [
+      "What time it leaves?",
+      "What time does it leave?",
+      "Present simple sorusunda does gerekir.",
+      "Вопрос в present simple требует does."
+    ],
+    "writing": [
+      {
+        "tr": "Bir görevliye bilet iste, kalkış saatini ve durağı sor.",
+        "ru": "Попросите у кассира билет, спросите время отправления и остановку.",
+        "model": "A single to York, please. What time does it leave? Which stop is it?",
+        "feedback_tr": "Üç iletişim hedefini de tamamla.",
+        "feedback_ru": "Выполните все три коммуникативные задачи."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Jin buys a single ticket to Bath. The next bus leaves at ten fifteen from stop four. A return ticket is twelve pounds, but his single ticket is seven pounds. He has a small bag and no suitcase. He waits at stop four and checks the destination on the bus.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "weather-clothes",
+    "title": [
+      "Hava durumuna göre giyinme",
+      "Одежда по погоде"
+    ],
+    "outcome": [
+      "Havayı ve üzerimdeki kıyafeti anlatabilirim.",
+      "Могу описать погоду и свою одежду."
+    ],
+    "rule": [
+      "Hava durumunda özne it olur: It is cold. Şu anda yapılan eylemi be + -ing anlatır. Wear kıyafetin üzerinde olmasıdır; put on giyme hareketidir.",
+      "Для погоды используется it: It is cold. Действие сейчас выражается через be + -ing. Wear описывает надетую одежду, put on — действие надевания."
+    ],
+    "form": "It's raining. / I'm wearing a coat.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "It's cold today.",
+        "Bugün hava soğuk.",
+        "Сегодня холодно."
+      ],
+      [
+        "I am wearing a coat.",
+        "Üzerimde palto var.",
+        "Я в пальто."
+      ],
+      [
+        "Put on your boots.",
+        "Botlarını giy.",
+        "Надень ботинки."
+      ]
+    ],
+    "reading": "It is cold and wet this morning. Sara is wearing a blue coat and boots. Her brother is wearing a thin shirt, so he goes back inside for a jacket. They are walking to school today. They take one umbrella because the rain is light, but the wind is strong.",
+    "dialogue": [
+      "Sara: Is it cold outside?",
+      "Mum: Yes, and it is raining.",
+      "Sara: I am wearing my coat.",
+      "Mum: Good. Take your umbrella too."
+    ],
+    "vocab": [
+      [
+        "coat",
+        "palto",
+        "пальто",
+        "Sara is wearing a coat."
+      ],
+      [
+        "boots",
+        "botlar",
+        "ботинки",
+        "Put on your boots."
+      ],
+      [
+        "umbrella",
+        "şemsiye",
+        "зонт",
+        "Take an umbrella."
+      ],
+      [
+        "wind",
+        "rüzgâr",
+        "ветер",
+        "The wind is strong."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Kardeşi niçin içeri dönüyor?",
+          "Почему брат возвращается внутрь?"
+        ],
+        [
+          "To get a jacket"
+        ],
+        [
+          "İnce gömlek giyiyor ve ceket alıyor.",
+          "На нём тонкая рубашка, ему нужна куртка."
+        ],
+        [
+          "To get a jacket",
+          "To find a book",
+          "To close the shop"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Okula nasıl gidiyorlar?",
+          "Как они идут в школу?"
+        ],
+        [
+          "They are walking."
+        ],
+        [
+          "Walking ifadesi ulaşımı anlatır.",
+          "Walking описывает способ передвижения."
+        ],
+        [
+          "They are walking.",
+          "They are driving.",
+          "They are taking a train."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: She is ___ a blue coat. (wear)",
+          "Дополните: She is ___ a blue coat. (wear)"
+        ],
+        [
+          "wearing"
+        ],
+        [
+          "Is ardından -ing.",
+          "После is нужна форма -ing."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ is cold today.",
+          "Дополните: ___ is cold today."
+        ],
+        [
+          "It"
+        ],
+        [
+          "Hava cümlesinde it öznesi gerekir.",
+          "В предложении о погоде нужно it."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Is cold today.",
+      "It is cold today.",
+      "İngilizcede it öznesini atlama.",
+      "Не пропускайте подлежащее it."
+    ],
+    "writing": [
+      {
+        "tr": "Pencerenden gördüğün kurgusal havayı ve iki kişinin kıyafetini üç cümleyle anlat.",
+        "ru": "В трёх предложениях опишите вымышленную погоду и одежду двух людей.",
+        "model": "It is sunny today. I am wearing a shirt. My friend is wearing a hat.",
+        "feedback_tr": "It is ve be + wearing yapılarını ayır.",
+        "feedback_ru": "Различайте It is и be + wearing."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "It is cold and wet this morning. Sara is wearing a blue coat and boots. Her brother is wearing a thin shirt, so he goes back inside for a jacket. They are walking to school today. They take one umbrella because the rain is light, but the wind is strong.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "lost-item",
+    "title": [
+      "Kayıp eşyayı tarif etme",
+      "Описание потерянной вещи"
+    ],
+    "outcome": [
+      "Renk ve boyutla eşyamı tarif edip sahiplik sorabilirim.",
+      "Могу описать вещь по цвету и размеру и спросить о владельце."
+    ],
+    "rule": [
+      "Sıfatlar genellikle isimden önce gelir: a small black bag. This/that tekil, these/those çoğuldur. Is this yours? sorusunda yours tek başına sahiplik bildirir; arkasına isim eklenmez.",
+      "Прилагательные обычно стоят перед существительным: a small black bag. This/that — единственное, these/those — множественное число. В Is this yours? слово yours используется без существительного."
+    ],
+    "form": "a small black bag / Is this yours?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "My bag is black.",
+        "Çantam siyah.",
+        "Моя сумка чёрная."
+      ],
+      [
+        "Is this yours?",
+        "Bu senin mi?",
+        "Это ваше?"
+      ],
+      [
+        "Those keys are mine.",
+        "Şu anahtarlar benim.",
+        "Те ключи мои."
+      ]
+    ],
+    "reading": "Ella cannot find her bag after a class. Her bag is small and black, with a red key ring. The teacher has a large black bag and a small green bag. Neither is Ella's. Then a student finds a small black bag under a chair. Ella checks the red key ring and smiles.",
+    "dialogue": [
+      "Ella: Excuse me, I cannot find my bag.",
+      "Teacher: Is this large bag yours?",
+      "Ella: No, mine is small.",
+      "Student: Is that your bag under the chair?"
+    ],
+    "vocab": [
+      [
+        "key ring",
+        "anahtarlık",
+        "брелок",
+        "My key ring is red."
+      ],
+      [
+        "under",
+        "altında",
+        "под",
+        "The bag is under a chair."
+      ],
+      [
+        "find",
+        "bulmak",
+        "находить",
+        "I cannot find my bag."
+      ],
+      [
+        "mine",
+        "benimki",
+        "мой",
+        "The small bag is mine."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Ella’nın çantasında ayırt edici ne var?",
+          "Чем отличается сумка Эллы?"
+        ],
+        [
+          "A red key ring"
+        ],
+        [
+          "Anahtarlığın rengi nesneyi tanımlıyor.",
+          "Сумку отличает красный брелок."
+        ],
+        [
+          "A red key ring",
+          "A blue book",
+          "A green handle"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Çanta nerede bulunuyor?",
+          "Где находят сумку?"
+        ],
+        [
+          "Under a chair"
+        ],
+        [
+          "Son bölümde under a chair geçiyor.",
+          "В конце сказано under a chair."
+        ],
+        [
+          "Under a chair",
+          "On a train",
+          "Inside a large bag"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Is this ___? (seninki)",
+          "Дополните: Is this ___? (ваше)"
+        ],
+        [
+          "yours"
+        ],
+        [
+          "İsimsiz sahiplik yours.",
+          "Самостоятельное притяжательное слово — yours."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ keys are mine. (şu, çoğul)",
+          "Дополните: ___ keys are mine. (те, множественное)"
+        ],
+        [
+          "Those"
+        ],
+        [
+          "Uzak ve çoğul için those.",
+          "Для удалённого множественного — those."
+        ]
+      ]
+    ],
+    "mistake": [
+      "a bag black",
+      "a black bag",
+      "Renk sıfatı isimden önce gelir.",
+      "Цвет стоит перед существительным."
+    ],
+    "writing": [
+      {
+        "tr": "Kayıp bir eşyanı tarif eden kısa bir mesaj yaz: tür, renk, boyut ve son görüldüğü yer.",
+        "ru": "Напишите короткое сообщение о потерянной вещи: тип, цвет, размер и последнее место.",
+        "model": "I lost a small blue bag. It has a white handle. It was in the classroom.",
+        "feedback_tr": "Tanımı başka eşyadan ayıran ayrıntılar ekle.",
+        "feedback_ru": "Добавьте признаки, отличающие вещь от других."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Ella cannot find her bag after a class. Her bag is small and black, with a red key ring. The teacher has a large black bag and a small green bag. Neither is Ella's. Then a student finds a small black bag under a chair. Ella checks the red key ring and smiles.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "help-request",
+    "title": [
+      "Yardım isteme ve teklif etme",
+      "Просьба и предложение помощи"
+    ],
+    "outcome": [
+      "Can ile basit yardım isteyip becerimi söyleyebilirim.",
+      "Могу попросить помощи с can и сказать, что умею."
+    ],
+    "rule": [
+      "Can/can’t her kişide aynıdır; ardından yalın fiil gelir. Can you …? hem beceri sorusu hem bağlama göre istektir. Can I help? yardım teklifidir; anlamı bağlam belirler.",
+      "Can/can’t не меняются по лицам; после них стоит глагол без to. Can you …? может спрашивать об умении или выражать просьбу. Can I help? предлагает помощь; значение зависит от контекста."
+    ],
+    "form": "Can you help? / I can carry it.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Can you open the door?",
+        "Kapıyı açabilir misin?",
+        "Можете открыть дверь?"
+      ],
+      [
+        "I can carry this box.",
+        "Bu kutuyu taşıyabilirim.",
+        "Я могу нести эту коробку."
+      ],
+      [
+        "She can't lift it.",
+        "O bunu kaldıramıyor.",
+        "Она не может это поднять."
+      ]
+    ],
+    "reading": "A new student arrives with two boxes. One box is light, but the other is heavy. Noor can carry the light box. She asks Tom to help with the heavy one. Tom opens the classroom door first. They put the boxes on a table, not on the floor. The student thanks them.",
+    "dialogue": [
+      "Noor: Can you help me with this box?",
+      "Tom: Of course. Is it heavy?",
+      "Noor: Yes. Can you open the door first?",
+      "Tom: Sure. Put the light box on the table."
+    ],
+    "vocab": [
+      [
+        "carry",
+        "taşımak",
+        "нести",
+        "I can carry this box."
+      ],
+      [
+        "heavy",
+        "ağır",
+        "тяжёлый",
+        "This box is heavy."
+      ],
+      [
+        "light",
+        "hafif",
+        "лёгкий",
+        "The other box is light."
+      ],
+      [
+        "floor",
+        "zemin",
+        "пол",
+        "Do not put it on the floor."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Tom önce ne yapıyor?",
+          "Что Том делает сначала?"
+        ],
+        [
+          "He opens the door."
+        ],
+        [
+          "First işlem sırasını gösterir.",
+          "First указывает порядок."
+        ],
+        [
+          "He opens the door.",
+          "He sits on the floor.",
+          "He closes a box."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Kutuları nereye koyuyorlar?",
+          "Куда они ставят коробки?"
+        ],
+        [
+          "On a table"
+        ],
+        [
+          "Not on the floor olumsuz ayrıntısına dikkat.",
+          "Учтите отрицание not on the floor."
+        ],
+        [
+          "On a table",
+          "Under the floor",
+          "Outside the school"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: She can ___ the light box. (carry)",
+          "Дополните: She can ___ the light box. (carry)"
+        ],
+        [
+          "carry"
+        ],
+        [
+          "Can ardından yalın fiil gelir.",
+          "После can используется исходная форма."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ I help you?",
+          "Дополните: ___ I help you?"
+        ],
+        [
+          "Can"
+        ],
+        [
+          "Can I help? yardım teklifidir.",
+          "Can I help? — предложение помощи."
+        ]
+      ]
+    ],
+    "mistake": [
+      "She cans help.",
+      "She can help.",
+      "Can kişiye göre -s almaz.",
+      "Can не получает -s."
+    ],
+    "writing": [
+      {
+        "tr": "Birinden iki küçük yardım iste ve kendin bir yardım teklif et.",
+        "ru": "Попросите о двух небольших услугах и предложите одну свою.",
+        "model": "Can you open the window? Can you move this chair? I can carry your bag.",
+        "feedback_tr": "Can sonrasındaki fiillerin yalınlığını kontrol et.",
+        "feedback_ru": "Проверьте исходную форму после can."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A new student arrives with two boxes. One box is light, but the other is heavy. Noor can carry the light box. She asks Tom to help with the heavy one. Tom opens the classroom door first. They put the boxes on a table, not on the floor. The student thanks them.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "opening-hours",
+    "title": [
+      "Açılış saatleri ve program",
+      "Часы работы и расписание"
+    ],
+    "outcome": [
+      "Bir yerin hangi gün ve saat açık olduğunu anlayabilirim.",
+      "Могу понять дни и часы работы."
+    ],
+    "rule": [
+      "Programlarda present simple kullanılır. Opens/closes bir olay, is open/is closed bir durumdur. From … to … bir aralık belirtir. At saat, on gün bilgisinden önce gelir.",
+      "Для расписаний используется present simple. Opens/closes — действие, is open/is closed — состояние. From … to … обозначает интервал. Перед часами стоит at, перед днём — on."
+    ],
+    "form": "open from nine to five / closes at five",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The pool opens at seven.",
+        "Havuz yedide açılır.",
+        "Бассейн открывается в семь."
+      ],
+      [
+        "It is closed on Monday.",
+        "Pazartesi kapalıdır.",
+        "В понедельник он закрыт."
+      ],
+      [
+        "It is open from nine to six.",
+        "Dokuzdan altıya açıktır.",
+        "Он открыт с девяти до шести."
+      ]
+    ],
+    "reading": "The sports centre has a new timetable. The pool opens at seven on weekdays and at nine on Saturday. It is closed on Sunday. The gym is open every day from eight to eight. A swimming lesson starts at ten on Saturday, so visitors cannot use half of the pool during that lesson.",
+    "dialogue": [
+      "Visitor: Is the pool open on Sunday?",
+      "Staff: No, but the gym is open.",
+      "Visitor: What time does the pool open on Saturday?",
+      "Staff: At nine. The lesson starts at ten."
+    ],
+    "vocab": [
+      [
+        "timetable",
+        "program",
+        "расписание",
+        "Check the new timetable."
+      ],
+      [
+        "weekday",
+        "hafta içi gün",
+        "будний день",
+        "Monday is a weekday."
+      ],
+      [
+        "closed",
+        "kapalı",
+        "закрытый",
+        "The pool is closed on Sunday."
+      ],
+      [
+        "visitor",
+        "ziyaretçi",
+        "посетитель",
+        "Each visitor needs a ticket."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Pazar günü hangisi açık?",
+          "Что открыто в воскресенье?"
+        ],
+        [
+          "The gym"
+        ],
+        [
+          "Gym every day açık, pool Sunday kapalı.",
+          "Зал открыт every day, бассейн закрыт в Sunday."
+        ],
+        [
+          "The gym",
+          "The pool",
+          "Neither place"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Cumartesi yüzme dersi kaçta?",
+          "Во сколько урок плавания в субботу?"
+        ],
+        [
+          "At ten"
+        ],
+        [
+          "Açılış dokuz, ders on.",
+          "Открытие в девять, урок в десять."
+        ],
+        [
+          "At ten",
+          "At seven",
+          "At nine"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The centre opens ___ seven.",
+          "Дополните: The centre opens ___ seven."
+        ],
+        [
+          "at"
+        ],
+        [
+          "Saatin önünde at.",
+          "Перед временем ставится at."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: It is open ___ eight to eight.",
+          "Дополните: It is open ___ eight to eight."
+        ],
+        [
+          "from"
+        ],
+        [
+          "Aralık from … to … ile kurulur.",
+          "Интервал выражается from … to …."
+        ]
+      ]
+    ],
+    "mistake": [
+      "It open at seven.",
+      "It opens at seven.",
+      "Eylem bildiren open tekil özneyle -s alır.",
+      "Глагол open с единственным числом получает -s."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir kütüphane için üç satırlık açılış duyurusu yaz. Bir kapalı gün belirt.",
+        "ru": "Напишите объявление о часах работы библиотеки в три строки, указав закрытый день.",
+        "model": "The library is open from nine to six. It opens at ten on Saturday. It is closed on Sunday.",
+        "feedback_tr": "Açılış olayı ile açık olma durumunu ayır.",
+        "feedback_ru": "Различайте действие открытия и состояние open."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "The sports centre has a new timetable. The pool opens at seven on weekdays and at nine on Saturday. It is closed on Sunday. The gym is open every day from eight to eight. A swimming lesson starts at ten on Saturday, so visitors cannot use half of the pool during that lesson.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "likes-and-reasons",
+    "title": [
+      "Sevdiklerini nedenleriyle anlatma",
+      "Предпочтения и причины"
+    ],
+    "outcome": [
+      "Sevdiğim etkinlikleri söyleyip basit neden verebilirim.",
+      "Могу назвать любимые занятия и простую причину."
+    ],
+    "rule": [
+      "Like/love/enjoy ardından -ing kullanmak etkinliği isim gibi sunar. Because neden, but karşıtlık, and ek bilgi bağlar. He likes … ile Does he like …? biçimlerini ayır.",
+      "После like/love/enjoy форма -ing называет занятие. Because объясняет причину, but противопоставляет, and добавляет. Различайте He likes … и Does he like …?."
+    ],
+    "form": "I enjoy reading because … / She likes swimming.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I enjoy reading.",
+        "Okumaktan hoşlanırım.",
+        "Мне нравится читать."
+      ],
+      [
+        "She likes swimming.",
+        "O yüzmeyi sever.",
+        "Она любит плавать."
+      ],
+      [
+        "I walk because it is relaxing.",
+        "Rahatlatıcı olduğu için yürürüm.",
+        "Я гуляю, потому что это расслабляет."
+      ]
+    ],
+    "reading": "Rafi likes reading at home because his street is noisy. His friend Jo enjoys swimming, but she does not like running. On Fridays they cook together. Rafi makes the soup, and Jo makes bread. They enjoy the same meal, but their favourite weekend activities are different.",
+    "dialogue": [
+      "Jo: What do you enjoy doing?",
+      "Rafi: I enjoy reading. It is quiet at home.",
+      "Jo: I like swimming, but not running.",
+      "Rafi: Let’s cook together on Friday."
+    ],
+    "vocab": [
+      [
+        "enjoy",
+        "hoşlanmak",
+        "наслаждаться",
+        "I enjoy reading at home."
+      ],
+      [
+        "noisy",
+        "gürültülü",
+        "шумный",
+        "The street is noisy."
+      ],
+      [
+        "quiet",
+        "sessiz",
+        "тихий",
+        "The room is quiet."
+      ],
+      [
+        "relaxing",
+        "rahatlatıcı",
+        "расслабляющий",
+        "Walking is relaxing."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Rafi neden evde okuyor?",
+          "Почему Рафи читает дома?"
+        ],
+        [
+          "His street is noisy."
+        ],
+        [
+          "Because nedenini açıklar.",
+          "Because вводит причину."
+        ],
+        [
+          "His street is noisy.",
+          "Jo dislikes books.",
+          "The soup is cold."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Jo hangisini sevmiyor?",
+          "Что Джо не любит?"
+        ],
+        [
+          "Running"
+        ],
+        [
+          "Not like running olumsuz ifadedir.",
+          "Not like running — отрицание."
+        ],
+        [
+          "Running",
+          "Swimming",
+          "Cooking together"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I enjoy ___. (read)",
+          "Дополните: I enjoy ___. (read)"
+        ],
+        [
+          "reading"
+        ],
+        [
+          "Enjoy ardından -ing gerekir.",
+          "После enjoy требуется -ing."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I read at home ___ the street is noisy.",
+          "Дополните: I read at home ___ the street is noisy."
+        ],
+        [
+          "because"
+        ],
+        [
+          "İkinci cümlecik neden veriyor.",
+          "Вторая часть даёт причину."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I enjoy to read.",
+      "I enjoy reading.",
+      "Enjoy + -ing kullan.",
+      "Используйте enjoy + -ing."
+    ],
+    "writing": [
+      {
+        "tr": "İki sevdiğin ve bir sevmediğin etkinliği yaz. Because ile bir neden ekle.",
+        "ru": "Напишите о двух любимых и одном нелюбимом занятии. Добавьте причину с because.",
+        "model": "I enjoy walking because it is relaxing. I like cooking. I do not like running.",
+        "feedback_tr": "Sevme/hoşlanma fiillerinin biçimini ve because bağlantısını denetle.",
+        "feedback_ru": "Проверьте формы после глаголов предпочтения и связь because."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Rafi likes reading at home because his street is noisy. His friend Jo enjoys swimming, but she does not like running. On Fridays they cook together. Rafi makes the soup, and Jo makes bread. They enjoy the same meal, but their favourite weekend activities are different.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "yesterday-visit",
+    "title": [
+      "Dünkü ziyareti anlatma",
+      "Рассказ о вчерашнем визите"
+    ],
+    "outcome": [
+      "Dünkü bir olayda nerede olduğumu ve ne yaptığımı söyleyebilirim.",
+      "Могу сказать, где был(а) и что делал(а) вчера."
+    ],
+    "rule": [
+      "Bitmiş geçmiş olaylarda past simple kullanılır. Be fiili I/he/she için was, you/we/they için were olur. Düzenli fiiller -ed alır; go→went gibi düzensiz biçimler ayrı öğrenilir. Did sorusunda ana fiil yalın kalır.",
+      "Завершённые события передаются past simple. Be: was с I/he/she, were с you/we/they. Правильные глаголы получают -ed, неправильные вроде go→went запоминаются. После did основной глагол без прошедшей формы."
+    ],
+    "form": "I was … / We visited … / Did you go?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I was at the museum.",
+        "Müzedeydim.",
+        "Я был(а) в музее."
+      ],
+      [
+        "We visited our aunt.",
+        "Teyzemizi ziyaret ettik.",
+        "Мы навестили тётю."
+      ],
+      [
+        "Did you go by bus?",
+        "Otobüsle mi gittin?",
+        "Ты ездил(а) на автобусе?"
+      ]
+    ],
+    "reading": "Yesterday, Mia and her cousin visited the town museum. They went by bus because it was rainy. The museum was small, but the old maps were interesting. They had lunch at home after the visit. Mia liked the maps best. Her cousin liked a model of an old ship.",
+    "dialogue": [
+      "Tom: Where were you yesterday?",
+      "Mia: I was at the museum with my cousin.",
+      "Tom: Did you go by car?",
+      "Mia: No, we went by bus."
+    ],
+    "vocab": [
+      [
+        "yesterday",
+        "dün",
+        "вчера",
+        "I visited the museum yesterday."
+      ],
+      [
+        "cousin",
+        "kuzen",
+        "двоюродный брат или сестра",
+        "My cousin came with me."
+      ],
+      [
+        "map",
+        "harita",
+        "карта",
+        "The old map was interesting."
+      ],
+      [
+        "ship",
+        "gemi",
+        "корабль",
+        "We saw a model of a ship."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Müzeden sonra nerede yemek yediler?",
+          "Где они обедали после музея?"
+        ],
+        [
+          "At home"
+        ],
+        [
+          "After the visit zaman ilişkisini gösterir.",
+          "After the visit задаёт последовательность."
+        ],
+        [
+          "At home",
+          "At the museum",
+          "On the bus"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Kuzen en çok neyi sevdi?",
+          "Что больше всего понравилось кузену?"
+        ],
+        [
+          "A model ship"
+        ],
+        [
+          "Mia haritaları, kuzeni gemiyi seviyor.",
+          "Мии понравились карты, кузену — корабль."
+        ],
+        [
+          "A model ship",
+          "The old maps",
+          "The rainy weather"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The old maps ___ interesting.",
+          "Дополните: The old maps ___ interesting."
+        ],
+        [
+          "were"
+        ],
+        [
+          "Maps çoğul geçmiş be: were.",
+          "Maps — множественное, прошедшее be: were."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Did you ___ by bus? (go)",
+          "Дополните: Did you ___ by bus? (go)"
+        ],
+        [
+          "go"
+        ],
+        [
+          "Did geçmişliği taşır, go yalın kalır.",
+          "Прошедшее выражено did, поэтому go без изменения."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Did you went?",
+      "Did you go?",
+      "Did sonrasında went kullanma.",
+      "После did не используйте went."
+    ],
+    "writing": [
+      {
+        "tr": "Dünkü kurgusal gezini dört cümleyle anlat: yer, birlikte olduğun kişi, ulaşım ve beğendiğin şey.",
+        "ru": "Опишите вчерашнюю вымышленную поездку: место, спутник, транспорт и впечатление.",
+        "model": "Yesterday I visited a park with my sister. We went by bus. The weather was warm. I liked the flowers.",
+        "feedback_tr": "Geçmiş zamanı tutarlı kullan ve dört ayrıntıyı ekle.",
+        "feedback_ru": "Сохраняйте прошедшее время и все четыре детали."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Yesterday, Mia and her cousin visited the town museum. They went by bus because it was rainy. The museum was small, but the old maps were interesting. They had lunch at home after the visit. Mia liked the maps best. Her cousin liked a model of an old ship.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  }
+]

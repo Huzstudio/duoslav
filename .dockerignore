@@ -1,0 +1,11 @@
+.git
+.assets
+**/node_modules
+**/target
+**/.next
+.env
+.env.*
+!.env.example
+backups
+generated
+**/__pycache__

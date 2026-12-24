@@ -1,0 +1,338 @@
+[
+  {
+    "given": "don't go",
+    "expected": "do not go",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "Does not work.",
+    "expected": "doesn’t work",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "will not tell",
+    "expected": "won’t tell",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "cats!",
+    "expected": "cats",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "traveled",
+    "expected": "travelled",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "were",
+    "expected": "was / were",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "She's a doctor.",
+    "expected": "She is a doctor.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "He's got a car",
+    "expected": "He has got a car",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I'd like tea",
+    "expected": "I would like tea",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "My favorite color is gray",
+    "expected": "My favourite colour is grey",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "It's twenty-five",
+    "expected": "It's twenty five",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "Let's go!",
+    "expected": "Let us go",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "What color is it?",
+    "expected": "What colour is it?",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "a colorful neighborhood",
+    "expected": "a colourful neighbourhood",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I apologized and organized it",
+    "expected": "I apologised and organised it",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I analyzed the program",
+    "expected": "I analysed the programme",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "two kilometers to the theater",
+    "expected": "two kilometres to the theatre",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "She traveled and canceled",
+    "expected": "She travelled and cancelled",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "We learned a lot",
+    "expected": "We learnt a lot",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "while I was walking",
+    "expected": "whilst I was walking",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I am writing to inquire",
+    "expected": "I am writing to enquire",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I'm not good at math",
+    "expected": "I'm not good at maths",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "We spent a lot on vacation",
+    "expected": "We spent a lot on holiday",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "the store had closed",
+    "expected": "the shop had closed",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "Would you like some cake? Yes, please.",
+    "expected": "Would you like some cake? — Yes, please.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "Is he coming? I think so.",
+    "expected": "— Is he coming? — I think so.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "She can't have seen us - she didn't wave.",
+    "expected": "She can't have seen us — she didn't wave.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "What time is checkout?",
+    "expected": "What time is check-out?",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "The e-mail was sent",
+    "expected": "The email was sent",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "That web site",
+    "expected": "That website",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "She is hardworking",
+    "expected": "She is hard-working",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "jeans and a T shirt",
+    "expected": "jeans and a T-shirt",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "There are 15 students in the class.",
+    "expected": "There are fifteen students in the class.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "The tickets are 45 pounds.",
+    "expected": "The tickets are forty-five pounds.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I went to bed at eleven.",
+    "expected": "I went to bed at 11.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I earn five thousand euros",
+    "expected": "I earn 5,000 euros",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "lowering the price by 5 percent",
+    "expected": "lowering the price by 5%",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "I'm 25.",
+    "expected": "I'm twenty-five. / I am twenty-five.",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "two hundred and fifty people",
+    "expected": "250 people",
+    "correct": true,
+    "prompt": ""
+  },
+  {
+    "given": "cat",
+    "expected": "cats",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "She has a doctor.",
+    "expected": "She is a doctor.",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "He doesn't works",
+    "expected": "He doesn't work",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "I have four",
+    "expected": "I have for",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "Can you cheque it?",
+    "expected": "Can you check it?",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "cat",
+    "expected": "C-A-T",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "7",
+    "expected": "seven",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "33",
+    "expected": "thirty-three",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "thirtythree",
+    "expected": "thirty-three",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "5",
+    "expected": "two three",
+    "correct": false,
+    "prompt": ""
+  },
+  {
+    "given": "have arrived",
+    "expected": "have just arrived",
+    "prompt": "I ___ just ___ (arrive) at the restaurant.",
+    "correct": true
+  },
+  {
+    "given": "has arrived",
+    "expected": "have just arrived",
+    "prompt": "I ___ just ___ (arrive) at the restaurant.",
+    "correct": false
+  },
+  {
+    "given": "will not arrive",
+    "expected": "will probably not arrive",
+    "prompt": "Connor ___ probably ___ (not / arrive) on time.",
+    "correct": true
+  },
+  {
+    "given": "will arrive",
+    "expected": "will probably not arrive",
+    "prompt": "Connor ___ probably ___ (not / arrive) on time.",
+    "correct": false
+  },
+  {
+    "given": "works is working",
+    "expected": "works, is working",
+    "prompt": "He usually ___ (work) from home, but this week he ___ (work) in the office.",
+    "correct": true
+  },
+  {
+    "given": "If we finish early, we will take a taxi",
+    "expected": "If we finish early, we’ll take a taxi.",
+    "prompt": "Virgülü doğru koy: If we finish early we’ll take a taxi.",
+    "correct": true
+  },
+  {
+    "given": "If we finish early we will take a taxi",
+    "expected": "If we finish early, we’ll take a taxi.",
+    "prompt": "Virgülü doğru koy: If we finish early we’ll take a taxi.",
+    "correct": false
+  }
+]

@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+/* Duoslav design tokens. Every colour, radius and shadow used by components comes from here. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-subtle: var(--ink-subtle);
+  --color-ink-inverse: var(--ink-inverse);
+
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-ink: var(--info-ink);
+  --color-streak: var(--streak);
+  --color-xp: var(--xp);
+
+  --radius-control: 0.875rem;
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.06), 0 4px 16px rgb(15 23 42 / 0.05);
+  --shadow-press: 0 4px 0 var(--press-shadow);
+  --shadow-press-brand: 0 4px 0 var(--brand-strong);
+
+  --animate-pop: pop 180ms ease-out;
+  --animate-rise: rise 220ms ease-out;
+  @keyframes pop {
+    0% {
+      transform: scale(0.96);
+      opacity: 0.6;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  @keyframes rise {
+    0% {
+      transform: translateY(12px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #fbf8f4;
+  --surface: #ffffff;
+  --surface-muted: #f5f0ea;
+  --surface-sunken: #ede6dd;
+  --line: #e7dfd5;
+  --line-strong: #cfc4b6;
+  --ink: #1d1a17;
+  --ink-muted: #5d554c;
+  --ink-subtle: #6e645a;
+  --ink-inverse: #ffffff;
+  --press-shadow: #d9cfc3;
+
+  --brand: #cc4212;
+  --brand-strong: #9a300b;
+  --brand-soft: #fde6dc;
+  --brand-ink: #8c2c0b;
+  --accent: #2f5bd3;
+  --accent-soft: #e3eafc;
+
+  --success: #17845a;
+  --success-soft: #def5ea;
+  --success-ink: #0f5c3d;
+  --danger: #d43b4f;
+  --danger-soft: #fbe3e6;
+  --danger-ink: #8e1d2c;
+  --warning: #c98a0b;
+  --warning-soft: #fcf0d4;
+  --warning-ink: #6f4c04;
+  --info: #2f6fd3;
+  --info-soft: #e2ecfb;
+  --info-ink: #1b4180;
+  --streak: #f08a1c;
+  --xp: #7b4fe0;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #15130f;
+  --surface: #1f1c18;
+  --surface-muted: #2a2621;
+  --surface-sunken: #110f0c;
+  --line: #36312a;
+  --line-strong: #4d463d;
+  --ink: #f4efe8;
+  --ink-muted: #c4b9ac;
+  --ink-subtle: #968b7f;
+  --ink-inverse: #15130f;
+  --press-shadow: #0b0a08;
+
+  --brand: #ff6a33;
+  --brand-strong: #c4471a;
+  --brand-soft: #3b2117;
+  --brand-ink: #ffb595;
+  --accent: #7c9cf5;
+  --accent-soft: #1d2640;
+
+  --success: #3cc68d;
+  --success-soft: #13301f;
+  --success-ink: #8fe5bd;
+  --danger: #f06b7c;
+  --danger-soft: #3a171c;
+  --danger-ink: #ffb3bd;
+  --warning: #f0b43c;
+  --warning-soft: #362a10;
+  --warning-ink: #f8d68c;
+  --info: #6ea2f2;
+  --info-soft: #172741;
+  --info-ink: #b4cff8;
+  --streak: #ffa23d;
+  --xp: #a98af5;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    min-height: 100dvh;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-accent;
+  }
+  [data-motion="reduce"] *,
+  [data-motion="reduce"] *::before,
+  [data-motion="reduce"] *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_01.mp3",
+    "sha256": "5c125cf845d8a0d01708d820967077abbcb14f8022ee64b4ecdb563344f35885",
+    "duration_seconds": 644.14,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_02.mp3",
+    "sha256": "41a547ade02e86626b93a2c5e46839af141fe8068d95e60017c2a1f4252062de",
+    "duration_seconds": 641.04,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_03.mp3",
+    "sha256": "0a3cdcc91d1eb8069b4d2c21d191b961ab56d0aa6981e1b961cc6d90a4962c66",
+    "duration_seconds": 644.66,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_04.mp3",
+    "sha256": "ca9eb67385e45724de380ec6679bd3c5b6165d6fc9bd1231fcbaedea0a307e08",
+    "duration_seconds": 643.15,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_05.mp3",
+    "sha256": "0d0ed23193d69230b0bf57de20430e046f5775fc780e158bf174bf01eee1ab0b",
+    "duration_seconds": 634.39,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_06.mp3",
+    "sha256": "e0e294fec2b73e748fbce7430f68f03e3d81daf71fdd49f5ac7e08a65b87d174",
+    "duration_seconds": 641.35,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_07_Verbs.mp3",
+    "sha256": "4c86ed6022987ff5587346080515983ae17c55d94ea14a55fa3edf4b147982fa",
+    "duration_seconds": 202.34,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_08_Verbs.mp3",
+    "sha256": "54f13a56accd84e9457c60a9caca8bc7b8cb305ae091148c2f95770d391c117a",
+    "duration_seconds": 203.81,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_09_Verbs.mp3",
+    "sha256": "e2c173861a21236d6257c23b514e12b23835a8c3617765d68bdee8f9b1fcbbf4",
+    "duration_seconds": 209.78,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_10_Verbs.mp3",
+    "sha256": "43656ed71d4b4ea903a1ef6d659f107ed177e9ecc02d2220d700627e9a03b6ca",
+    "duration_seconds": 204.91,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_11_Verbs.mp3",
+    "sha256": "c4805597dfc44fd6f1427d9569eb43999e28d640cec72da62452ba6e9fd2d588",
+    "duration_seconds": 204.38,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_12_Verbs.mp3",
+    "sha256": "cc9c5068e9de7cc6124cdbc2cc1dc063f9cc685ba0ff525c1de0ba5086f1c404",
+    "duration_seconds": 205.37,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_13_Verbs.mp3",
+    "sha256": "eb848d7aa5ff3f6621d56fa1ddc4daf00359098730426b3d1331863691f21a46",
+    "duration_seconds": 211.85,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_14_Verbs.mp3",
+    "sha256": "a8f4ee90f0c2dc4d5dcda24a5c95866959927ea5079faacd4abc9b12b1fd9528",
+    "duration_seconds": 196.66,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_15_Verbs.mp3",
+    "sha256": "f7add6b035bca68b708ca94d971baa5b49a362831c408215d2a5a8d7daab1f70",
+    "duration_seconds": 212.66,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_16_Verbs.mp3",
+    "sha256": "01c44aa1d56b893a6512eb5dfc9d2f54bcf9f01cd945d4285be0d26e1ad02d85",
+    "duration_seconds": 197.88,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_17_Verbs.mp3",
+    "sha256": "dee397c00933c39bbb1832f786e1e9feb249031e71023d8be146c445db058aa3",
+    "duration_seconds": 154.94,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_18_Nouns.mp3",
+    "sha256": "63aad3d65efdb4905b0526aa24987577e9e738255ee67d3df4d43258bf7c2859",
+    "duration_seconds": 222.82,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_19_Nouns.mp3",
+    "sha256": "838ef8f65d54e090dccadbf5837a654249ff20e4182c5a756f412983eaeeb745",
+    "duration_seconds": 217.46,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_20_Nouns.mp3",
+    "sha256": "c5c1034d47a093819674cd234536fd66a3c047df37022595346723a8d4d8b7a7",
+    "duration_seconds": 217.75,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_21_Nouns.mp3",
+    "sha256": "24e4afa1d7d054aa9de3fabb8ee470913573a2d4162a254335caa12ff5312f08",
+    "duration_seconds": 225.36,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_22_Nouns.mp3",
+    "sha256": "bd1087ef96b9df8fcf477978c97f85dc7c35742c4c3a4d88a3493eca14c80464",
+    "duration_seconds": 224.04,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_23_Nouns.mp3",
+    "sha256": "2ab45d06447773e5d1e1b3c96221cad530adda3380b33b275a4c8a53fbc482e3",
+    "duration_seconds": 231.89,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  },
+  {
+    "path": ".assets/English_Vocabulary_Pre_Intermediate_corrected_3/Vocabulary_24_Nouns.mp3",
+    "sha256": "30d7d35e476dcee5be74ae067d9dd5364cef8f293259f450b897991f00ae1132",
+    "duration_seconds": 225.05,
+    "sample_rate": 24000,
+    "channels": 1,
+    "embedded_transcript": false,
+    "mapping_status": "unverified",
+    "question_ids": []
+  }
+]

@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily Duoslav local database backup
+[Timer]
+OnCalendar=*-*-* 03:30:00 Europe/Istanbul
+RandomizedDelaySec=900
+Persistent=true
+[Install]
+WantedBy=timers.target

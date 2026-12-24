@@ -1,0 +1,12 @@
+[Unit]
+Description=Duoslav isolated local PostgreSQL backup
+Requires=docker.service
+After=docker.service
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/duoslav/backup-helper.env
+ExecStart=/opt/duoslav/current/deploy/backup-production.sh
+UMask=0077
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7

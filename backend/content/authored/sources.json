@@ -1,0 +1,13 @@
+{
+  "checked_on": "2026-11-01",
+  "policy": "References inform grammar, usage and learning design. All lesson narratives, tasks, translations and answer explanations are original Lingo material; source examples, exercises, definitions and audio are not republished. CEFR bands are editorial targets, not external certification. Dictionary links are lookup aids, not claims of endorsement or per-entry expert approval.",
+  "sources": [
+    {"id":"cefr","publisher":"Council of Europe","title":"CEFR key concepts: action-oriented learning and interaction","url":"https://www.coe.int/en/web/common-european-framework-reference-languages/key-concepts","use":"Communicative outcomes and progression, not a prescriptive grammar syllabus"},
+    {"id":"bc-a","publisher":"British Council","title":"A1–A2 grammar","url":"https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2","use":"Elementary grammar coverage; original scenarios and questions authored separately"},
+    {"id":"bc-b","publisher":"British Council","title":"B1–B2 grammar","url":"https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2","use":"Intermediate grammar coverage; no exercises reproduced"},
+    {"id":"bc-c","publisher":"British Council","title":"C1 grammar","url":"https://learnenglish.britishcouncil.org/free-resources/grammar/c1","use":"Advanced coverage: discourse, stance, inversion, ellipsis and contrast"},
+    {"id":"cambridge","publisher":"Cambridge University Press & Assessment","title":"English Grammar Today","url":"https://dictionary.cambridge.org/grammar/british-grammar/","use":"Grammar and usage reference; definitions/examples are not copied"},
+    {"id":"cambridge-hedges","publisher":"Cambridge University Press & Assessment","title":"Hedges","url":"https://dictionary.cambridge.org/grammar/british-grammar/hedges-just","use":"Qualifying claims and polite/less direct language"},
+    {"id":"bc-listening","publisher":"British Council","title":"A1 listening","url":"https://learnenglish.britishcouncil.org/free-resources/listening/a1","use":"Preparation, comprehension and transcript-based follow-up design; no audio reused"}
+  ]
+}

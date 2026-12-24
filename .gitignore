@@ -1,0 +1,39 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+dist/
+build/
+target/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+backups/
+
+# Local agent configuration
+.claude/
+
+# Python tooling
+__pycache__/
+*.pyc
+generated/
+
+# Private legacy corpus checkout used by optional source verification
+/.assets/

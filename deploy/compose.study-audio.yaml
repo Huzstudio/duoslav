@@ -1,0 +1,8 @@
+# Build a complete pack first. Mount a versioned directory read-only, then recreate the API.
+# docker compose -f compose.yaml -f deploy/compose.study-audio.yaml up -d backend
+services:
+  backend:
+    environment:
+      STUDY_AUDIO_DIR: /opt/lingo/study-audio
+    volumes:
+      - ${STUDY_AUDIO_HOST_DIR:?Set an absolute path to a complete study audio pack}:/opt/lingo/study-audio:ro

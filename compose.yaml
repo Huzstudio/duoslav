@@ -1,0 +1,113 @@
+name: duoslav
+x-backend: &backend
+  image: ${DUOSLAV_BACKEND_IMAGE:-${LINGO_BACKEND_IMAGE:-duoslav-backend:local}}
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  environment: &backend-env
+    APP_ENV: ${APP_ENV:-development}
+    APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
+    DATABASE_URL: postgres://${POSTGRES_USER:-duoslav}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-duoslav}
+    BIND_ADDR: 0.0.0.0:8080
+    RUST_LOG: info
+    TURNSTILE_MODE: ${TURNSTILE_MODE:-strict}
+    EMAIL_DELIVERY_MODE: ${EMAIL_DELIVERY_MODE:-resend}
+    TEST_AUDIO_FIXTURE: ${TEST_AUDIO_FIXTURE:-false}
+    TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:-}
+    TURNSTILE_EXPECTED_HOSTNAME: ${TURNSTILE_EXPECTED_HOSTNAME:-}
+    RESEND_API_KEY: ${RESEND_API_KEY:-}
+    RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:-}
+    RESEND_WEBHOOK_SECRET: ${RESEND_WEBHOOK_SECRET:-}
+    R2_ACCOUNT_ID: ${R2_ACCOUNT_ID:-}
+    R2_PRIVATE_BUCKET: ${R2_PRIVATE_BUCKET:-}
+    R2_BUCKET: ${R2_BUCKET:-}
+    R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
+    R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
+    R2_PUBLIC_BASE_URL: ${R2_PUBLIC_BASE_URL:-}
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  mem_limit: 512m
+  cpus: 1.0
+services:
+  db:
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-duoslav}
+      POSTGRES_DB: ${POSTGRES_DB:-duoslav}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: [postgres_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    mem_limit: 768m
+    cpus: 1.0
+  backend:
+    <<: *backend
+    ports: ['127.0.0.1:8080:8080']
+    healthcheck:
+      test: [CMD, curl, --fail, --silent, http://localhost:8080/api/v1/health/ready]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  worker:
+    <<: *backend
+    command: [worker]
+  frontend:
+    profiles: [web]
+    image: ${DUOSLAV_FRONTEND_IMAGE:-${LINGO_FRONTEND_IMAGE:-duoslav-frontend:local}}
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${NEXT_PUBLIC_TURNSTILE_SITE_KEY:-}
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: 3000
+    restart: unless-stopped
+    mem_limit: 512m
+    cpus: 1.0
+  caddy:
+    profiles: [web]
+    image: caddy:2-alpine
+    ports: ['80:80', '443:443', '443:443/udp']
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      backend:
+        condition: service_healthy
+      frontend:
+        condition: service_started
+    restart: unless-stopped
+    mem_limit: 128m
+    cpus: 0.5
+  restore-db:
+    profiles: [restore]
+    image: postgres:17-bookworm
+    environment:
+      POSTGRES_USER: restorecheck
+      POSTGRES_DB: duoslav_restorecheck
+      POSTGRES_PASSWORD: ${RESTORE_DB_PASSWORD:-isolated-restore-only}
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD, pg_isready, -U, restorecheck, -d, duoslav_restorecheck]
+      interval: 2s
+      retries: 20
+    mem_limit: 512m
+volumes:
+  postgres_data:
+  caddy_data:
+  caddy_config:

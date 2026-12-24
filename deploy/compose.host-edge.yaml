@@ -1,0 +1,19 @@
+# Compose >=2.24.4; combine with compose.yaml under an explicit unique project name.
+# No public application ports and no access to other applications' Docker networks.
+services:
+  backend:
+    ports: !reset []
+    mem_limit: 384m
+  worker:
+    mem_limit: 256m
+  db:
+    image: ${DUOSLAV_POSTGRES_IMAGE:-${LINGO_POSTGRES_IMAGE:-postgres:17-bookworm}}
+    mem_limit: 512m
+  frontend:
+    mem_limit: 384m
+  caddy:
+    image: ${DUOSLAV_CADDY_IMAGE:-${LINGO_CADDY_IMAGE:-caddy:2-alpine}}
+    ports: !override ['127.0.0.1:13443:443']
+    volumes:
+      - ./deploy/Caddyfile.host-edge:/etc/caddy/Caddyfile:ro
+    mem_limit: 96m

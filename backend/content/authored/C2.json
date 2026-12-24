@@ -1,0 +1,1130 @@
+[
+  {
+    "slug": "weighing-evidence",
+    "title": [
+      "C2 · Kanıtı tartmak ve nedensellik",
+      "C2 · Оценка доказательств и причинности"
+    ],
+    "outcome": [
+      "İma, kapsam ve kanıt gücünü ayırt ederek bu bağlamda açık ve ölçülü İngilizce kullan.",
+      "Различайте подтекст, границы утверждения и силу доказательств, выражаясь точно и сдержанно."
+    ],
+    "rule": [
+      "Birlikte değişim, tek başına neden-sonuç ilişkisini kanıtlamaz. Albeit bir ödünleme ekler; attributable to neden atfeder. Insofar as iddianın hangi ölçüde geçerli olduğunu sınırlar.",
+      "Совместное изменение само по себе не доказывает причинность. Albeit вводит уступку; attributable to указывает предполагаемую причину. Insofar as ограничивает степень применимости утверждения."
+    ],
+    "form": "Meaning → evidence → qualification → appropriately framed response",
+    "tip": [
+      "Kesinlik bildiren ifadeleri kanıtın gücüyle karşılaştır; söylenmeyeni de fark et.",
+      "Соотносите степень уверенности с силой доказательств; обращайте внимание и на недосказанное."
+    ],
+    "reading": "A city introduced late-night buses and subsequently reported a fall in car use. The transport committee described the decline as proof that the new service had transformed commuting. Its report, however, omitted a substantial increase in city-centre parking charges during the same period. The buses may well have contributed, albeit to an extent that the available figures cannot establish. Comparing passenger numbers with car journeys is informative only insofar as the two measures describe comparable populations. A survey of existing bus passengers, for instance, says little about residents who still drive. Before attributing the entire change to a single policy, the committee should examine alternative explanations and comparable districts. The point is not to dismiss the service, but to distinguish a plausible contribution from a demonstrated cause.",
+    "reading_tr": "Bir şehir gece geç saatlerde otobüs seferleri başlattı ve daha sonra otomobil kullanımında düşüş bildirdi. Ulaşım komitesi bu düşüşü, yeni hizmetin işe gidiş gelişleri dönüştürdüğünün kanıtı olarak tanımladı. Ancak rapor, aynı dönemde şehir merkezindeki otopark ücretlerinin önemli ölçüde arttığını belirtmiyordu. Otobüsler katkıda bulunmuş olabilir; ne var ki mevcut veriler bunun ne ölçüde olduğunu gösteremez. Yolcu sayılarıyla otomobil yolculuklarını karşılaştırmak, ancak iki ölçüm benzer toplulukları kapsadığı ölçüde anlamlıdır. Örneğin mevcut otobüs yolcularıyla yapılan anket, hâlâ araba kullananlar hakkında pek bir şey söylemez. Komite, değişimin tamamını tek politikaya bağlamadan önce alternatif açıklamaları ve benzer semtleri incelemelidir. Amaç hizmeti değersizleştirmek değil, olası katkıyı kanıtlanmış nedenden ayırmaktır.",
+    "reading_ru": "Город ввёл ночные автобусы, после чего сообщил о снижении использования автомобилей. Транспортный комитет назвал это доказательством того, что новый маршрут изменил поездки на работу. Однако в отчёте не упоминалось существенное повышение платы за парковку в центре за тот же период. Автобусы вполне могли внести вклад, хотя имеющиеся данные не позволяют установить его размер. Сравнение числа пассажиров и автомобильных поездок полезно лишь постольку, поскольку показатели охватывают сопоставимые группы. Например, опрос нынешних пассажиров мало говорит о тех, кто продолжает ездить на машине. Прежде чем объяснять всё изменение одной мерой, комитету следует изучить альтернативные объяснения и сопоставимые районы. Речь не об обесценивании маршрута, а о различии между вероятным вкладом и доказанной причиной.",
+    "examples": [
+      [
+        "The finding is persuasive, albeit preliminary.",
+        "Bulgu, başlangıç niteliğinde olsa da ikna edici.",
+        "Вывод убедителен, хотя и предварителен."
+      ],
+      [
+        "The decline cannot be attributed solely to the buses.",
+        "Düşüş yalnızca otobüslere bağlanamaz.",
+        "Снижение нельзя объяснять исключительно автобусами."
+      ],
+      [
+        "The comparison is useful insofar as the groups are comparable.",
+        "Karşılaştırma, gruplar karşılaştırılabilir olduğu ölçüde yararlıdır.",
+        "Сравнение полезно постольку, поскольку группы сопоставимы."
+      ]
+    ],
+    "vocab": [
+      [
+        "albeit",
+        "olsa da",
+        "хотя и",
+        "The result was encouraging, albeit uncertain.",
+        "Sonuç belirsiz olsa da cesaret vericiydi.",
+        "Результат обнадёживал, хотя и оставался неопределённым."
+      ],
+      [
+        "attributable to",
+        "-e bağlanabilir",
+        "объяснимый чем-либо",
+        "Some of the decline is attributable to higher parking charges.",
+        "Düşüşün bir kısmı daha yüksek otopark ücretlerine bağlanabilir.",
+        "Часть снижения объясняется ростом платы за парковку."
+      ],
+      [
+        "confounding factor",
+        "sonucu yorumlamayı güçleştiren ek etken",
+        "смешивающий фактор",
+        "The increase in parking charges is a confounding factor.",
+        "Otopark ücretlerindeki artış, sonucu yorumlamayı güçleştiren ek bir etkendir.",
+        "Повышение платы за парковку является смешивающим фактором."
+      ],
+      [
+        "insofar as",
+        "-dığı ölçüde",
+        "постольку, поскольку",
+        "The survey is useful insofar as its sample is representative.",
+        "Anket, örneklemi temsil edici olduğu ölçüde yararlıdır.",
+        "Опрос полезен постольку, поскольку его выборка репрезентативна."
+      ]
+    ],
+    "dialogue": [
+      "Analyst: Can we call the buses the sole cause?",
+      "Reviewer: Not on the evidence currently available.",
+      "Analyst: But car use fell after the service began.",
+      "Reviewer: That establishes sequence, not necessarily causation.",
+      "Analyst: What would strengthen the claim?",
+      "Reviewer: A comparison that accounts for the parking charges."
+    ],
+    "dialogue_tr": [
+      "Analist: Otobüsleri tek neden olarak gösterebilir miyiz?",
+      "İnceleyen: Şu anki kanıtlara dayanarak söyleyemeyiz.",
+      "Analist: Ama hizmet başladıktan sonra araba kullanımı düştü.",
+      "İnceleyen: Bu, sıralamayı gösterir; mutlaka nedenselliği değil.",
+      "Analist: İddiayı ne güçlendirir?",
+      "İnceleyen: Otopark ücretlerini hesaba katan bir karşılaştırma."
+    ],
+    "dialogue_ru": [
+      "Аналитик: Можно ли назвать автобусы единственной причиной?",
+      "Рецензент: На основании нынешних данных — нет.",
+      "Аналитик: Но использование машин снизилось после запуска маршрута.",
+      "Рецензент: Это устанавливает последовательность, но необязательно причинность.",
+      "Аналитик: Что укрепило бы утверждение?",
+      "Рецензент: Сравнение, учитывающее плату за парковку."
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Yazarın asıl itirazı nedir?",
+          "В чём главное возражение автора?"
+        ],
+        [
+          "The evidence does not isolate the effect of the buses."
+        ],
+        [
+          "Diğer etken değiştiği için tek neden ayrıştırılmamıştır.",
+          "Другой фактор тоже изменился, поэтому единственная причина не установлена."
+        ],
+        [
+          "The evidence does not isolate the effect of the buses.",
+          "The buses carried no passengers.",
+          "All surveys are useless."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Metindeki may well have contributed neyi ifade eder?",
+          "Что выражает may well have contributed?"
+        ],
+        [
+          "A plausible contribution without a firm causal estimate."
+        ],
+        [
+          "May well olasılığı güçlü görür; katkının miktarını kanıtlamaz.",
+          "May well подчёркивает правдоподобие, но не доказывает размер вклада."
+        ],
+        [
+          "A plausible contribution without a firm causal estimate.",
+          "Absolute proof of causation.",
+          "Certainty that no contribution occurred."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "The result is useful, ___ incomplete.",
+          "The result is useful, ___ incomplete."
+        ],
+        [
+          "albeit"
+        ],
+        [
+          "Albeit ardından kısa bir ödünleme gelir.",
+          "После albeit следует краткая уступительная конструкция."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Some of the change is attributable ___ higher charges.",
+          "Some of the change is attributable ___ higher charges."
+        ],
+        [
+          "to"
+        ],
+        [
+          "Attributable to sabit bir birlikteliktir.",
+          "Устойчивое сочетание: attributable to."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite of the limitations, the argument is persuasive.",
+      "Despite the limitations, the argument is persuasive.",
+      "Despite bir edattır; ardından of eklenmez. Despite + isim öbeği kullanılır.",
+      "Despite — предлог; после него не ставят of. Используйте despite + именная группа."
+    ],
+    "writing": [
+      {
+        "tr": "Metindeki temel iddiayı ve bir sınırlamayı 100–140 kelimede özetle. Kendi değerlendirmene kanıt ekle.",
+        "ru": "В 100–140 словах обобщите основной тезис и одно ограничение текста. Подкрепите свою оценку аргументом.",
+        "model": "A city introduced late-night buses and subsequently reported a fall in car use. The transport committee described the decline as proof that the new service had transformed commuting. Its report, however, omitted a substantial increase in city-centre parking charges during the same period. The buses may well have contributed, albeit to an extent that the available figures cannot establish. Comparing passenger numbers with car journeys is informative only insofar as the two measures describe comparable populations. A survey of existing bus passengers, for instance, says little about residents who still drive. Before attributing the entire change to a single policy, the committee should examine alternative explanations and comparable districts. The point is not to dismiss the service, but to distinguish a plausible contribution from a demonstrated cause.",
+        "feedback_tr": "Temel iddiayı doğru aktar, sınırlamayı saklama ve sonuç ile kanıtı açıkça ayır.",
+        "feedback_ru": "Точно передайте тезис, не скрывайте ограничение и отделяйте вывод от доказательств."
+      },
+      {
+        "tr": "Aynı konuda karşı görüşe saygılı, ölçülü bir cevap yaz. En az bir niteleme ve gerekçeli öneri kullan.",
+        "ru": "Напишите сдержанный ответ на противоположную позицию по той же теме. Используйте оговорку и обоснованное предложение.",
+        "model": "The finding is persuasive, albeit preliminary. The decline cannot be attributed solely to the buses.",
+        "feedback_tr": "Muhatabın görüşünü çarpıtma; katıldığın noktayı belirtip itirazını gerekçelendir.",
+        "feedback_ru": "Не искажайте позицию собеседника; отметьте, с чем согласны, и обоснуйте возражение."
+      }
+    ]
+  },
+  {
+    "slug": "diplomatic-reservations",
+    "title": [
+      "C2 · Diplomatik çekinceler ve taahhüt",
+      "C2 · Дипломатические оговорки и обязательства"
+    ],
+    "outcome": [
+      "İma, kapsam ve kanıt gücünü ayırt ederek bu bağlamda açık ve ölçülü İngilizce kullan.",
+      "Различайте подтекст, границы утверждения и силу доказательств, выражаясь точно и сдержанно."
+    ],
+    "rule": [
+      "Bir görüşe saygı göstermek onu kabul etmek değildir. Contingent on açık bir koşul koyar; notwithstanding önceki engele rağmen demektir. Yumuşak dilin taahhüdün kapsamını gizlemesine izin verme.",
+      "Уважение к позиции не означает согласия. Contingent on задаёт условие, notwithstanding означает несмотря на. Не позволяйте вежливым формулировкам скрывать границы обязательства."
+    ],
+    "form": "Meaning → evidence → qualification → appropriately framed response",
+    "tip": [
+      "Kesinlik bildiren ifadeleri kanıtın gücüyle karşılaştır; söylenmeyeni de fark et.",
+      "Соотносите степень уверенности с силой доказательств; обращайте внимание и на недосказанное."
+    ],
+    "reading": "The project director thanked the supplier for an ambitious proposal, calling it an interesting basis for discussion. The supplier took this as approval and began announcing a launch date. Yet the director had also said that any commitment was contingent on an independent accessibility assessment. In a later meeting, she expressed misgivings about the timetable without questioning the team's competence. With due respect, she observed, enthusiasm cannot substitute for a workable sequence of tests. Her reservation concerned the conditions of delivery, not the value of the product. Notwithstanding the supplier's substantial investment, the launch remained unconfirmed. A carefully worded summary eventually resolved the misunderstanding by separating what had been welcomed, what had been promised, and what still required evidence. Politeness had softened the disagreement; it had never removed the condition.",
+    "reading_tr": "Proje direktörü iddialı teklif için tedarikçiye teşekkür edip onu görüşme için ilginç bir temel olarak nitelendirdi. Tedarikçi bunu onay sayarak açılış tarihini duyurmaya başladı. Oysa direktör, her türlü taahhüdün bağımsız bir erişilebilirlik değerlendirmesine bağlı olduğunu da söylemişti. Sonraki toplantıda ekibin yeterliliğini sorgulamadan takvim hakkındaki çekincelerini dile getirdi. Saygıyla belirtmek gerekirse, heyecanın uygulanabilir bir test sırasının yerini tutamayacağını söyledi. Çekincesi ürünün değerine değil, teslim koşullarına ilişkindi. Tedarikçinin önemli yatırımına rağmen açılış henüz onaylanmamıştı. Dikkatle yazılmış bir özet, neyin olumlu karşılandığını, neyin vaat edildiğini ve ne için hâlâ kanıt gerektiğini ayırarak yanlış anlamayı giderdi. Nezaket anlaşmazlığı yumuşatmıştı; koşulu hiç kaldırmamıştı.",
+    "reading_ru": "Руководитель проекта поблагодарила поставщика за смелое предложение, назвав его интересной основой для обсуждения. Поставщик принял это за одобрение и начал объявлять дату запуска. Между тем руководитель также сказала, что любое обязательство зависит от независимой оценки доступности. На следующей встрече она выразила сомнения в графике, не ставя под вопрос компетентность команды. При всём уважении, заметила она, энтузиазм не заменяет выполнимую последовательность испытаний. Её оговорка касалась условий поставки, а не ценности продукта. Несмотря на значительные вложения поставщика, запуск оставался неподтверждённым. Тщательно составленное резюме устранило недоразумение, разграничив то, что приветствовалось, что было обещано и что ещё требовало доказательств. Вежливость смягчила разногласие, но не отменила условие.",
+    "examples": [
+      [
+        "Our commitment is contingent on a successful assessment.",
+        "Taahhüdümüz başarılı bir değerlendirmeye bağlıdır.",
+        "Наше обязательство зависит от успешной оценки."
+      ],
+      [
+        "With due respect, that does not address the timetable.",
+        "Saygıyla belirtmek gerekirse, bu takvim sorununu ele almıyor.",
+        "При всём уважении, это не решает вопрос графика."
+      ],
+      [
+        "Notwithstanding the investment, the launch is unconfirmed.",
+        "Yatırıma rağmen açılış onaylanmış değil.",
+        "Несмотря на инвестиции, запуск не подтверждён."
+      ]
+    ],
+    "vocab": [
+      [
+        "contingent on",
+        "-e bağlı, koşullu",
+        "зависящий от",
+        "Approval is contingent on further testing.",
+        "Onay, ek testlere bağlıdır.",
+        "Одобрение зависит от дополнительных испытаний."
+      ],
+      [
+        "misgivings",
+        "çekinceler",
+        "опасения, сомнения",
+        "She expressed misgivings about the proposed timetable.",
+        "Önerilen takvim hakkındaki çekincelerini dile getirdi.",
+        "Она выразила опасения по поводу предложенного графика."
+      ],
+      [
+        "notwithstanding",
+        "-e rağmen",
+        "несмотря на",
+        "Notwithstanding their effort, the conditions remain unmet.",
+        "Çabalarına rağmen koşullar hâlâ karşılanmış değil.",
+        "Несмотря на их усилия, условия остаются невыполненными."
+      ],
+      [
+        "with due respect",
+        "saygıyla belirtmek gerekirse",
+        "при всём уважении",
+        "With due respect, we need a more precise answer.",
+        "Saygıyla belirtmek gerekirse, daha kesin bir cevaba ihtiyacımız var.",
+        "При всём уважении, нам нужен более точный ответ."
+      ]
+    ],
+    "dialogue": [
+      "Supplier: May we announce the launch?",
+      "Director: Only once the assessment has been completed.",
+      "Supplier: I thought you welcomed our proposal.",
+      "Director: I did, but welcoming it was not an unconditional commitment.",
+      "Supplier: Shall we record that distinction?",
+      "Director: Please do, so that nobody relies on an unconfirmed date."
+    ],
+    "dialogue_tr": [
+      "Tedarikçi: Açılışı duyurabilir miyiz?",
+      "Direktör: Ancak değerlendirme tamamlandıktan sonra.",
+      "Tedarikçi: Teklifimizi olumlu karşıladığınızı sanmıştım.",
+      "Direktör: Öyle, ama olumlu karşılamak koşulsuz taahhüt değildi.",
+      "Tedarikçi: Bu ayrımı kayda geçirelim mi?",
+      "Direktör: Lütfen; kimse onaylanmamış bir tarihe güvenmesin."
+    ],
+    "dialogue_ru": [
+      "Поставщик: Можно объявить запуск?",
+      "Руководитель: Только после завершения оценки.",
+      "Поставщик: Я думал, вы приветствовали наше предложение.",
+      "Руководитель: Да, но это не было безусловным обязательством.",
+      "Поставщик: Зафиксируем это различие?",
+      "Руководитель: Пожалуйста, чтобы никто не полагался на неподтверждённую дату."
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Tedarikçi neyi yanlış yorumlamıştır?",
+          "Что неверно истолковал поставщик?"
+        ],
+        [
+          "A positive response as an unconditional promise."
+        ],
+        [
+          "Olumlu karşılamak, açık koşulu kaldırmamıştır.",
+          "Положительная реакция не отменила явное условие."
+        ],
+        [
+          "A positive response as an unconditional promise.",
+          "A refusal as a request for money.",
+          "A test result as proof of incompetence."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Direktörün çekincesi neyle ilgilidir?",
+          "К чему относится оговорка руководителя?"
+        ],
+        [
+          "The conditions and timing of delivery."
+        ],
+        [
+          "Metin teslim koşullarını ürünün değerinden ayırır.",
+          "Текст отделяет условия поставки от ценности продукта."
+        ],
+        [
+          "The conditions and timing of delivery.",
+          "The competence of every team member.",
+          "The complete absence of product value."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "The commitment is contingent ___ an assessment.",
+          "The commitment is contingent ___ an assessment."
+        ],
+        [
+          "on"
+        ],
+        [
+          "Contingent on bir koşula bağlılığı bildirir.",
+          "Contingent on обозначает зависимость от условия."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "___ the investment, the launch remains unconfirmed.",
+          "___ the investment, the launch remains unconfirmed."
+        ],
+        [
+          "Notwithstanding"
+        ],
+        [
+          "Notwithstanding isim öbeğinden önce kullanılabilir.",
+          "Notwithstanding может стоять перед именной группой."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite of the limitations, the argument is persuasive.",
+      "Despite the limitations, the argument is persuasive.",
+      "Despite bir edattır; ardından of eklenmez. Despite + isim öbeği kullanılır.",
+      "Despite — предлог; после него не ставят of. Используйте despite + именная группа."
+    ],
+    "writing": [
+      {
+        "tr": "Metindeki temel iddiayı ve bir sınırlamayı 100–140 kelimede özetle. Kendi değerlendirmene kanıt ekle.",
+        "ru": "В 100–140 словах обобщите основной тезис и одно ограничение текста. Подкрепите свою оценку аргументом.",
+        "model": "The project director thanked the supplier for an ambitious proposal, calling it an interesting basis for discussion. The supplier took this as approval and began announcing a launch date. Yet the director had also said that any commitment was contingent on an independent accessibility assessment. In a later meeting, she expressed misgivings about the timetable without questioning the team's competence. With due respect, she observed, enthusiasm cannot substitute for a workable sequence of tests. Her reservation concerned the conditions of delivery, not the value of the product. Notwithstanding the supplier's substantial investment, the launch remained unconfirmed. A carefully worded summary eventually resolved the misunderstanding by separating what had been welcomed, what had been promised, and what still required evidence. Politeness had softened the disagreement; it had never removed the condition.",
+        "feedback_tr": "Temel iddiayı doğru aktar, sınırlamayı saklama ve sonuç ile kanıtı açıkça ayır.",
+        "feedback_ru": "Точно передайте тезис, не скрывайте ограничение и отделяйте вывод от доказательств."
+      },
+      {
+        "tr": "Aynı konuda karşı görüşe saygılı, ölçülü bir cevap yaz. En az bir niteleme ve gerekçeli öneri kullan.",
+        "ru": "Напишите сдержанный ответ на противоположную позицию по той же теме. Используйте оговорку и обоснованное предложение.",
+        "model": "Our commitment is contingent on a successful assessment. With due respect, that does not address the timetable.",
+        "feedback_tr": "Muhatabın görüşünü çarpıtma; katıldığın noktayı belirtip itirazını gerekçelendir.",
+        "feedback_ru": "Не искажайте позицию собеседника; отметьте, с чем согласны, и обоснуйте возражение."
+      }
+    ]
+  },
+  {
+    "slug": "irony-and-implication",
+    "title": [
+      "C2 · İroni ve satır aralarını okumak",
+      "C2 · Ирония и чтение между строк"
+    ],
+    "outcome": [
+      "İma, kapsam ve kanıt gücünü ayırt ederek bu bağlamda açık ve ölçülü İngilizce kullan.",
+      "Различайте подтекст, границы утверждения и силу доказательств, выражаясь точно и сдержанно."
+    ],
+    "rule": [
+      "Sözün düz anlamı, konuşanın tutumuyla aynı olmayabilir. İroniyi ton veya bağlam destekler; tek bir sözcükten kesin niyet çıkarma. Ostensibly görünüşte bildirir, an understatement gerçeğin olduğundan hafif anlatıldığını gösterir.",
+      "Буквальный смысл может отличаться от отношения говорящего. Иронию поддерживают тон или контекст; одного слова недостаточно для уверенного вывода о намерении. Ostensibly означает по видимости; an understatement указывает на преуменьшение."
+    ],
+    "form": "Meaning → evidence → qualification → appropriately framed response",
+    "tip": [
+      "Kesinlik bildiren ifadeleri kanıtın gücüyle karşılaştır; söylenmeyeni de fark et.",
+      "Соотносите степень уверенности с силой доказательств; обращайте внимание и на недосказанное."
+    ],
+    "reading": "When the museum reopened after a year of repairs, its brochure celebrated a seamless transformation. Visitors arriving for the opening found a handwritten sign directing them through a delivery entrance. One guest remarked that the preparations had been impressively discreet. Taken literally, the remark praised restraint; in context, it was an ironic response to the conspicuous lack of preparation. The brochure was ostensibly a guide for visitors, yet it devoted considerably more space to the sponsors than to access arrangements. This was a telling omission, though it did not by itself establish why the information was missing. To call the opening slightly inconvenient would be an understatement. A careful reader can recognise the criticism without assuming that every courteous phrase is sarcastic or that an omission necessarily proves deliberate concealment.",
+    "reading_tr": "Müze bir yıllık onarımın ardından yeniden açıldığında broşürü kusursuz bir dönüşümü övüyordu. Açılışa gelen ziyaretçiler, onları mal kabul girişine yönlendiren el yazısı bir levha buldu. Bir konuk, hazırlıkların etkileyici ölçüde göze çarpmadığını söyledi. Düz anlamıyla bu söz ölçülülüğü övüyordu; bağlamda ise belirgin hazırlık eksikliğine ironik bir tepkiydi. Broşür görünüşte ziyaretçiler için bir rehberdi ama erişim düzenlemelerinden çok sponsorlara yer ayırıyordu. Bu anlamlı bir eksiklikti; ancak tek başına bilginin neden bulunmadığını göstermiyordu. Açılışa biraz zahmetli demek gerçeği hafifletmek olurdu. Dikkatli bir okur, her nazik ifadenin alaycı olduğunu veya bir eksikliğin kasıtlı gizlemeyi mutlaka kanıtladığını varsaymadan eleştiriyi fark edebilir.",
+    "reading_ru": "Когда музей открылся после годового ремонта, его брошюра прославляла безупречное преобразование. Посетители увидели написанную от руки табличку, направлявшую их через служебный вход. Один гость заметил, что подготовка была впечатляюще незаметной. Буквально это звучало как похвала сдержанности; в контексте же было иронической реакцией на очевидную неподготовленность. Брошюра якобы служила путеводителем, но уделяла спонсорам значительно больше места, чем организации доступа. Это было показательное упущение, хотя само по себе оно не объясняло отсутствие информации. Назвать открытие слегка неудобным было бы преуменьшением. Внимательный читатель может распознать критику, не предполагая, что любая вежливая фраза саркастична или что любое упущение доказывает намеренное сокрытие.",
+    "examples": [
+      [
+        "To call the opening inconvenient would be an understatement.",
+        "Açılışa zahmetli demek gerçeği hafifletmek olurdu.",
+        "Назвать открытие неудобным было бы преуменьшением."
+      ],
+      [
+        "The brochure was ostensibly intended for visitors.",
+        "Broşür görünüşte ziyaretçiler için hazırlanmıştı.",
+        "Брошюра якобы предназначалась для посетителей."
+      ],
+      [
+        "The missing access information was a telling omission.",
+        "Erişim bilgisinin bulunmaması anlamlı bir eksiklikti.",
+        "Отсутствие информации о доступе было показательным упущением."
+      ]
+    ],
+    "vocab": [
+      [
+        "an understatement",
+        "gerçeği olduğundan hafif anlatma",
+        "преуменьшение",
+        "Calling the damage minor would be an understatement.",
+        "Hasara küçük demek gerçeği hafifletmek olurdu.",
+        "Назвать ущерб небольшим было бы преуменьшением."
+      ],
+      [
+        "ostensibly",
+        "görünüşte, belirtilen amaca göre",
+        "по видимости, якобы",
+        "The meeting was ostensibly about visitor safety.",
+        "Toplantı görünüşte ziyaretçi güvenliği hakkındaydı.",
+        "Встреча якобы была посвящена безопасности посетителей."
+      ],
+      [
+        "a telling omission",
+        "anlamlı, dikkat çekici eksiklik",
+        "показательное упущение",
+        "The absent explanation was a telling omission.",
+        "Açıklamanın bulunmaması anlamlı bir eksiklikti.",
+        "Отсутствие объяснения было показательным упущением."
+      ],
+      [
+        "read between the lines",
+        "satır aralarını okumak",
+        "читать между строк",
+        "You must read between the lines to notice the criticism.",
+        "Eleştiriyi fark etmek için satır aralarını okumalısın.",
+        "Чтобы заметить критику, нужно читать между строк."
+      ]
+    ],
+    "dialogue": [
+      "Reader: Was the guest genuinely praising the preparations?",
+      "Editor: The context suggests that the praise was ironic.",
+      "Reader: Does the omission prove deliberate concealment?",
+      "Editor: No, that would go beyond the evidence.",
+      "Reader: So criticism and certainty are separate questions?",
+      "Editor: Precisely; an implication need not be a proven accusation."
+    ],
+    "dialogue_tr": [
+      "Okur: Konuk hazırlıkları gerçekten övüyor muydu?",
+      "Editör: Bağlam, övgünün ironik olduğunu düşündürüyor.",
+      "Okur: Eksiklik kasıtlı gizlemeyi kanıtlıyor mu?",
+      "Editör: Hayır, bu kanıtın ötesine geçmek olur.",
+      "Okur: Yani eleştiri ve kesinlik ayrı meseleler mi?",
+      "Editör: Aynen; bir ima, kanıtlanmış bir suçlama olmak zorunda değildir."
+    ],
+    "dialogue_ru": [
+      "Читатель: Гость действительно хвалил подготовку?",
+      "Редактор: Контекст указывает на иронию.",
+      "Читатель: Упущение доказывает намеренное сокрытие?",
+      "Редактор: Нет, такой вывод выходит за пределы доказательств.",
+      "Читатель: Значит, критика и уверенность — разные вопросы?",
+      "Редактор: Именно; намёк не равнозначен доказанному обвинению."
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Konuğun övgüsü bağlam içinde nasıl anlaşılır?",
+          "Как следует понимать похвалу гостя в контексте?"
+        ],
+        [
+          "As criticism of inadequate preparation."
+        ],
+        [
+          "Bağlamda hazırlık eksikliği sözde övgüyle eleştirilir.",
+          "В контексте недостаточная подготовка критикуется посредством мнимой похвалы."
+        ],
+        [
+          "As criticism of inadequate preparation.",
+          "As unconditional approval of the brochure.",
+          "As proof that all visitors were satisfied."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Yazar hangi aşırı yoruma karşı uyarıyor?",
+          "От какого чрезмерного толкования предостерегает автор?"
+        ],
+        [
+          "Treating an omission as proof of deliberate concealment."
+        ],
+        [
+          "Eksiklik gösterilmiştir; kasıt kanıtlanmamıştır.",
+          "Упущение отмечено, но умысел не доказан."
+        ],
+        [
+          "Treating an omission as proof of deliberate concealment.",
+          "Noticing that access information is absent.",
+          "Comparing the brochure with the actual opening."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "You need to read ___ the lines.",
+          "You need to read ___ the lines."
+        ],
+        [
+          "between"
+        ],
+        [
+          "Read between the lines bir deyimdir.",
+          "Read between the lines — устойчивое выражение."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Calling it slightly inconvenient would be ___ understatement.",
+          "Calling it slightly inconvenient would be ___ understatement."
+        ],
+        [
+          "an"
+        ],
+        [
+          "Understatement sesli sesle başlar; an kullanılır.",
+          "Understatement начинается с гласного звука, поэтому требуется an."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite of the limitations, the argument is persuasive.",
+      "Despite the limitations, the argument is persuasive.",
+      "Despite bir edattır; ardından of eklenmez. Despite + isim öbeği kullanılır.",
+      "Despite — предлог; после него не ставят of. Используйте despite + именная группа."
+    ],
+    "writing": [
+      {
+        "tr": "Metindeki temel iddiayı ve bir sınırlamayı 100–140 kelimede özetle. Kendi değerlendirmene kanıt ekle.",
+        "ru": "В 100–140 словах обобщите основной тезис и одно ограничение текста. Подкрепите свою оценку аргументом.",
+        "model": "When the museum reopened after a year of repairs, its brochure celebrated a seamless transformation. Visitors arriving for the opening found a handwritten sign directing them through a delivery entrance. One guest remarked that the preparations had been impressively discreet. Taken literally, the remark praised restraint; in context, it was an ironic response to the conspicuous lack of preparation. The brochure was ostensibly a guide for visitors, yet it devoted considerably more space to the sponsors than to access arrangements. This was a telling omission, though it did not by itself establish why the information was missing. To call the opening slightly inconvenient would be an understatement. A careful reader can recognise the criticism without assuming that every courteous phrase is sarcastic or that an omission necessarily proves deliberate concealment.",
+        "feedback_tr": "Temel iddiayı doğru aktar, sınırlamayı saklama ve sonuç ile kanıtı açıkça ayır.",
+        "feedback_ru": "Точно передайте тезис, не скрывайте ограничение и отделяйте вывод от доказательств."
+      },
+      {
+        "tr": "Aynı konuda karşı görüşe saygılı, ölçülü bir cevap yaz. En az bir niteleme ve gerekçeli öneri kullan.",
+        "ru": "Напишите сдержанный ответ на противоположную позицию по той же теме. Используйте оговорку и обоснованное предложение.",
+        "model": "To call the opening inconvenient would be an understatement. The brochure was ostensibly intended for visitors.",
+        "feedback_tr": "Muhatabın görüşünü çarpıtma; katıldığın noktayı belirtip itirazını gerekçelendir.",
+        "feedback_ru": "Не искажайте позицию собеседника; отметьте, с чем согласны, и обоснуйте возражение."
+      }
+    ]
+  },
+  {
+    "slug": "reconciling-positions",
+    "title": [
+      "C2 · Karşıt görüşleri sentezlemek",
+      "C2 · Синтез противоположных позиций"
+    ],
+    "outcome": [
+      "İma, kapsam ve kanıt gücünü ayırt ederek bu bağlamda açık ve ölçülü İngilizce kullan.",
+      "Различайте подтекст, границы утверждения и силу доказательств, выражаясь точно и сдержанно."
+    ],
+    "rule": [
+      "Sentez, iki görüşün kelimelerini yan yana koymak değil, hangi koşullarda bağdaştıklarını açıklamaktır. On balance gerekçeler tartıldıktan sonra sonuca gider. False dichotomy olası başka seçenekleri dışlayan yapay bir ikilik bildirir.",
+      "Синтез — не простое перечисление позиций, а объяснение условий их совместимости. On balance вводит вывод после взвешивания доводов. False dichotomy обозначает искусственное противопоставление, исключающее другие варианты."
+    ],
+    "form": "Meaning → evidence → qualification → appropriately framed response",
+    "tip": [
+      "Kesinlik bildiren ifadeleri kanıtın gücüyle karşılaştır; söylenmeyeni de fark et.",
+      "Соотносите степень уверенности с силой доказательств; обращайте внимание и на недосказанное."
+    ],
+    "reading": "Two residents argued about a proposed library renovation. One insisted that preserving the building required refusing every alteration; the other claimed that accessibility demanded replacing the entire interior. Both positions treated preservation and access as mutually exclusive, although neither demonstrated that they were. The architect attempted to reconcile their concerns by proposing reversible changes to the entrance and a lift in an existing service area. This did not eliminate every trade-off: some shelving would move, and the work would temporarily reduce seating. It did, however, expose a false dichotomy in the original debate. On balance, the residents supported a trial layout, provided that its effects would be documented before permanent work began. Their agreement rested on a shared method for testing the proposal, rather than on pretending that their priorities had become identical.",
+    "reading_tr": "İki mahalle sakini, önerilen kütüphane yenilemesini tartışıyordu. Biri binayı korumanın her türlü değişikliği reddetmeyi gerektirdiğini, diğeri erişilebilirliğin bütün iç mekânı değiştirmeyi zorunlu kıldığını savunuyordu. İki görüş de koruma ile erişimi birbirini dışlayan seçenekler sayıyordu; oysa hiçbiri bunu göstermemişti. Mimar, girişte geri alınabilir değişiklikler ve mevcut hizmet alanında asansör önererek kaygıları bağdaştırmaya çalıştı. Bu her ödünleşimi ortadan kaldırmıyordu: bazı raflar taşınacak ve çalışma sırasında oturma alanı azalacaktı. Ancak ilk tartışmadaki yapay ikiliği ortaya çıkarıyordu. Sakinler, kalıcı çalışma başlamadan etkilerinin belgelenmesi koşuluyla, her şeyi tarttıktan sonra deneme düzenini destekledi. Uzlaşmaları önceliklerinin aynı hâle geldiği varsayımına değil, öneriyi sınamak için ortak bir yönteme dayanıyordu.",
+    "reading_ru": "Двое жителей спорили о ремонте библиотеки. Один настаивал, что сохранение здания требует отказа от любых изменений; другой утверждал, что доступность предполагает полную замену интерьера. Обе позиции представляли сохранение и доступ как взаимоисключающие, хотя это не было доказано. Архитектор попытался согласовать опасения, предложив обратимые изменения входа и лифт в существующей служебной зоне. Это не устраняло всех компромиссов: часть полок пришлось бы перенести, а во время работ стало бы меньше мест. Однако предложение выявляло ложную дихотомию исходного спора. Взвесив доводы, жители поддержали пробную планировку при условии документирования её последствий до постоянных работ. Их согласие опиралось на общий способ проверки предложения, а не на притворство, будто их приоритеты стали одинаковыми.",
+    "examples": [
+      [
+        "The proposal reconciles access with preservation.",
+        "Öneri erişim ile korumayı bağdaştırıyor.",
+        "Предложение согласует доступность и сохранение."
+      ],
+      [
+        "The original debate rested on a false dichotomy.",
+        "İlk tartışma yapay bir ikiliğe dayanıyordu.",
+        "Первоначальный спор основывался на ложной дихотомии."
+      ],
+      [
+        "On balance, a reversible trial seems preferable.",
+        "Her şey tartıldığında geri alınabilir bir deneme daha uygun görünüyor.",
+        "Взвесив доводы, можно предпочесть обратимый пробный вариант."
+      ]
+    ],
+    "vocab": [
+      [
+        "reconcile",
+        "bağdaştırmak, uzlaştırmak",
+        "согласовать",
+        "We need to reconcile safety with public access.",
+        "Güvenlik ile kamusal erişimi bağdaştırmamız gerekiyor.",
+        "Нам нужно согласовать безопасность и общественный доступ."
+      ],
+      [
+        "a false dichotomy",
+        "yapay ikilik",
+        "ложная дихотомия",
+        "Presenting these as the only options creates a false dichotomy.",
+        "Bunları tek seçenekler olarak sunmak yapay bir ikilik yaratır.",
+        "Представление этих вариантов как единственно возможных создаёт ложную дихотомию."
+      ],
+      [
+        "trade-off",
+        "bir kazanç için başka şeyden ödün verme",
+        "компромисс между выгодами и потерями",
+        "Every design involves a trade-off between space and cost.",
+        "Her tasarım, alan ile maliyet arasında bir ödünleşim içerir.",
+        "Каждый проект предполагает компромисс между пространством и стоимостью."
+      ],
+      [
+        "on balance",
+        "her şey tartıldığında",
+        "взвесив все доводы",
+        "On balance, the trial offers the most useful evidence.",
+        "Her şey tartıldığında deneme en yararlı kanıtı sunuyor.",
+        "Если взвесить все доводы, пробный вариант даёт наиболее полезные данные."
+      ]
+    ],
+    "dialogue": [
+      "Resident: Must we choose between access and preservation?",
+      "Architect: Not necessarily; that assumes too narrow a choice.",
+      "Resident: Would a trial remove every disadvantage?",
+      "Architect: No, but it would make the trade-offs observable.",
+      "Resident: Then what would our agreement mean?",
+      "Architect: Agreement on how to test the proposal, not identical priorities."
+    ],
+    "dialogue_tr": [
+      "Mahalle sakini: Erişim ile koruma arasında seçim yapmamız mı gerekiyor?",
+      "Mimar: Şart değil; bu, seçenekleri fazla dar kabul ediyor.",
+      "Mahalle sakini: Deneme her olumsuzluğu ortadan kaldırır mı?",
+      "Mimar: Hayır, ama ödünleşimleri gözlemlenebilir kılar.",
+      "Mahalle sakini: O hâlde anlaşmamız ne anlama gelir?",
+      "Mimar: Aynı önceliklere değil, önerinin nasıl sınanacağına ilişkin anlaşma."
+    ],
+    "dialogue_ru": [
+      "Житель: Мы обязаны выбирать между доступностью и сохранением?",
+      "Архитектор: Необязательно; такой выбор слишком узок.",
+      "Житель: Пробный вариант устранит все недостатки?",
+      "Архитектор: Нет, но сделает компромиссы наблюдаемыми.",
+      "Житель: Тогда что будет означать наше согласие?",
+      "Архитектор: Согласие о способе проверки, а не совпадение приоритетов."
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Sakinlerin son anlaşması neye dayanır?",
+          "На чём основано итоговое согласие жителей?"
+        ],
+        [
+          "A shared way to test the proposal."
+        ],
+        [
+          "Metin yöntem üzerinde anlaşmayı, aynı önceliklere sahip olmaktan ayırır.",
+          "Текст отличает согласие о методе от совпадения приоритетов."
+        ],
+        [
+          "A shared way to test the proposal.",
+          "Identical priorities in every respect.",
+          "Proof that there are no disadvantages."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "İlk tartışmadaki sorun nedir?",
+          "В чём проблема исходного спора?"
+        ],
+        [
+          "It presents two aims as incompatible without establishing that they are."
+        ],
+        [
+          "Birbirini dışlama iddiası kanıtlanmamıştır.",
+          "Взаимоисключение целей не было доказано."
+        ],
+        [
+          "It presents two aims as incompatible without establishing that they are.",
+          "It gives too much information about the trial.",
+          "It rejects all evidence about building costs."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "We need to reconcile access ___ preservation.",
+          "We need to reconcile access ___ preservation."
+        ],
+        [
+          "with"
+        ],
+        [
+          "Reconcile A with B yapısı kullanılır.",
+          "Используется конструкция reconcile A with B."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "___ balance, a trial seems preferable.",
+          "___ balance, a trial seems preferable."
+        ],
+        [
+          "On"
+        ],
+        [
+          "On balance gerekçeler tartıldıktan sonraki sonucu bildirir.",
+          "On balance вводит результат взвешивания доводов."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite of the limitations, the argument is persuasive.",
+      "Despite the limitations, the argument is persuasive.",
+      "Despite bir edattır; ardından of eklenmez. Despite + isim öbeği kullanılır.",
+      "Despite — предлог; после него не ставят of. Используйте despite + именная группа."
+    ],
+    "writing": [
+      {
+        "tr": "Metindeki temel iddiayı ve bir sınırlamayı 100–140 kelimede özetle. Kendi değerlendirmene kanıt ekle.",
+        "ru": "В 100–140 словах обобщите основной тезис и одно ограничение текста. Подкрепите свою оценку аргументом.",
+        "model": "Two residents argued about a proposed library renovation. One insisted that preserving the building required refusing every alteration; the other claimed that accessibility demanded replacing the entire interior. Both positions treated preservation and access as mutually exclusive, although neither demonstrated that they were. The architect attempted to reconcile their concerns by proposing reversible changes to the entrance and a lift in an existing service area. This did not eliminate every trade-off: some shelving would move, and the work would temporarily reduce seating. It did, however, expose a false dichotomy in the original debate. On balance, the residents supported a trial layout, provided that its effects would be documented before permanent work began. Their agreement rested on a shared method for testing the proposal, rather than on pretending that their priorities had become identical.",
+        "feedback_tr": "Temel iddiayı doğru aktar, sınırlamayı saklama ve sonuç ile kanıtı açıkça ayır.",
+        "feedback_ru": "Точно передайте тезис, не скрывайте ограничение и отделяйте вывод от доказательств."
+      },
+      {
+        "tr": "Aynı konuda karşı görüşe saygılı, ölçülü bir cevap yaz. En az bir niteleme ve gerekçeli öneri kullan.",
+        "ru": "Напишите сдержанный ответ на противоположную позицию по той же теме. Используйте оговорку и обоснованное предложение.",
+        "model": "The proposal reconciles access with preservation. The original debate rested on a false dichotomy.",
+        "feedback_tr": "Muhatabın görüşünü çarpıtma; katıldığın noktayı belirtip itirazını gerekçelendir.",
+        "feedback_ru": "Не искажайте позицию собеседника; отметьте, с чем согласны, и обоснуйте возражение."
+      }
+    ]
+  },
+  {
+    "slug": "precision-and-scope",
+    "title": [
+      "C2 · Resmî metinde kapsam ve kesinlik",
+      "C2 · Точность и границы формулировок"
+    ],
+    "outcome": [
+      "İma, kapsam ve kanıt gücünü ayırt ederek bu bağlamda açık ve ölçülü İngilizce kullan.",
+      "Различайте подтекст, границы утверждения и силу доказательств, выражаясь точно и сдержанно."
+    ],
+    "rule": [
+      "Kesinlik yalnızca uzun sözcükler kullanmak değildir. Bir koşulun neye uygulandığını, yerine geçen şeyin ne olduğunu ve kapsamın nerede bittiğini açıklaştır. Whereby yöntemi veya mekanizmayı açıklar; in lieu of yerine geçmeyi bildirir.",
+      "Точность не сводится к длинным словам. Уточняйте, к чему относится условие, что именно заменяется и где заканчивается область действия. Whereby объясняет механизм; in lieu of обозначает замену."
+    ],
+    "form": "Meaning → evidence → qualification → appropriately framed response",
+    "tip": [
+      "Kesinlik bildiren ifadeleri kanıtın gücüyle karşılaştır; söylenmeyeni de fark et.",
+      "Соотносите степень уверенности с силой доказательств; обращайте внимание и на недосказанное."
+    ],
+    "reading": "A committee proposed a procedure whereby staff could exchange one weekly meeting for a written update. The draft said that updates might be used in lieu of attendance, subject to approval. It did not specify whether approval concerned the procedure as a whole or each individual absence. Some readers therefore understood the exception as automatic, while others assumed that a manager would decide on every occasion. An editor replaced the ambiguous sentence with two shorter ones and added a proviso covering urgent decisions. This was not merely a stylistic improvement: it clarified the scope of the arrangement. The revised wording also retained the distinction between permission and obligation. Staff could submit an update; they were not required to do so. Precision emerged from making relationships explicit, rather than from making the language more elaborate.",
+    "reading_tr": "Bir komite, personelin haftalık toplantılardan birinin yerine yazılı bilgi sunabileceği bir usul önerdi. Taslak, onay şartıyla katılım yerine güncelleme kullanılabileceğini söylüyordu. Onayın usulün tamamıyla mı yoksa her bir devamsızlıkla mı ilgili olduğunu belirtmiyordu. Bu yüzden bazı okurlar istisnayı otomatik sayarken diğerleri her seferinde bir yöneticinin karar vereceğini düşündü. Bir editör belirsiz cümleyi iki kısa cümleyle değiştirip acil kararları kapsayan bir ek koşul ekledi. Bu yalnızca üslup iyileştirmesi değildi; düzenlemenin kapsamını açıklığa kavuşturuyordu. Yeni ifade, izin ile zorunluluk arasındaki ayrımı da koruyordu. Personel güncelleme sunabilirdi; bunu yapmak zorunda değildi. Kesinlik, dili daha süslü kılmaktan değil, ilişkileri açıkça belirtmekten doğuyordu.",
+    "reading_ru": "Комитет предложил порядок, позволяющий сотрудникам заменять одно еженедельное совещание письменной сводкой. В проекте говорилось, что сводку можно использовать вместо присутствия при условии одобрения. Не уточнялось, относится ли одобрение ко всему порядку или к каждому отдельному отсутствию. Поэтому одни читатели считали исключение автоматическим, а другие предполагали решение руководителя в каждом случае. Редактор заменил двусмысленное предложение двумя короткими и добавил оговорку для срочных решений. Это улучшило не только стиль, но и ясность границ договорённости. Новая формулировка также сохранила различие между разрешением и обязанностью. Сотрудники могли представить сводку, но не были обязаны это делать. Точность возникла благодаря явному обозначению связей, а не усложнению языка.",
+    "examples": [
+      [
+        "We need a procedure whereby each request is recorded.",
+        "Her talebin kaydedileceği bir usule ihtiyacımız var.",
+        "Нам нужен порядок, при котором каждый запрос фиксируется."
+      ],
+      [
+        "A written update may be submitted in lieu of attendance.",
+        "Katılım yerine yazılı bir güncelleme sunulabilir.",
+        "Вместо присутствия можно представить письменную сводку."
+      ],
+      [
+        "The proviso limits the scope of the exception.",
+        "Ek koşul, istisnanın kapsamını sınırlar.",
+        "Оговорка ограничивает область действия исключения."
+      ]
+    ],
+    "vocab": [
+      [
+        "whereby",
+        "aracılığıyla, öyle bir şekilde ki",
+        "посредством которого, при котором",
+        "We established a system whereby every change is logged.",
+        "Her değişikliğin kaydedildiği bir sistem kurduk.",
+        "Мы создали систему, при которой каждое изменение фиксируется."
+      ],
+      [
+        "in lieu of",
+        "yerine",
+        "вместо",
+        "She submitted a report in lieu of a presentation.",
+        "Sunum yerine rapor sundu.",
+        "Вместо презентации она представила отчёт."
+      ],
+      [
+        "proviso",
+        "ek koşul, kayıt",
+        "оговорка, условие",
+        "The proviso applies only to urgent decisions.",
+        "Ek koşul yalnızca acil kararlara uygulanır.",
+        "Оговорка относится только к срочным решениям."
+      ],
+      [
+        "scope",
+        "kapsam",
+        "область действия, охват",
+        "The revised text defines the scope of the arrangement.",
+        "Düzeltilen metin düzenlemenin kapsamını tanımlar.",
+        "Исправленный текст определяет границы договорённости."
+      ]
+    ],
+    "dialogue": [
+      "Editor: Does approval concern every individual absence?",
+      "Chair: That is what we intended, but the draft does not say so.",
+      "Editor: Then the relationship must be stated explicitly.",
+      "Chair: Should we replace may with must?",
+      "Editor: Only if you intend to create an obligation.",
+      "Chair: We do not; permission and obligation must remain distinct."
+    ],
+    "dialogue_tr": [
+      "Editör: Onay, her bir devamsızlık için mi gerekiyor?",
+      "Başkan: Niyetimiz buydu ama taslak bunu söylemiyor.",
+      "Editör: O hâlde ilişki açıkça belirtilmeli.",
+      "Başkan: May yerine must mı kullanmalıyız?",
+      "Editör: Yalnızca bir zorunluluk getirmek istiyorsanız.",
+      "Başkan: İstemiyoruz; izin ile zorunluluk ayrı kalmalı."
+    ],
+    "dialogue_ru": [
+      "Редактор: Нужно одобрять каждое отдельное отсутствие?",
+      "Председатель: Мы это имели в виду, но в проекте этого нет.",
+      "Редактор: Тогда эту связь нужно обозначить явно.",
+      "Председатель: Заменить may на must?",
+      "Редактор: Только если вы хотите установить обязанность.",
+      "Председатель: Нет; разрешение и обязанность должны оставаться различными."
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk taslakta hangi ilişki belirsizdir?",
+          "Какая связь неясна в первоначальном проекте?"
+        ],
+        [
+          "What the approval requirement applies to."
+        ],
+        [
+          "Onayın usule mi tek tek devamsızlıklara mı uygulandığı açık değildir.",
+          "Неясно, относится ли одобрение к порядку в целом или к каждому отсутствию."
+        ],
+        [
+          "What the approval requirement applies to.",
+          "Who wrote the committee report.",
+          "Whether written language exists."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "May yerine must kullanmak neyi değiştirirdi?",
+          "Что изменилось бы при замене may на must?"
+        ],
+        [
+          "It would turn permission into an obligation."
+        ],
+        [
+          "May izin, must bu bağlamda zorunluluk bildirir.",
+          "May выражает разрешение, а must в этом контексте — обязанность."
+        ],
+        [
+          "It would turn permission into an obligation.",
+          "It would preserve exactly the same meaning.",
+          "It would automatically remove every exception."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "The update is submitted in lieu ___ attendance.",
+          "The update is submitted in lieu ___ attendance."
+        ],
+        [
+          "of"
+        ],
+        [
+          "Sabit ifade in lieu of biçimindedir.",
+          "Устойчивое выражение имеет вид in lieu of."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "We need a system ___ each request is logged.",
+          "We need a system ___ each request is logged."
+        ],
+        [
+          "whereby"
+        ],
+        [
+          "Whereby burada sistemin işleyişini tanımlar.",
+          "Whereby здесь описывает механизм работы системы."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite of the limitations, the argument is persuasive.",
+      "Despite the limitations, the argument is persuasive.",
+      "Despite bir edattır; ardından of eklenmez. Despite + isim öbeği kullanılır.",
+      "Despite — предлог; после него не ставят of. Используйте despite + именная группа."
+    ],
+    "writing": [
+      {
+        "tr": "Metindeki temel iddiayı ve bir sınırlamayı 100–140 kelimede özetle. Kendi değerlendirmene kanıt ekle.",
+        "ru": "В 100–140 словах обобщите основной тезис и одно ограничение текста. Подкрепите свою оценку аргументом.",
+        "model": "A committee proposed a procedure whereby staff could exchange one weekly meeting for a written update. The draft said that updates might be used in lieu of attendance, subject to approval. It did not specify whether approval concerned the procedure as a whole or each individual absence. Some readers therefore understood the exception as automatic, while others assumed that a manager would decide on every occasion. An editor replaced the ambiguous sentence with two shorter ones and added a proviso covering urgent decisions. This was not merely a stylistic improvement: it clarified the scope of the arrangement. The revised wording also retained the distinction between permission and obligation. Staff could submit an update; they were not required to do so. Precision emerged from making relationships explicit, rather than from making the language more elaborate.",
+        "feedback_tr": "Temel iddiayı doğru aktar, sınırlamayı saklama ve sonuç ile kanıtı açıkça ayır.",
+        "feedback_ru": "Точно передайте тезис, не скрывайте ограничение и отделяйте вывод от доказательств."
+      },
+      {
+        "tr": "Aynı konuda karşı görüşe saygılı, ölçülü bir cevap yaz. En az bir niteleme ve gerekçeli öneri kullan.",
+        "ru": "Напишите сдержанный ответ на противоположную позицию по той же теме. Используйте оговорку и обоснованное предложение.",
+        "model": "We need a procedure whereby each request is recorded. A written update may be submitted in lieu of attendance.",
+        "feedback_tr": "Muhatabın görüşünü çarpıtma; katıldığın noktayı belirtip itirazını gerekçelendir.",
+        "feedback_ru": "Не искажайте позицию собеседника; отметьте, с чем согласны, и обоснуйте возражение."
+      }
+    ]
+  },
+  {
+    "slug": "narrative-perspective",
+    "title": [
+      "C2 · Anlatıcı bakışı ve geriye dönük yorum",
+      "C2 · Перспектива рассказчика и ретроспекция"
+    ],
+    "outcome": [
+      "İma, kapsam ve kanıt gücünü ayırt ederek bu bağlamda açık ve ölçülü İngilizce kullan.",
+      "Различайте подтекст, границы утверждения и силу доказательств, выражаясь точно и сдержанно."
+    ],
+    "rule": [
+      "Anlatıcının kesinliği, okurun aynı kesinliği paylaşmasını gerektirmez. Önceki ipuçlarıyla sonraki açıklamaları karşılaştır. Had it not been for geçmişte gerçekleşmeyen bir koşulu öne çıkarır; in retrospect sonradan yapılan yorumu işaretler.",
+      "Уверенность рассказчика не обязывает читателя разделять её. Сопоставляйте ранние намёки с поздними объяснениями. Had it not been for выделяет нереализованное условие в прошлом; in retrospect обозначает позднейшее осмысление."
+    ],
+    "form": "Meaning → evidence → qualification → appropriately framed response",
+    "tip": [
+      "Kesinlik bildiren ifadeleri kanıtın gücüyle karşılaştır; söylenmeyeni de fark et.",
+      "Соотносите степень уверенности с силой доказательств; обращайте внимание и на недосказанное."
+    ],
+    "reading": "The narrator begins by insisting that she had never doubted her friend's account of the journey. Several pages later, she recalls hiding a letter that contradicted it. She explains the decision as an attempt to spare him embarrassment, although the earlier scene gives her a more immediate reason: the letter also exposes her own mistake. This discrepancy invites the reader to question her interpretation without assuming that every event she describes is invented. An unreliable narrator may report facts accurately while misjudging motives, including her own. In retrospect, a casual reference to an unopened envelope appears to foreshadow the later admission. Had it not been for that detail, the change in perspective might have seemed arbitrary. The final revelation alters the significance of the opening, rather than simply cancelling everything the narrator has said.",
+    "reading_tr": "Anlatıcı, arkadaşının yolculuk anlatısından hiç kuşkulanmadığını vurgulayarak başlar. Birkaç sayfa sonra bu anlatıyla çelişen bir mektubu sakladığını hatırlar. Kararını, arkadaşını utandırmama çabası olarak açıklar; oysa önceki sahne daha doğrudan bir neden gösterir: mektup kendi hatasını da ortaya çıkarmaktadır. Bu tutarsızlık, anlattığı her olayın uydurma olduğunu varsaymadan yorumunu sorgulamaya çağırır. Güvenilmez bir anlatıcı, kendi niyetleri dâhil niyetleri yanlış değerlendirirken olguları doğru aktarabilir. Geriye dönüp bakıldığında, açılmamış zarfa ilişkin gelişigüzel bir söz sonraki itirafın habercisi gibi görünür. O ayrıntı olmasaydı bakış açısındaki değişim keyfî gelebilirdi. Son açıklama, anlatıcının söylediği her şeyi basitçe iptal etmek yerine başlangıcın anlamını değiştirir.",
+    "reading_ru": "Рассказчица начинает с уверения, что никогда не сомневалась в рассказе друга о путешествии. Через несколько страниц она вспоминает, как спрятала противоречившее ему письмо. Она объясняет это желанием уберечь друга от неловкости, хотя предыдущая сцена даёт более непосредственную причину: письмо обнаруживает и её собственную ошибку. Несоответствие побуждает сомневаться в её толковании, не предполагая, что все описанные события вымышлены. Ненадёжный рассказчик может точно сообщать факты, но неверно оценивать мотивы, включая собственные. Оглядываясь назад, читатель замечает, что мимолётное упоминание нераспечатанного конверта предвосхищает позднее признание. Если бы не эта деталь, смена перспективы могла бы показаться произвольной. Финальное открытие меняет значение начала, а не просто отменяет всё сказанное рассказчицей.",
+    "examples": [
+      [
+        "In retrospect, the envelope foreshadows the admission.",
+        "Geriye dönüp bakıldığında zarf, itirafın habercisidir.",
+        "В ретроспективе конверт предвосхищает признание."
+      ],
+      [
+        "Had it not been for the letter, we might have trusted her.",
+        "Mektup olmasaydı ona güvenebilirdik.",
+        "Если бы не письмо, мы могли бы ей поверить."
+      ],
+      [
+        "An unreliable narrator need not invent every event.",
+        "Güvenilmez bir anlatıcının her olayı uydurması gerekmez.",
+        "Ненадёжный рассказчик необязательно выдумывает каждое событие."
+      ]
+    ],
+    "vocab": [
+      [
+        "in retrospect",
+        "geriye dönüp bakıldığında",
+        "оглядываясь назад",
+        "In retrospect, her hesitation seems significant.",
+        "Geriye dönüp bakıldığında tereddüdü anlamlı görünüyor.",
+        "Оглядываясь назад, её колебание кажется значимым."
+      ],
+      [
+        "foreshadow",
+        "önceden haber vermek, ipucunu vermek",
+        "предвосхищать",
+        "Small inconsistencies foreshadow the final revelation.",
+        "Küçük tutarsızlıklar son açıklamanın ipucunu verir.",
+        "Мелкие несоответствия предвосхищают финальное открытие."
+      ],
+      [
+        "an unreliable narrator",
+        "güvenilmez anlatıcı",
+        "ненадёжный рассказчик",
+        "An unreliable narrator may misunderstand her own motives.",
+        "Güvenilmez bir anlatıcı kendi niyetlerini yanlış anlayabilir.",
+        "Ненадёжный рассказчик может неверно понимать собственные мотивы."
+      ],
+      [
+        "had it not been for",
+        "olmasaydı",
+        "если бы не",
+        "Had it not been for the letter, the truth might have remained hidden.",
+        "Mektup olmasaydı gerçek gizli kalabilirdi.",
+        "Если бы не письмо, правда могла бы остаться скрытой."
+      ]
+    ],
+    "dialogue": [
+      "Reader: Must every reported event be false?",
+      "Tutor: No; the narrator may misinterpret motives rather than invent facts.",
+      "Reader: Why does the earlier envelope matter?",
+      "Tutor: It prepares the later change in perspective.",
+      "Reader: Does the ending cancel the opening?",
+      "Tutor: It changes how we interpret it."
+    ],
+    "dialogue_tr": [
+      "Okur: Anlatılan her olayın yanlış olması mı gerekir?",
+      "Eğitmen: Hayır; anlatıcı olguları uydurmak yerine niyetleri yanlış yorumlayabilir.",
+      "Okur: Önceki zarf neden önemli?",
+      "Eğitmen: Sonraki bakış açısı değişimini hazırlar.",
+      "Okur: Son, başlangıcı geçersiz mi kılıyor?",
+      "Eğitmen: Onu nasıl yorumladığımızı değiştirir."
+    ],
+    "dialogue_ru": [
+      "Читатель: Все описанные события обязательно ложны?",
+      "Преподаватель: Нет; рассказчик может неверно понимать мотивы, не выдумывая факты.",
+      "Читатель: Почему важен упомянутый ранее конверт?",
+      "Преподаватель: Он подготавливает последующую смену перспективы.",
+      "Читатель: Концовка отменяет начало?",
+      "Преподаватель: Она меняет наше толкование начала."
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Metin anlatıcının güvenilmezliğini nasıl tanımlar?",
+          "Как текст описывает ненадёжность рассказчицы?"
+        ],
+        [
+          "She may misrepresent motives while accurately reporting events."
+        ],
+        [
+          "Olgularla niyetlerin yorumu birbirinden ayrılır.",
+          "Текст разграничивает факты и толкование мотивов."
+        ],
+        [
+          "She may misrepresent motives while accurately reporting events.",
+          "Every event is necessarily invented.",
+          "No reader can question her interpretation."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Zarf ayrıntısının işlevi nedir?",
+          "Какова функция детали с конвертом?"
+        ],
+        [
+          "It prepares the later shift in interpretation."
+        ],
+        [
+          "Önceki ipucu sonraki değişimi hazırlar.",
+          "Ранний намёк подготавливает последующее изменение."
+        ],
+        [
+          "It prepares the later shift in interpretation.",
+          "It proves that the friend wrote every letter.",
+          "It makes all earlier scenes irrelevant."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Had it not been ___ the letter, the truth might have stayed hidden.",
+          "Had it not been ___ the letter, the truth might have stayed hidden."
+        ],
+        [
+          "for"
+        ],
+        [
+          "Had it not been for geçmiş koşul devrikliğidir.",
+          "Had it not been for — инверсия в условной конструкции о прошлом."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "In ___, the hesitation seems significant.",
+          "In ___, the hesitation seems significant."
+        ],
+        [
+          "retrospect"
+        ],
+        [
+          "In retrospect sonradan yapılan değerlendirmeyi bildirir.",
+          "In retrospect обозначает оценку с позиции более позднего знания."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite of the limitations, the argument is persuasive.",
+      "Despite the limitations, the argument is persuasive.",
+      "Despite bir edattır; ardından of eklenmez. Despite + isim öbeği kullanılır.",
+      "Despite — предлог; после него не ставят of. Используйте despite + именная группа."
+    ],
+    "writing": [
+      {
+        "tr": "Metindeki temel iddiayı ve bir sınırlamayı 100–140 kelimede özetle. Kendi değerlendirmene kanıt ekle.",
+        "ru": "В 100–140 словах обобщите основной тезис и одно ограничение текста. Подкрепите свою оценку аргументом.",
+        "model": "The narrator begins by insisting that she had never doubted her friend's account of the journey. Several pages later, she recalls hiding a letter that contradicted it. She explains the decision as an attempt to spare him embarrassment, although the earlier scene gives her a more immediate reason: the letter also exposes her own mistake. This discrepancy invites the reader to question her interpretation without assuming that every event she describes is invented. An unreliable narrator may report facts accurately while misjudging motives, including her own. In retrospect, a casual reference to an unopened envelope appears to foreshadow the later admission. Had it not been for that detail, the change in perspective might have seemed arbitrary. The final revelation alters the significance of the opening, rather than simply cancelling everything the narrator has said.",
+        "feedback_tr": "Temel iddiayı doğru aktar, sınırlamayı saklama ve sonuç ile kanıtı açıkça ayır.",
+        "feedback_ru": "Точно передайте тезис, не скрывайте ограничение и отделяйте вывод от доказательств."
+      },
+      {
+        "tr": "Aynı konuda karşı görüşe saygılı, ölçülü bir cevap yaz. En az bir niteleme ve gerekçeli öneri kullan.",
+        "ru": "Напишите сдержанный ответ на противоположную позицию по той же теме. Используйте оговорку и обоснованное предложение.",
+        "model": "In retrospect, the envelope foreshadows the admission. Had it not been for the letter, we might have trusted her.",
+        "feedback_tr": "Muhatabın görüşünü çarpıtma; katıldığın noktayı belirtip itirazını gerekçelendir.",
+        "feedback_ru": "Не искажайте позицию собеседника; отметьте, с чем согласны, и обоснуйте возражение."
+      }
+    ]
+  }
+]

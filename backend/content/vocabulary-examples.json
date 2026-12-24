@@ -1,0 +1,2578 @@
+{
+  "version": 1,
+  "items": {
+    "92:4": {
+      "source_word_sha256": "1d11c0ad87732f0335c0e05a21fa28b6b30077d5ef7cc51fb7f0d5f4470c4d5f",
+      "word": "Spain / Spanish",
+      "en": "She lives in Spain and speaks Spanish.",
+      "tr": "İspanya'da yaşıyor ve İspanyolca konuşuyor.",
+      "ru": "Она живёт в Испании и говорит по-испански.",
+      "method": "authored_context"
+    },
+    "150:2": {
+      "source_word_sha256": "a4c7c411870fd39fd8aca644a554c8c291143e86efcf07da41f1d2abd5445df9",
+      "word": "Me too. / Me neither.",
+      "en": "I'm not a big fan of football. — Me neither.",
+      "tr": "Futbolu pek sevmem. — Ben de.",
+      "ru": "Я не очень люблю футбол. — Я тоже.",
+      "source_item_id": "150:example:2",
+      "method": "curriculum_context"
+    },
+    "158:2": {
+      "source_word_sha256": "b537a24edaae61442fd80fb356e37c7c54a88ac83130ba031fc0ac5a598cdace",
+      "word": "book in advance",
+      "en": "It's cheaper if you book in advance.",
+      "tr": "Önceden rezervasyon yaparsan daha ucuz.",
+      "ru": "Если бронировать заранее, дешевле.",
+      "source_item_id": "158:example:0",
+      "method": "curriculum_context"
+    },
+    "158:5": {
+      "source_word_sha256": "8477732957f8292f500dd3cef77d7a5b5e2e02106ef0ab7b1b39e350013599c5",
+      "word": "travel light",
+      "en": "I always travel light — just one backpack.",
+      "tr": "Hep az eşyayla seyahat ederim, tek bir sırt çantası.",
+      "ru": "Я всегда путешествую налегке — один рюкзак.",
+      "source_item_id": "158:example:2",
+      "method": "curriculum_context"
+    },
+    "252:1": {
+      "source_word_sha256": "d59f4735ce91ca2e4dc96abf369c4a2dfa18619f6fa1c8c090370c848024889e",
+      "word": "landlord / landlady",
+      "en": "The landlord wants a deposit of two months' rent.",
+      "tr": "Ev sahibi iki aylık kira tutarında depozito istiyor.",
+      "ru": "Хозяин просит залог в размере двухмесячной платы.",
+      "source_item_id": "252:example:2",
+      "method": "curriculum_context"
+    },
+    "252:4": {
+      "source_word_sha256": "7f64fcde073e0a924b53f7a606321665c2c91c6a06e3e13e342dfbfdc6945b67",
+      "word": "bills included",
+      "en": "The rent is 15,000 lira a month, bills included.",
+      "tr": "Kira aylık 15.000 lira, faturalar dahil.",
+      "ru": "Аренда — 15 000 лир в месяц, коммунальные включены.",
+      "source_item_id": "252:example:1",
+      "method": "curriculum_context"
+    },
+    "171:5": {
+      "source_word_sha256": "a42816c9547d08e7669dda46f66c594f740b65ab700a61679072895a7c2484fc",
+      "word": "gain experience",
+      "en": "And how did you gain experience in this field?",
+      "tr": "Bu alanda nasıl tecrübe kazandın?",
+      "ru": "И как вы приобрели опыт в этой области?",
+      "source_item_id": "171:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "175:7": {
+      "source_word_sha256": "2a425930eed9b4062b3f00a2aea99c5f224a45a6fe9a42a6a48939af85217cfc",
+      "word": "have a lot in common",
+      "en": "We have a lot in common — we both love jazz.",
+      "tr": "Çok ortak noktamız var; ikimiz de cazı seviyoruz.",
+      "ru": "У нас много общего — мы оба любим джаз.",
+      "source_item_id": "175:example:3",
+      "method": "curriculum_context"
+    },
+    "177:5": {
+      "source_word_sha256": "d580918bf5ac89a716ee4fbcfafb14a3f45fbe724dc6fef1c437cc4d206e49db",
+      "word": "Fair enough.",
+      "en": "Fair enough. I hadn't thought of it like that.",
+      "tr": "Yeterince adil. Böyle düşünmemiştim.",
+      "ru": "Достаточно справедливо. Я не думал об этом так.",
+      "source_item_id": "177:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "253:2": {
+      "source_word_sha256": "8284bbc3629584fad8206c8bd1d198af5ebcfd43b9ce81f947a5dd6b911271cc",
+      "word": "I didn't mean to…",
+      "en": "I didn't mean to upset you.",
+      "tr": "Seni üzmek istemedim.",
+      "ru": "Я не хотел тебя расстроить.",
+      "source_item_id": "253:example:2",
+      "method": "curriculum_context"
+    },
+    "253:3": {
+      "source_word_sha256": "25b5c7c973a73bccb9476c787d67ce3fbdc99c9423665f1f1755d64cb4bbc6e0",
+      "word": "make it up to sb",
+      "en": "I know. It was totally my fault. I should have put it in my calendar. Let me make it up to you — dinner on me this Friday?",
+      "tr": "Biliyorum. Tamamen benim hatamdı. Bunu takvimime yazmalıydım. Telafi etmeme izin ver; bu cuma akşam yemeği benden olsun mu?",
+      "ru": "Я знаю. Это была моя вина. Я должен был записать это в свой календарь. Позволь мне загладить вину: в эту пятницу поужинаем за мой счёт?",
+      "source_item_id": "253:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "253:6": {
+      "source_word_sha256": "cf0a9a9f37400e8b6f70a0bbc7916e4e68d27d4dfd5a8740a4d471bf22b301c5",
+      "word": "Apology accepted.",
+      "en": "OK, apology accepted. But you're paying for dessert too!",
+      "tr": "Tamam, özür kabul edildi. Ama tatlıyı da ödeyeceksin!",
+      "ru": "Хорошо, извинения приняты. Но ты платишь и за десерт!",
+      "source_item_id": "253:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "178:2": {
+      "source_word_sha256": "9c8027f087cf896826c0cc089b8cd32832183706d2155c56a345a7186725eb7f",
+      "word": "in addition",
+      "en": "The flat is close to the metro. In addition, it has a big balcony.",
+      "tr": "Daire metroya yakın. Ayrıca büyük bir balkonu var.",
+      "ru": "Квартира рядом с метро. Кроме того, у неё большой балкон.",
+      "source_item_id": "178:example:2",
+      "method": "curriculum_context"
+    },
+    "178:3": {
+      "source_word_sha256": "2b7c714bdbb0449f2697c7d53dd2a2394d0e60ec4fe619e57958a0fc74198238",
+      "word": "as a result",
+      "en": "The flight was cancelled. As a result, we spent the night at the airport.",
+      "tr": "Uçuş iptal edildi. Sonuç olarak geceyi havalimanında geçirdik.",
+      "ru": "Рейс отменили. В результате мы провели ночь в аэропорту.",
+      "source_item_id": "178:example:1",
+      "method": "curriculum_context"
+    },
+    "179:1": {
+      "source_word_sha256": "a5d0157b5c35be552cbc2f75e1f79241411efc91abfe19cbf110226478bcac6c",
+      "word": "I would be grateful if…",
+      "en": "I would be grateful if you could send me the forms.",
+      "tr": "Formları bana gönderebilirseniz minnettar olurum.",
+      "ru": "Я был бы признателен, если бы вы могли прислать мне бланки.",
+      "method": "authored_context"
+    },
+    "179:2": {
+      "source_word_sha256": "6f46c80169730cb16362d91120cb1266f0168e163e97d03c986366d3c8955e60",
+      "word": "look forward to hearing from you",
+      "en": "I look forward to hearing from you.",
+      "tr": "Senden haber bekliyorum.",
+      "ru": "С нетерпением жду ваших сообщений.",
+      "source_item_id": "179:reading:4",
+      "method": "curriculum_context"
+    },
+    "179:6": {
+      "source_word_sha256": "2984d89c5eb995f2254424e0b94dbc587bd69f640b2aacc101cadbf7b8d57112",
+      "word": "Let me know.",
+      "en": "Please let me know if the deadline is not workable.",
+      "tr": "Son tarih uygun değilse lütfen haber verin.",
+      "ru": "Сообщите, если срок невыполним.",
+      "source_item_id": "skills-b2-register-and-tone:example:2",
+      "method": "curriculum_context"
+    },
+    "182:1": {
+      "source_word_sha256": "ea4c55ca1f43fc93f10cc4c2f703e50d51f491cca91accda9c3267e65198e6fe",
+      "word": "exhausted",
+      "en": "I was exhausted because I'd been travelling for 20 hours.",
+      "tr": "20 saattir yolda olduğum için bitkindim.",
+      "ru": "Я был измотан, потому что провёл в дороге 20 часов.",
+      "source_item_id": "183:example:0",
+      "method": "curriculum_context"
+    },
+    "183:0": {
+      "source_word_sha256": "f5b8faf44c19ed920f8a81885e4f5720570e83e79d59872739ad7b1b6b677583",
+      "word": "the last straw",
+      "en": "He'd been feeling unhappy there for months, and then they cancelled his holiday. That was the last straw.",
+      "tr": "Orada aylardır mutsuz hissediyordu, sonra tatilini iptal ettiler. Bu son damla oldu.",
+      "ru": "Он чувствовал себя там несчастным месяцами, а потом отменили его отпуск. Это была последняя капля.",
+      "source_item_id": "183:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "184:0": {
+      "source_word_sha256": "dff999ce872ecfc95d11c07285d94711383a286eb3dc7d0b8cac9e35bc9c7764",
+      "word": "this time tomorrow / next week",
+      "en": "This time tomorrow I will be flying home; this time next week I will be back at work.",
+      "tr": "Yarın bu saatlerde eve uçuyor olacağım; gelecek hafta bu saatlerde yeniden işte olacağım.",
+      "ru": "Завтра в это время я буду лететь домой, а через неделю в это же время снова буду на работе.",
+      "method": "authored_context"
+    },
+    "186:4": {
+      "source_word_sha256": "ccf9920a2752bf0b17210b9ccd3f681d9e3d15140a50d916a52e46758c345fe1",
+      "word": "make a profit / loss",
+      "en": "The company made a loss last year, so they're cutting costs.",
+      "tr": "Şirket geçen yıl zarar etti, bu yüzden maliyetleri kısıyorlar.",
+      "ru": "В прошлом году компания понесла убытки, поэтому сокращает расходы.",
+      "source_item_id": "186:example:2",
+      "method": "curriculum_context"
+    },
+    "186:6": {
+      "source_word_sha256": "a0359ce6c8dd50e3cb6885d05654f7e1dfba067e40655bbf787162cb42dcb26f",
+      "word": "reach an agreement",
+      "en": "After long negotiations, we finally reached an agreement.",
+      "tr": "Uzun müzakerelerden sonra sonunda bir anlaşmaya vardık.",
+      "ru": "После долгих переговоров мы наконец пришли к соглашению.",
+      "source_item_id": "186:example:3",
+      "method": "curriculum_context"
+    },
+    "186:9": {
+      "source_word_sha256": "c8acf97cdfbd43a2e8f99e560dab2f571227ef500612d0299ed007c4f05864ee",
+      "word": "in the long run",
+      "en": "I'll try. If we rush, we'll make mistakes and that'll cost us more in the long run.",
+      "tr": "Deneyeceğim. Acele edersek hatalar yaparız ve bu uzun vadede bize daha pahalıya patlar.",
+      "ru": "Попробую. Если мы поспешим, мы совершим ошибки и это будет стоить нам больше в долгосрочной перспективе.",
+      "source_item_id": "186:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "189:1": {
+      "source_word_sha256": "a8341b93141aee831ea8bc0ae5adef09ad3348ad80b3b51abf6d44bb3714677c",
+      "word": "be hard on yourself",
+      "en": "Don't be so hard on yourself. If you hadn't been so nervous, you'd have remembered.",
+      "tr": "Kendine bu kadar sert davranma. Eğer bu kadar gergin olmasaydın, hatırlardın.",
+      "ru": "Не будь таким жестким с собой. Если бы ты не так нервничал, ты бы вспомнил.",
+      "source_item_id": "189:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "189:4": {
+      "source_word_sha256": "9b7d5bf993394c7c2deac8ac4d1fbeb5d21982b2437a6efbd6b424b89a61b570",
+      "word": "turning point",
+      "en": "This finding was the turning point.",
+      "tr": "Bu bulgu dönüm noktasıydı.",
+      "ru": "Это открытие стало поворотным моментом.",
+      "source_item_id": "skills-c1-negative-inversion:vocabulary_example:1",
+      "method": "curriculum_context"
+    },
+    "190:0": {
+      "source_word_sha256": "22d4613839d1042b7e8b20f76466e8ed0b6b9ffe40f5849e4e94d7cac69ca932",
+      "word": "in debt",
+      "en": "If I had saved more money, I wouldn't be in debt now.",
+      "tr": "Daha çok para biriktirseydim şimdi borçlu olmazdım.",
+      "ru": "Если бы я копил больше денег, у меня бы сейчас не было долгов.",
+      "source_item_id": "190:example:0",
+      "method": "curriculum_context"
+    },
+    "190:1": {
+      "source_word_sha256": "34f9a187aeae47e4f367981f3b9e68818f5058a47eebd9fd7cdb9cbaa01a05a6",
+      "word": "stubborn",
+      "en": "True. And if I weren't so stubborn, I would have listened to my parents back then!",
+      "tr": "Doğru. Ve eğer bu kadar inatçı olmasaydım, o zamanlar ebeveynlerimi dinlerdim!",
+      "ru": "Верно. И если бы я не была такой упрямой, я бы послушалась своих родителей!",
+      "source_item_id": "190:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "190:2": {
+      "source_word_sha256": "7c1e8570bacb45062a9e7b7a28e8ee441af8949f4dc69b21637a347b0a61f227",
+      "word": "back then",
+      "en": "True. And if I weren't so stubborn, I would have listened to my parents back then!",
+      "tr": "Doğru. Ve eğer bu kadar inatçı olmasaydım, o zamanlar ebeveynlerimi dinlerdim!",
+      "ru": "Верно. И если бы я не была такой упрямой, я бы послушалась своих родителей!",
+      "source_item_id": "190:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "191:2": {
+      "source_word_sha256": "d8d0944f82b71168a257ee50328cbd1d0bdd8f0fc2edd527172d5cfaaa72dda7",
+      "word": "occasionally",
+      "en": "And I wish your boss would give you a day off occasionally!",
+      "tr": "Keşke patronun sana ara sıra izin verseydi!",
+      "ru": "И я хотел бы, чтобы твой босс давал тебе отпуск время от времени!",
+      "source_item_id": "191:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "191:3": {
+      "source_word_sha256": "d72e279e2c996c44509f522335583ebd38b087b87dabf4cefc96732b0f3e8d9d",
+      "word": "complain about",
+      "en": "I want to complain about the service.",
+      "tr": "Hizmetten şikayet etmek istiyorum.",
+      "ru": "Я хочу пожаловаться на обслуживание.",
+      "source_item_id": "136:vocabulary_example:7",
+      "method": "curriculum_context"
+    },
+    "192:0": {
+      "source_word_sha256": "c8a69f69754487458ba1b8ff473d119702d7e43925fae45475156780939bc606",
+      "word": "unless",
+      "en": "Unless it rains, we can walk.",
+      "tr": "Yağmur yağmazsa yürüyebiliriz.",
+      "ru": "Если не будет дождя, можем пойти пешком.",
+      "source_item_id": "skills-a2-conditional-picnic:example:2",
+      "method": "curriculum_context"
+    },
+    "192:1": {
+      "source_word_sha256": "c62bc89b2ac284fad0a21524d84059df6b2c8a67a877d32c8b37ac2c5f8227b7",
+      "word": "as long as",
+      "en": "You can stay as long as you keep the room tidy.",
+      "tr": "Odayı düzenli tuttuğun sürece kalabilirsin.",
+      "ru": "Можешь остаться, если будешь поддерживать порядок в комнате.",
+      "source_item_id": "192:example:1",
+      "method": "curriculum_context"
+    },
+    "192:2": {
+      "source_word_sha256": "d5201236a8320664f0bdef3b6e559767277acb6de9a70dbe5ba14a4409776b1a",
+      "word": "provided that",
+      "en": "We can include it provided that the deadline moves.",
+      "tr": "Son tarih değişirse bunu dahil edebiliriz.",
+      "ru": "Можем включить это при переносе срока.",
+      "source_item_id": "skills-b2-negotiating-scope:example:0",
+      "method": "curriculum_context"
+    },
+    "192:3": {
+      "source_word_sha256": "adf829976c676ace912a99d504555b40528d88412299df855dfaeaf52c3cede1",
+      "word": "in case",
+      "en": "I'll take some snacks in case we get hungry.",
+      "tr": "Acıkırsak diye biraz atıştırmalık alacağım.",
+      "ru": "Возьму перекусить на случай, если проголодаемся.",
+      "source_item_id": "192:example:2",
+      "method": "curriculum_context"
+    },
+    "192:4": {
+      "source_word_sha256": "8e48aec36376384325d68b965c7a74f53582a463f9306bb6c48090f4097e6dd2",
+      "word": "otherwise",
+      "en": "Save your work regularly; otherwise you might lose it.",
+      "tr": "Çalışmanı düzenli kaydet; yoksa kaybedebilirsin.",
+      "ru": "Сохраняй работу регулярно, иначе можешь её потерять.",
+      "source_item_id": "192:example:3",
+      "method": "curriculum_context"
+    },
+    "193:1": {
+      "source_word_sha256": "6d997a0a1311f97504a32f4e670fbac74ce88653ee6a1892bd52b984e0b1bc8e",
+      "word": "devastated",
+      "en": "She was devastated when her dog died.",
+      "tr": "Köpeği öldüğünde yıkıldı.",
+      "ru": "Когда умерла его собака, он был раздавлен горем.",
+      "source_item_id": "193:example:1",
+      "method": "curriculum_context"
+    },
+    "195:1": {
+      "source_word_sha256": "ee8250fb76e094b34b471f13a73dbbe51d1ae142e9df59d7c0d31ec20f0a0a8e",
+      "word": "evidence",
+      "en": "The evidence supports a limited trial, not immediate replacement.",
+      "tr": "Kanıt hemen değiştirmeyi değil sınırlı denemeyi destekliyor.",
+      "ru": "Данные поддерживают ограниченную пробу, не немедленную замену.",
+      "source_item_id": "skills-c1-capstone-briefing:example:0",
+      "method": "curriculum_context"
+    },
+    "196:0": {
+      "source_word_sha256": "2b342cf8a5bd60ff91c5df3862e6a7b1d5463b97bf807c0b78c7dea4b853c632",
+      "word": "You shouldn't have!",
+      "en": "You bought me flowers? You shouldn't have! Thank you so much.",
+      "tr": "Bana çiçek mi aldın? Zahmet etmeseydin! Çok teşekkür ederim.",
+      "ru": "Ты купил мне цветы? Не стоило! Большое спасибо.",
+      "method": "authored_context"
+    },
+    "196:1": {
+      "source_word_sha256": "dcbe3413cdd26c043617452b996f79ec554c6bed0710aeb2d6538e63a9f334b3",
+      "word": "sold out",
+      "en": "I should have booked the tickets earlier. Now they're sold out.",
+      "tr": "Biletleri daha erken almalıydım. Şimdi tükendi.",
+      "ru": "Надо было купить билеты раньше. Теперь они распроданы.",
+      "source_item_id": "196:example:0",
+      "method": "curriculum_context"
+    },
+    "197:0": {
+      "source_word_sha256": "f9fc1610d9cbf99a1cb15436d27b0146705c92c12b8a9ef011f0b92e59e7acc9",
+      "word": "be supposed to",
+      "en": "The room was supposed to be quiet.",
+      "tr": "Odanın sessiz olması gerekiyordu.",
+      "ru": "Предполагалось, что номер будет тихим.",
+      "source_item_id": "skills-b1-complaint-with-evidence:example:0",
+      "method": "curriculum_context"
+    },
+    "197:1": {
+      "source_word_sha256": "aee14d31616664f0b8e08eea91f5fd8db2ba1b09611b84182f065ca1d178c3d1",
+      "word": "be allowed to",
+      "en": "You're not allowed to take photos in the museum.",
+      "tr": "Müzede fotoğraf çekmek yasak.",
+      "ru": "В музее фотографировать запрещено.",
+      "source_item_id": "197:example:1",
+      "method": "curriculum_context"
+    },
+    "197:2": {
+      "source_word_sha256": "29be1d587aec3d28d0736db156f5a8c40478d90b321dbe5cef79dd585e101dcd",
+      "word": "be bound to",
+      "en": "Don't worry, they're bound to call you back.",
+      "tr": "Merak etme, seni kesinlikle geri arayacaklar.",
+      "ru": "Не волнуйся, тебе обязательно перезвонят.",
+      "source_item_id": "197:example:2",
+      "method": "curriculum_context"
+    },
+    "197:3": {
+      "source_word_sha256": "4d22f6cc1b3d36d801bb84e1547402516c20dbb6bf21cdf8053a06e4ade703cd",
+      "word": "be likely to",
+      "en": "Prices are likely to rise next year.",
+      "tr": "Fiyatların gelecek yıl artması muhtemel.",
+      "ru": "Цены, скорее всего, вырастут в следующем году.",
+      "source_item_id": "197:example:3",
+      "method": "curriculum_context"
+    },
+    "197:4": {
+      "source_word_sha256": "58128cd4a1213975db98c957f0dfb817cba3659ed7d8ba43756c37f31bf54d2b",
+      "word": "power cut",
+      "en": "I was supposed to start at nine, but the office is closed — there's a power cut.",
+      "tr": "Saat dokuzda başlamam gerekiyordu, ama ofis kapalı  elektrik kesintisi var.",
+      "ru": "Я должен был начать в девять, но офис закрыт, отключили электричество.",
+      "source_item_id": "197:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "198:6": {
+      "source_word_sha256": "982776aa0b872d5a1b4d12327c58492b1ac9fe4a811210efa911a0447e085b85",
+      "word": "suspect",
+      "en": "They've arrested a suspect, but they don't have much evidence yet.",
+      "tr": "Bir şüpheliyi tutukladılar ama henüz çok fazla delilleri yok.",
+      "ru": "Они арестовали подозреваемого, но у них пока мало доказательств.",
+      "source_item_id": "198:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "198:7": {
+      "source_word_sha256": "ee8250fb76e094b34b471f13a73dbbe51d1ae142e9df59d7c0d31ec20f0a0a8e",
+      "word": "evidence",
+      "en": "The evidence supports a limited trial, not immediate replacement.",
+      "tr": "Kanıt hemen değiştirmeyi değil sınırlı denemeyi destekliyor.",
+      "ru": "Данные поддерживают ограниченную пробу, не немедленную замену.",
+      "source_item_id": "skills-c1-capstone-briefing:example:0",
+      "method": "curriculum_context"
+    },
+    "198:8": {
+      "source_word_sha256": "9015b0cc071704f02b472dad7394dece485e2a6a2a7463e90b9bc8ae828b24a6",
+      "word": "break into",
+      "en": "Yes! They broke into number 12 while the family was on holiday.",
+      "tr": "Evet! Aile tatildeyken 12 numaraya zorla girdiler.",
+      "ru": "Да! Они ворвались в номер 12, когда семья была в отпуске.",
+      "source_item_id": "198:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "200:0": {
+      "source_word_sha256": "e5d5b971139eefeb36d6edb9938fa246740c90da2003626487eb2d5d9646aec6",
+      "word": "ship",
+      "en": "We will ship your order as soon as payment is confirmed.",
+      "tr": "Ödeme onaylanır onaylanmaz siparişinizi kargoya vereceğiz.",
+      "ru": "Мы отправим ваш заказ, как только платёж будет подтверждён.",
+      "method": "authored_context"
+    },
+    "200:2": {
+      "source_word_sha256": "8b28016ff58b550579187a406344ad4d5abc243c7cf53572749643d30170ffa6",
+      "word": "legal team",
+      "en": "Not yet. It's being checked by the legal team.",
+      "tr": "Henüz değil. Hukuk ekibi tarafından kontrol ediliyor.",
+      "ru": "Пока нет. Это проверяется юридической командой.",
+      "source_item_id": "200:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "201:2": {
+      "source_word_sha256": "84b97378fb000177a52eb00e98a3f5237553f1d967befe971d94a10a9231c32e",
+      "word": "be expected to",
+      "en": "The minister is expected to resign.",
+      "tr": "Bakanın istifa etmesi bekleniyor.",
+      "ru": "Ожидается, что министр уйдёт в отставку.",
+      "source_item_id": "201:example:3",
+      "method": "curriculum_context"
+    },
+    "201:3": {
+      "source_word_sha256": "06028c9760f4dfd106aa75df58d8443d02e23c05b3b22dcb74a9c146c732b427",
+      "word": "resign",
+      "en": "The minister is expected to resign.",
+      "tr": "Bakanın istifa etmesi bekleniyor.",
+      "ru": "Ожидается, что министр уйдёт в отставку.",
+      "source_item_id": "201:example:3",
+      "method": "curriculum_context"
+    },
+    "201:4": {
+      "source_word_sha256": "c0a6eb55b12b7dfe01d9e55f4563eeefe13bd7ef7d7d576fdd8a9977d7a09f5d",
+      "word": "worth",
+      "en": "The painting is believed to be worth millions.",
+      "tr": "(Aynı anlam.)",
+      "ru": "(То же значение.)",
+      "source_item_id": "201:example:1",
+      "method": "curriculum_context"
+    },
+    "203:0": {
+      "source_word_sha256": "25b1ed9615a0b6b815b41ac501794a61d86176d5927190e1718cbe9b54e14506",
+      "word": "headline",
+      "en": "The story made the headlines all over the world.",
+      "tr": "Haber dünyanın her yerinde manşet oldu.",
+      "ru": "Эта история попала в заголовки по всему миру.",
+      "source_item_id": "203:example:1",
+      "method": "curriculum_context"
+    },
+    "203:2": {
+      "source_word_sha256": "47a26c8b8cb5afff8371bf3f159b92aac2f0893813cae1814fd51bb5de918978",
+      "word": "go viral",
+      "en": "The video went viral and got ten million views in two days.",
+      "tr": "Video viral oldu ve iki günde on milyon izlenme aldı.",
+      "ru": "Видео стало вирусным и за два дня набрало десять миллионов просмотров.",
+      "source_item_id": "203:example:0",
+      "method": "curriculum_context"
+    },
+    "203:4": {
+      "source_word_sha256": "fed59a1bec2def53e788e28e70d35f98dba89f221b7613a9ef6bc432098f8556",
+      "word": "biased",
+      "en": "I think the coverage of the election was very biased.",
+      "tr": "Seçim haberlerinin çok taraflı olduğunu düşünüyorum.",
+      "ru": "Мне кажется, освещение выборов было очень предвзятым.",
+      "source_item_id": "203:example:3",
+      "method": "curriculum_context"
+    },
+    "203:6": {
+      "source_word_sha256": "33495e96e55c2fe59e1ba6d75a3cfa5ca36719ac1e38155d245908e0b720ae75",
+      "word": "fake news",
+      "en": "Yes, but I don't think it's true. It looks like fake news.",
+      "tr": "Evet, ama doğru olduğunu sanmıyorum. Sahte haberlere benziyor.",
+      "ru": "Да, но я не думаю, что это правда. Похоже на фальшивые новости.",
+      "source_item_id": "203:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "206:1": {
+      "source_word_sha256": "f32c382ec32c568c6f6b124c5077c4a0a489c2f261c514f58f961738575b0423",
+      "word": "herbal tea",
+      "en": "Have you tried drinking herbal tea before bed?",
+      "tr": "Yatmadan önce bitkisel çay içmeyi denedin mi?",
+      "ru": "Вы пробовали пить травяной чай перед сном?",
+      "source_item_id": "206:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "207:4": {
+      "source_word_sha256": "3513d9452af7c1768eeba7e47bdd0920aeb18360dc15a1a7759fc0f0e4f3ca02",
+      "word": "promise",
+      "en": "I promise to call you when I arrive.",
+      "tr": "Varınca seni arayacağıma söz veriyorum.",
+      "ru": "Я обещаю позвонить тебе, когда приеду.",
+      "method": "authored_context"
+    },
+    "208:0": {
+      "source_word_sha256": "cc172d88aa161284802bc16d626f74d88ad63f0408a0f13f05a3a8558a0aee60",
+      "word": "come up with",
+      "en": "She came up with a brilliant solution.",
+      "tr": "Harika bir çözüm buldu.",
+      "ru": "Она придумала отличное решение.",
+      "source_item_id": "208:example:0",
+      "method": "curriculum_context"
+    },
+    "208:1": {
+      "source_word_sha256": "5ce1bc77efe0ddd21a9cbb1fd4d41b40b1e581b1fca2e2e273a1cb6c9b07bcf7",
+      "word": "put up with",
+      "en": "I can't put up with this noise any longer.",
+      "tr": "Bu gürültüye artık katlanamıyorum.",
+      "ru": "Я больше не могу терпеть этот шум.",
+      "source_item_id": "208:example:1",
+      "method": "curriculum_context"
+    },
+    "208:5": {
+      "source_word_sha256": "82d23114ca3a5fe771924e925236b7d714ac9c31fca40296a0f7c06a7806ed81",
+      "word": "look into",
+      "en": "We're looking into it. Apparently, the problem turned out to be a software bug.",
+      "tr": "Şu anda araştırıyoruz. Görünüşe göre sorun bir yazılım hatasıymış.",
+      "ru": "Мы расследуем это. Очевидно, проблема заключалась в ошибке в программном обеспечении.",
+      "source_item_id": "208:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "208:7": {
+      "source_word_sha256": "8dafde0e65ad2bf591ae666546cbbe9e3878e275926db86b71790948a9bb116e",
+      "word": "get away with",
+      "en": "Well, we can't let them get away with blaming us for it.",
+      "tr": "Bunun için bizi suçlayarak kaçmasına izin veremeyiz.",
+      "ru": "Ну, мы не можем позволить им уйти и обвинить нас в этом.",
+      "source_item_id": "208:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "208:8": {
+      "source_word_sha256": "02de5e45dbaa120427b8fb3ea557e8d534bc5dc16159df4d3e0b50b1cddfccbe",
+      "word": "point out",
+      "en": "I should point out the noise problem.",
+      "tr": "Gürültü sorununu belirtmeliyim.",
+      "ru": "Я должен указать на проблему шума.",
+      "source_item_id": "skills-b1-meeting-suggestions:vocabulary_example:3",
+      "method": "curriculum_context"
+    },
+    "210:2": {
+      "source_word_sha256": "9a2ea65b8be0d086df1e885a3ba4a73f4ff37cb7090c7e899a34ea8cc54e273c",
+      "word": "considering",
+      "en": "Which is good news, considering the price increase.",
+      "tr": "Fiyat artışını göz önüne alırsak bu iyi bir haber.",
+      "ru": "Что хорошая новость, учитывая повышение цен.",
+      "source_item_id": "210:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "210:3": {
+      "source_word_sha256": "fde281f3efb869cd55bad56717b6608d348f0a194f402364cb4f5764c0445651",
+      "word": "satisfied",
+      "en": "They interviewed 200 customers, most of whom were very satisfied.",
+      "tr": "Çoğu çok memnun olan 200 müşteriyle röportaj yaptılar.",
+      "ru": "Они опросили 200 клиентов, большинство из которых были очень довольны.",
+      "source_item_id": "210:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "211:2": {
+      "source_word_sha256": "4d462926fa665796f2992a75f4009ff833b8711a6097ecbe0a771b0d6acc64f8",
+      "word": "even though",
+      "en": "Even though he's lived here for years, he doesn't speak Turkish.",
+      "tr": "Yıllardır burada yaşamasına rağmen Türkçe konuşmuyor.",
+      "ru": "Хотя он живёт здесь много лет, он не говорит по-турецки.",
+      "source_item_id": "211:example:2",
+      "method": "curriculum_context"
+    },
+    "211:3": {
+      "source_word_sha256": "a97541517d61b2f6edb6dc2f864dd3bfa404062b21e64eeedd149bc6ca27f598",
+      "word": "whereas",
+      "en": "My brother is very outgoing, whereas I'm quite shy.",
+      "tr": "Kardeşim çok dışa dönükken ben oldukça utangacım.",
+      "ru": "Мой брат очень общительный, а я довольно застенчивый.",
+      "source_item_id": "211:example:3",
+      "method": "curriculum_context"
+    },
+    "211:4": {
+      "source_word_sha256": "45ecebb38d4c1fd79a19f3d2186abec1a461decbb4f5cf0dab5564ba7ef3f602",
+      "word": "nevertheless",
+      "en": "The morning sessions were excellent, whereas the afternoon ones were a bit boring. Nevertheless, I made some great contacts.",
+      "tr": "Sabahları çok güzeldi, öğleden sonraları ise biraz sıkıcıydı. Yine de, bazı harika bağlantılar kurdum.",
+      "ru": "Утренние занятия были отличными, а послеобеденные - немного скучными. Тем не менее, у меня были хорошие контакты.",
+      "source_item_id": "211:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "212:0": {
+      "source_word_sha256": "e830d223e2dd4b0b0395429ef113f17cc1cd9666cf179f0f577d08ba82418160",
+      "word": "consequently",
+      "en": "Sales fell sharply. Consequently, the company had to cut jobs.",
+      "tr": "Satışlar keskin düştü. Sonuç olarak şirket iş kesmek zorunda kaldı.",
+      "ru": "Продажи резко упали. В результате компании пришлось сократить рабочие места.",
+      "source_item_id": "212:example:2",
+      "method": "curriculum_context"
+    },
+    "212:3": {
+      "source_word_sha256": "90207bfdbed7648296fa5ca9709cbcaa09049eef0d147e5d88fbadffa10610b0",
+      "word": "sharply",
+      "en": "Sales fell sharply. Consequently, the company had to cut jobs.",
+      "tr": "Satışlar keskin düştü. Sonuç olarak şirket iş kesmek zorunda kaldı.",
+      "ru": "Продажи резко упали. В результате компании пришлось сократить рабочие места.",
+      "source_item_id": "212:example:2",
+      "method": "curriculum_context"
+    },
+    "212:4": {
+      "source_word_sha256": "49f9e62841de9374cf78d5ef8bb34d81df1d3f0749610d19946a9da14821538d",
+      "word": "switch off",
+      "en": "So that I can check my emails. The project is at such an important stage that I can't completely switch off.",
+      "tr": "Böylece e-postalarımı kontrol edebilirim. Proje o kadar önemli bir aşamada ki tamamen kapatamam.",
+      "ru": "Чтобы я мог проверять свои электронные письма. Проект находится на таком важном этапе, что я не могу полностью отключиться.",
+      "source_item_id": "212:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "213:3": {
+      "source_word_sha256": "6750cb68b37eb3314785daf4184b0f6e64c47d43d6e758cc4928f1d2ad216f09",
+      "word": "renewable energy",
+      "en": "Many countries are switching to renewable energy.",
+      "tr": "Birçok ülke yenilenebilir enerjiye geçiyor.",
+      "ru": "Многие страны переходят на возобновляемую энергию.",
+      "source_item_id": "213:example:1",
+      "method": "curriculum_context"
+    },
+    "214:0": {
+      "source_word_sha256": "733859c1fc6b9331793b2952dde66f89cdd4d513d04d59d7b07bd3912098e79b",
+      "word": "norm",
+      "en": "Should working from home become the norm?",
+      "tr": "Evden çalışmak norm haline gelmeli mi?",
+      "ru": "Должна ли работа из дома стать нормой?",
+      "source_item_id": "214:reading:0",
+      "method": "curriculum_context"
+    },
+    "214:1": {
+      "source_word_sha256": "0dd1b6d5c52eec73e28b235214478c1da599a278f8d7a3216b3ce36db39f29d4",
+      "word": "permanent",
+      "en": "A permanent decision may be premature.",
+      "tr": "Kalıcı bir karar vermek erken olabilir.",
+      "ru": "Постоянное решение может быть преждевременным.",
+      "source_item_id": "skills-b2-remote-work-proposal:vocabulary_example:0",
+      "method": "curriculum_context"
+    },
+    "214:5": {
+      "source_word_sha256": "afed2f77cefe58d821f08e334aeb42e52facc63c4f97e9d5d18f53fd0e285953",
+      "word": "isolated",
+      "en": "Despite saving travel time, some staff felt isolated.",
+      "tr": "Yol süresi kazanmalarına rağmen bazı çalışanlar yalnız hissetti.",
+      "ru": "Несмотря на экономию времени в дороге, некоторые чувствовали изоляцию.",
+      "source_item_id": "skills-b2-remote-work-proposal:example:1",
+      "method": "curriculum_context"
+    },
+    "214:8": {
+      "source_word_sha256": "9a678717bb6fab8215915b9af9109fb295cf9f64c4a70850b45a5f6da2f0be5c",
+      "word": "the best of both worlds",
+      "en": "In conclusion, I believe that a flexible, hybrid model offers the best of both worlds. Employers should trust their staff to choose where they work best.",
+      "tr": "Sonuç olarak, esnek, hibrit bir modelin her iki dünyanın en iyisini sunduğuna inanıyorum. İşverenler, çalışanlarının en iyi çalıştıkları yeri seçmelerine güvenmelidir.",
+      "ru": "В заключение, я считаю, что гибкая гибридная модель предлагает лучшее из обоих миров. Работодатели должны доверять своим сотрудникам выбирать, где они лучше всего работают.",
+      "source_item_id": "214:reading:5",
+      "method": "curriculum_context"
+    },
+    "216:0": {
+      "source_word_sha256": "216ca5a2d6df6014e01cbc56c9e89b1f9ac62f5014e982e32a82f731a8e9b222",
+      "word": "make an effort",
+      "en": "Thanks! I've really made an effort this year. I take a short break every hour and do my homework every day.",
+      "tr": "Teşekkürler! Bu yıl gerçekten çok çabaladım. Her saat kısa bir mola veriyorum ve her gün ödevimi yapıyorum.",
+      "ru": "Спасибо! Я действительно постарался в этом году. Каждый час я делаю небольшой перерыв и каждый день делаю домашнее задание.",
+      "source_item_id": "216:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "216:6": {
+      "source_word_sha256": "0d2216989b3ed911b8219fcf848e91e36b45ae76211db525d516e23476d3318d",
+      "word": "take place",
+      "en": "The conference will take place in March.",
+      "tr": "Konferans martta gerçekleşecek.",
+      "ru": "Конференция пройдёт в марте.",
+      "source_item_id": "216:example:2",
+      "method": "curriculum_context"
+    },
+    "216:8": {
+      "source_word_sha256": "6036b19da5328d8ff1d7e4e0f7850e4a1763cd360c0489caf8d74dc7603d4fbb",
+      "word": "heavy traffic",
+      "en": "There was heavy traffic on the bridge.",
+      "tr": "Köprüde yoğun trafik vardı.",
+      "ru": "На мосту было плотное движение.",
+      "source_item_id": "216:example:3",
+      "method": "curriculum_context"
+    },
+    "217:0": {
+      "source_word_sha256": "f25ef3873c2ecef7ececdca058419802c3c2e374ed39b259e06775c39e076392",
+      "word": "a piece of cake",
+      "en": "The exam was a piece of cake.",
+      "tr": "Sınav çocuk oyuncağıydı.",
+      "ru": "Экзамен был проще простого.",
+      "source_item_id": "217:example:0",
+      "method": "curriculum_context"
+    },
+    "217:1": {
+      "source_word_sha256": "a35f5be4690a0258524b65a80d2ee77b867d576a4f1d891be9c89c1354549fb8",
+      "word": "break the ice",
+      "en": "A bit awkward at first, but my manager told a funny story to break the ice.",
+      "tr": "İlk başta biraz garipti ama menajerim buzu kırmak için komik bir hikaye anlattı.",
+      "ru": "Сначала было немного неловко, но мой менеджер рассказал забавную историю, чтобы сломать лед.",
+      "source_item_id": "217:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "217:2": {
+      "source_word_sha256": "618603a2283a1d06c5d074e17ffd45fe66815a74513d8bd5a2e50d2da24ddcb9",
+      "word": "under the weather",
+      "en": "I'm feeling a bit under the weather today.",
+      "tr": "Bugün kendimi biraz keyifsiz hissediyorum.",
+      "ru": "Сегодня я чувствую себя неважно.",
+      "source_item_id": "217:example:1",
+      "method": "curriculum_context"
+    },
+    "217:5": {
+      "source_word_sha256": "c1c0e5818ae8075ed57e31ce8fc3504927b24971f475a5510b2c058294e2de23",
+      "word": "beat around the bush",
+      "en": "Stop beating around the bush and tell me what happened.",
+      "tr": "Lafı dolandırmayı bırak da ne olduğunu söyle.",
+      "ru": "Хватит ходить вокруг да около, скажи, что случилось.",
+      "source_item_id": "217:example:3",
+      "method": "curriculum_context"
+    },
+    "217:8": {
+      "source_word_sha256": "0fe5339a4a39d0a2aa40ecba766157925a31490554f11608ce3bee448289fd83",
+      "word": "call it a day",
+      "en": "Not exactly a piece of cake, but I'll get used to it. Anyway, it's late. Let's call it a day.",
+      "tr": "Pek çocuk oyuncağı sayılmaz ama alışırım. Neyse, geç oldu. Bugünlük burada bırakalım.",
+      "ru": "Не сказать, что это проще простого, но я привыкну. Впрочем, уже поздно. Давайте на сегодня закончим.",
+      "source_item_id": "217:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "218:0": {
+      "source_word_sha256": "987ddaba4e67268b5ecc99bbb49ae652a77d84ec844fedc08b0abf2183d10cbf",
+      "word": "I see where you're coming from",
+      "en": "I see where you're coming from, but I think the cost is too high.",
+      "tr": "Nereden çıktığını anlıyorum ama bence maliyet çok yüksek.",
+      "ru": "Я понимаю твою позицию, но, по-моему, это слишком дорого.",
+      "source_item_id": "218:example:0",
+      "method": "curriculum_context"
+    },
+    "218:1": {
+      "source_word_sha256": "ad5df43148ec4423fe6ab1e940a65d3dfb4d5c6bf6f29c7a39045a36f2eddcf8",
+      "word": "fair point",
+      "en": "That's a fair point. What I mean is that private cars should be banned, not taxis or special services.",
+      "tr": "Haklısın. Demek istediğim özel arabalar yasaklanmalı, taksi ya da özel servisler değil.",
+      "ru": "В этом есть смысл. Я имею в виду, что частные автомобили должны быть запрещены, а не такси или спецслужбы.",
+      "source_item_id": "218:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "218:2": {
+      "source_word_sha256": "0af9801b77ec8ccefb58339d4dd4b42f76a2277d334d61e19d71cbcda47075be",
+      "word": "What's your take on…?",
+      "en": "Absolutely. Defne, what's your take on this? We haven't heard from you yet.",
+      "tr": "Kesinlikle. Defne, bu konuda ne düşünüyorsun? Henüz haber alamadık.",
+      "ru": "Безусловно. Дефне, что ты думаешь по этому поводу? Мы еще не слышали от тебя.",
+      "source_item_id": "218:dialogue:4",
+      "method": "curriculum_context"
+    },
+    "218:5": {
+      "source_word_sha256": "2181584795ff551160936a34822f9a736e62c5643bbf3955e768f1941e9d318e",
+      "word": "consider",
+      "en": "We need to consider who may be excluded.",
+      "tr": "Kimlerin dışarıda kalabileceğini düşünmeliyiz.",
+      "ru": "Нужно учесть, кто может оказаться исключён.",
+      "source_item_id": "skills-b2-ethical-review:example:2",
+      "method": "curriculum_context"
+    },
+    "219:3": {
+      "source_word_sha256": "45081eb5d21a536e2c75f77a2f95ad244fa7458150a3bd1211b2b59820d57996",
+      "word": "get disconnected",
+      "en": "Sorry, I got disconnected for a second. Could you repeat the last point?",
+      "tr": "Özür dilerim, bir saniyeliğine bağlantı koptu. Son noktayı tekrar edebilir misiniz?",
+      "ru": "Извини, я отключился на секунду. Вы можете повторить последний пункт?",
+      "source_item_id": "219:dialogue:5",
+      "method": "curriculum_context"
+    },
+    "220:3": {
+      "source_word_sha256": "55917d02d8d3bf2a844a349b187947bfecc5a3035b98eaac27ea9e446a972b56",
+      "word": "actual / actually",
+      "en": "The actual price was lower than I expected, so I actually saved money.",
+      "tr": "Gerçek fiyat beklediğimden düşüktü; dolayısıyla aslında para biriktirmiş oldum.",
+      "ru": "Реальная цена оказалась ниже ожидаемой, так что я на самом деле сэкономил.",
+      "method": "authored_context"
+    },
+    "220:4": {
+      "source_word_sha256": "c8bf82c2cbf5a469c5584886ab5caeea79d8e7a7bcf25a2c4495586317a15734",
+      "word": "eventually",
+      "en": "Eventually, a neighbour helped her.",
+      "tr": "Sonunda bir komşu yardım etti.",
+      "ru": "В конце ей помог сосед.",
+      "source_item_id": "skills-b1-summarise-a-story:example:1",
+      "method": "curriculum_context"
+    },
+    "220:5": {
+      "source_word_sha256": "1c09f5a7f47df2ee11dac3abd4010d9b70fb62c46446fd0c872c67a37609a52d",
+      "word": "equipment",
+      "en": "Is equipment included?",
+      "tr": "Ekipman da dahil mi?",
+      "ru": "Оборудование включено?",
+      "source_item_id": "skills-b1-formal-enquiry:vocabulary_example:1",
+      "method": "curriculum_context"
+    },
+    "220:7": {
+      "source_word_sha256": "60cd72f34aebea1e19767b9ff5a940f667e43b8900f8c7ed2a3c973643ab5f83",
+      "word": "depend on",
+      "en": "It depends on the situation.",
+      "tr": "Duruma bağlı.",
+      "ru": "Зависит от ситуации.",
+      "source_item_id": "177:example:3",
+      "method": "curriculum_context"
+    },
+    "223:2": {
+      "source_word_sha256": "256d8ff97a25c1d41f5e474efb924298269ae56bb7763e06b489d45ecd857d5e",
+      "word": "under no circumstances",
+      "en": "Under no circumstances should private records be shared.",
+      "tr": "Hiçbir koşulda özel kayıtlar paylaşılmamalı.",
+      "ru": "Ни при каких обстоятельствах нельзя передавать личные записи.",
+      "source_item_id": "skills-c1-negative-inversion:example:2",
+      "method": "curriculum_context"
+    },
+    "225:0": {
+      "source_word_sha256": "9a7afe90fbd8dc3ded7b741bc9211d23186d461715439bd863c62814e3cdc710",
+      "word": "faced with",
+      "en": "Eventually. Faced with a tight deadline, they had little choice.",
+      "tr": "Sonunda evet. Zaman çok kısıtlı olduğu için pek seçenekleri yoktu.",
+      "ru": "В конце концов, да. Из-за жёстких сроков у них почти не было выбора.",
+      "source_item_id": "225:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "225:3": {
+      "source_word_sha256": "d01c8b3ded4e36c4de7d61ae78247d091e2ec70ca71e690d932a857cf265298f",
+      "word": "founded",
+      "en": "Founded in 1923, the company is one of the oldest in Turkey.",
+      "tr": "1923'te kurulan şirket Türkiye'nin en eskilerinden biri.",
+      "ru": "Компания, основанная в 1923 году, — одна из старейших в Турции.",
+      "source_item_id": "225:example:2",
+      "method": "curriculum_context"
+    },
+    "225:4": {
+      "source_word_sha256": "c8bf82c2cbf5a469c5584886ab5caeea79d8e7a7bcf25a2c4495586317a15734",
+      "word": "eventually",
+      "en": "Eventually, a neighbour helped her.",
+      "tr": "Sonunda bir komşu yardım etti.",
+      "ru": "В конце ей помог сосед.",
+      "source_item_id": "skills-b1-summarise-a-story:example:1",
+      "method": "curriculum_context"
+    },
+    "226:1": {
+      "source_word_sha256": "72bd57e401a0ae0175006ac83e792731eaeae90ef5300ee65003672c5020237a",
+      "word": "were I to…",
+      "en": "Were I to win the lottery, I would set up a charity.",
+      "tr": "Piyangoyu kazanacak olsam bir vakıf kurardım.",
+      "ru": "Если бы я выиграл в лотерею, я бы основал фонд.",
+      "source_item_id": "226:example:2",
+      "method": "curriculum_context"
+    },
+    "226:2": {
+      "source_word_sha256": "24a7ef8efad642ecfe6f1e63e90d0adeadabb97a24dbc3d98c18a628f39345d0",
+      "word": "had I known",
+      "en": "Had I known about the strike, I would have taken a taxi.",
+      "tr": "Grevden haberim olsaydı taksiye binerdim.",
+      "ru": "Если бы я знал о забастовке, я бы взял такси.",
+      "source_item_id": "226:example:1",
+      "method": "curriculum_context"
+    },
+    "226:4": {
+      "source_word_sha256": "c4d0cf241a1bfa1c8bf4cf24e8f89d2ab786a284a39adb2fc8df7ea14e73c154",
+      "word": "require",
+      "en": "Implementation requires a named owner.",
+      "tr": "Uygulama için adı belli bir sorumlu gerekir.",
+      "ru": "Для внедрения нужен назначенный ответственный.",
+      "source_item_id": "skills-c1-nominalisation:example:2",
+      "method": "curriculum_context"
+    },
+    "226:5": {
+      "source_word_sha256": "4ad3adec9eb8f5853015143bc45ef3c16771f1f08d2c15ef4bed6880cd33a942",
+      "word": "do not hesitate to",
+      "en": "Should you have any questions, please do not hesitate to contact me.",
+      "tr": "Herhangi bir sorunuz olursa benimle iletişime geçmekten çekinmeyin.",
+      "ru": "Если у вас возникнут вопросы, не стесняйтесь обращаться ко мне.",
+      "source_item_id": "226:example:0",
+      "method": "curriculum_context"
+    },
+    "228:0": {
+      "source_word_sha256": "57f1885413605b30a874356145c71cbac9fa76def796786a27f16c560e6998a9",
+      "word": "insist that",
+      "en": "The landlord insists that we pay the rent by the first of the month.",
+      "tr": "Ev sahibi kirayı ayın ilkine kadar ödememiz konusunda ısrar ediyor.",
+      "ru": "Хозяин настаивает, чтобы мы заплатили арендную плату к первому числа месяца.",
+      "source_item_id": "228:dialogue:0",
+      "method": "curriculum_context"
+    },
+    "228:1": {
+      "source_word_sha256": "30b074a6500902ccbd9aae1177babce69b3178004f7e5060cf6a76d3b32bcf80",
+      "word": "recommend that",
+      "en": "The committee recommended that the project be postponed.",
+      "tr": "Komite projenin ertelenmesini tavsiye etti.",
+      "ru": "Комитет рекомендовал отложить проект.",
+      "source_item_id": "228:example:0",
+      "method": "curriculum_context"
+    },
+    "228:2": {
+      "source_word_sha256": "ebeb988b91af9208f7b966858c3f697a6d5d06998944e8052e4ef4ae34f24b46",
+      "word": "essential / vital / crucial",
+      "en": "It is vital that she receive treatment immediately.",
+      "tr": "Hemen tedavi görmesi hayati önem taşıyor.",
+      "ru": "Крайне важно, чтобы он немедленно получил лечение.",
+      "source_item_id": "228:example:1",
+      "method": "curriculum_context"
+    },
+    "228:3": {
+      "source_word_sha256": "e021f891a71346daef7f0e6223e0899c1374678ccf4ab0bd41934e9efb005a9a",
+      "word": "It's high time",
+      "en": "It's high time you found a job.",
+      "tr": "Artık bir iş bulmanın zamanı geldi de geçiyor.",
+      "ru": "Тебе давно пора найти работу.",
+      "source_item_id": "228:example:2",
+      "method": "curriculum_context"
+    },
+    "228:4": {
+      "source_word_sha256": "97077b6c39d1d4b6548860e9ed00432a402a1f9a5a3bf6a06cc1677bb1a5cfa2",
+      "word": "I'd rather",
+      "en": "I'd rather you didn't tell anyone about this.",
+      "tr": "Bunu kimseye söylemesen daha iyi olur.",
+      "ru": "Я бы предпочёл, чтобы ты никому об этом не говорил.",
+      "source_item_id": "228:example:3",
+      "method": "curriculum_context"
+    },
+    "228:5": {
+      "source_word_sha256": "f6595ed4e298322c81a54361ef32256c9c847c910b3061496112946d73d08939",
+      "word": "as if",
+      "en": "He behaves as if he owned the place.",
+      "tr": "Sanki burası onunmuş gibi davranıyor.",
+      "ru": "Он ведёт себя так, будто это место принадлежит ему.",
+      "source_item_id": "228:example:4",
+      "method": "curriculum_context"
+    },
+    "229:2": {
+      "source_word_sha256": "73c2ee88385afcb9c181633df1df5c689472f5867fcf4d7f850bbcc8ba180414",
+      "word": "impact on",
+      "en": "The lack of investment had a negative impact on the region.",
+      "tr": "Yatırım eksikliği bölgeyi olumsuz etkiledi.",
+      "ru": "Нехватка инвестиций негативно сказалась на регионе.",
+      "source_item_id": "229:example:2",
+      "method": "curriculum_context"
+    },
+    "229:4": {
+      "source_word_sha256": "424fb0794608103b88e8671a3d8b723c393be64bc1c4a48389e438952a58af0e",
+      "word": "refusal",
+      "en": "Their refusal to negotiate led to a strike.",
+      "tr": "Müzakereyi reddetmeleri bir greve yol açtı.",
+      "ru": "Их отказ вести переговоры привёл к забастовке.",
+      "source_item_id": "229:example:3",
+      "method": "curriculum_context"
+    },
+    "229:7": {
+      "source_word_sha256": "e61db885bd6e7f403a7bc1d80577ecb7e31b18121b69534a04e986cd4d215fa0",
+      "word": "significant",
+      "en": "The study demonstrates a significant link between sleep and memory.",
+      "tr": "Çalışma uyku ile hafıza arasında önemli bir bağlantı ortaya koyuyor.",
+      "ru": "Исследование выявляет значимую связь между сном и памятью.",
+      "source_item_id": "238:example:0",
+      "method": "curriculum_context"
+    },
+    "230:0": {
+      "source_word_sha256": "bc818386f4bb116a92e3a5a3083b50697ff45b738876fabdc75121bf8a2c9ff3",
+      "word": "I hope so / not",
+      "en": "Will it be sunny? I hope so. Will it rain? I hope not.",
+      "tr": "Hava güneşli olacak mı? Umarım öyle olur. Yağmur yağacak mı? Umarım yağmaz.",
+      "ru": "Будет солнечно? Надеюсь, что да. Будет дождь? Надеюсь, что нет.",
+      "method": "authored_context"
+    },
+    "230:1": {
+      "source_word_sha256": "9c6a405fbef1402bc1e94769dd4a5632982e3aaec3a361c65fc433d5ba4c74b6",
+      "word": "I'm afraid so / not",
+      "en": "Is the shop closed? I'm afraid so. Can we go inside? I'm afraid not.",
+      "tr": "Mağaza kapalı mı? Maalesef öyle. İçeri girebilir miyiz? Maalesef hayır.",
+      "ru": "Магазин закрыт? Боюсь, что да. Можно войти? Боюсь, что нет.",
+      "method": "authored_context"
+    },
+    "230:3": {
+      "source_word_sha256": "9a80576249dd67b92872463583fb362cb8611e72ed02e1a9f968658744cf208f",
+      "word": "do so",
+      "en": "Anyone who wishes to appeal may do so.",
+      "tr": "İtiraz etmek isteyen bunu yapabilir.",
+      "ru": "Желающие обжаловать решение могут это сделать.",
+      "source_item_id": "skills-c1-ellipsis-and-substitution:example:2",
+      "method": "curriculum_context"
+    },
+    "231:0": {
+      "source_word_sha256": "8132c4635d44a98ee6656ac7928464ed04a62adfec504b0e4988542abff96a62",
+      "word": "be about to",
+      "en": "We were about to leave when it started pouring.",
+      "tr": "Tam çıkmak üzereydik ki sağanak başladı.",
+      "ru": "Мы как раз собирались выходить, когда начался ливень.",
+      "source_item_id": "231:example:1",
+      "method": "curriculum_context"
+    },
+    "231:2": {
+      "source_word_sha256": "121aef39ea84ebbc20ea97d69d770654a3e7a81572eb273e34b3a2bb53d6d3b7",
+      "word": "be due to",
+      "en": "The train is due to arrive at 10:45.",
+      "tr": "Trenin 10:45'te varması bekleniyor.",
+      "ru": "Поезд должен прибыть в 10:45.",
+      "source_item_id": "231:example:3",
+      "method": "curriculum_context"
+    },
+    "231:3": {
+      "source_word_sha256": "2142487324cdb6d8c5049bc331d48db21152f53ab33d0e4faaaa91ea79ba5f2d",
+      "word": "breakthrough",
+      "en": "Scientists are on the verge of a major breakthrough.",
+      "tr": "Bilim insanları büyük bir buluşun eşiğinde.",
+      "ru": "Учёные на пороге крупного открытия.",
+      "source_item_id": "231:example:2",
+      "method": "curriculum_context"
+    },
+    "231:4": {
+      "source_word_sha256": "6c230923943e0597fa8c1dc2d0177877e5cdbd4e477c3ee07b7ac55e5761b4ab",
+      "word": "rebook",
+      "en": "What a pain. Are you going to rebook?",
+      "tr": "Ne can sıkıcı. Yeniden rezervasyon yapacak mısın?",
+      "ru": "Как неприятно. Ты собираешься бронировать заново?",
+      "source_item_id": "231:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "233:0": {
+      "source_word_sha256": "31d765945916dc9a4b2773038c86a8bd637013d9640803fcacc9c7f564ba94fb",
+      "word": "admittedly",
+      "en": "Admittedly, the hotel was expensive. That said, the service was excellent.",
+      "tr": "Kabul etmek gerekir ki otel pahalıydı. Yine de hizmet mükemmeldi.",
+      "ru": "Надо признать, отель был дорогим. Тем не менее обслуживание было отличным.",
+      "source_item_id": "233:example:0",
+      "method": "curriculum_context"
+    },
+    "233:1": {
+      "source_word_sha256": "9c3e6e2571ebbd2c3be73d5dc6ebb0d3a662ed2ff0e475aeeacde87f91748dd6",
+      "word": "that said",
+      "en": "Admittedly, the hotel was expensive. That said, the service was excellent.",
+      "tr": "Kabul etmek gerekir ki otel pahalıydı. Yine de hizmet mükemmeldi.",
+      "ru": "Надо признать, отель был дорогим. Тем не менее обслуживание было отличным.",
+      "source_item_id": "233:example:0",
+      "method": "curriculum_context"
+    },
+    "233:2": {
+      "source_word_sha256": "8a71fe07cff1638412067c703b9cfd0b04d652fdd3b9e172ca26355ad606919e",
+      "word": "by and large",
+      "en": "By and large, the project was a success.",
+      "tr": "Genel olarak proje başarılıydı.",
+      "ru": "В целом проект был успешным.",
+      "source_item_id": "233:example:1",
+      "method": "curriculum_context"
+    },
+    "233:3": {
+      "source_word_sha256": "ac01fd23bf6517195d2975fa30c6e4887b62d7c2cc70cd492c0d53fb2fb0f5b4",
+      "word": "in other words",
+      "en": "In other words, the comparison is limited.",
+      "tr": "Başka deyişle karşılaştırma sınırlı.",
+      "ru": "Иными словами, сравнение ограничено.",
+      "source_item_id": "skills-b2-article-summary:example:1",
+      "method": "curriculum_context"
+    },
+    "233:4": {
+      "source_word_sha256": "10e7baf477d5b08345fb9b89b4943bf500a43eb2f2ecfe142c27a41e4862cca8",
+      "word": "incidentally",
+      "en": "Incidentally, did she mention the bonus?",
+      "tr": "Bu arada, ikramiyeden bahsetmedi mi?",
+      "ru": "Кстати, она упоминала о бонусе?",
+      "source_item_id": "233:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "233:5": {
+      "source_word_sha256": "ddbff2ffc8c053696c0182969d5f8eb45b700de1a54c5aa5707247b01b97d911",
+      "word": "as for",
+      "en": "As for the second issue, we'll discuss it next week.",
+      "tr": "İkinci konuya gelince, onu haftaya konuşacağız.",
+      "ru": "Что касается второго вопроса, обсудим его на следующей неделе.",
+      "source_item_id": "233:example:3",
+      "method": "curriculum_context"
+    },
+    "234:0": {
+      "source_word_sha256": "a20b87a4f300f226e26d0856d7b724640a2bdc8382b6ab38a361572b8c1413bb",
+      "word": "arguably",
+      "en": "Social media arguably does more harm than good.",
+      "tr": "Sosyal medya tartışmalı olarak faydadan çok zarar veriyor.",
+      "ru": "Социальные сети, пожалуй, приносят больше вреда, чем пользы.",
+      "source_item_id": "234:example:1",
+      "method": "curriculum_context"
+    },
+    "234:1": {
+      "source_word_sha256": "2a5d344d5ed4fc087f676ee16df130ec7662b1f009772f18609ead9710748545",
+      "word": "tend to",
+      "en": "People tend to spend more when they pay by card.",
+      "tr": "İnsanlar kartla ödediklerinde daha fazla harcama eğilimindedir.",
+      "ru": "Люди склонны тратить больше, когда платят картой.",
+      "source_item_id": "234:example:2",
+      "method": "curriculum_context"
+    },
+    "234:2": {
+      "source_word_sha256": "9aec52c93318e739f8b8a45836a337bddfb7a67c974cc862c3f1e07f6bf89fa4",
+      "word": "to some extent",
+      "en": "To some extent, the crisis was predictable.",
+      "tr": "Kriz bir dereceye kadar öngörülebilirdi.",
+      "ru": "Кризис в определённой степени можно было предвидеть.",
+      "source_item_id": "234:example:3",
+      "method": "curriculum_context"
+    },
+    "234:3": {
+      "source_word_sha256": "f2b259a7fe2dd487dd27c021649f88ef3c02254357596fbb6e1713da8f4bba2b",
+      "word": "apparently",
+      "en": "We're looking into it. Apparently, the problem turned out to be a software bug.",
+      "tr": "Şu anda araştırıyoruz. Görünüşe göre sorun bir yazılım hatasıymış.",
+      "ru": "Мы расследуем это. Очевидно, проблема заключалась в ошибке в программном обеспечении.",
+      "source_item_id": "208:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "234:4": {
+      "source_word_sha256": "8d8c872204eed624adb03e87d1784f9e6a3e0fbb63e905c783be3ecb50fbac7f",
+      "word": "somewhat",
+      "en": "It's somewhat early to say, but it would appear that online sales have increased slightly.",
+      "tr": "Söylemek için biraz erken, ama görünüşe göre çevrimiçi satışlar biraz arttı.",
+      "ru": "Пока рано говорить, но похоже, что онлайн-продажи немного выросли.",
+      "source_item_id": "234:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "235:2": {
+      "source_word_sha256": "1f58b9145b24d108d7ac38887338b3ea3229833b9c1e418250343f907bfd1047",
+      "word": "request",
+      "en": "Represent the request accurately.",
+      "tr": "İsteği doğru bir şekilde ifade et.",
+      "ru": "Правильно изложите просьбу.",
+      "source_item_id": "skills-b2-reported-requests:vocabulary_example:3",
+      "method": "curriculum_context"
+    },
+    "235:3": {
+      "source_word_sha256": "c4d0cf241a1bfa1c8bf4cf24e8f89d2ab786a284a39adb2fc8df7ea14e73c154",
+      "word": "require",
+      "en": "Implementation requires a named owner.",
+      "tr": "Uygulama için adı belli bir sorumlu gerekir.",
+      "ru": "Для внедрения нужен назначенный ответственный.",
+      "source_item_id": "skills-c1-nominalisation:example:2",
+      "method": "curriculum_context"
+    },
+    "235:5": {
+      "source_word_sha256": "ea07dcc807ffe0d653259bb7c0de7e6f136d741b4596e3e11bd60e98f38fe0b5",
+      "word": "inform",
+      "en": "Please inform us if your contact details change.",
+      "tr": "İletişim bilgileriniz değişirse lütfen bizi bilgilendirin.",
+      "ru": "Пожалуйста, сообщите нам, если ваши контактные данные изменятся.",
+      "method": "authored_context"
+    },
+    "235:7": {
+      "source_word_sha256": "b9abdfa5387bf94176eab600747ac1ec654a1d083e2f34d2d12296c8c8c0a4a6",
+      "word": "sufficient",
+      "en": "The tool is not inherently sufficient.",
+      "tr": "Araç, tek başına yeterli değildir.",
+      "ru": "Сам по себе этот инструмент не является достаточным решением.",
+      "source_item_id": "skills-c1-concession-and-rebuttal:vocabulary_example:3",
+      "method": "curriculum_context"
+    },
+    "235:8": {
+      "source_word_sha256": "6e6e5a7ff1243dce8c916e7e29beca77307fb418bb984a39c2c99a482c5cb4dc",
+      "word": "at your earliest convenience",
+      "en": "\"I would be grateful if this could be corrected at your earliest convenience.\"",
+      "tr": "\"En kısa zamanda bunu düzeltebilirseniz minnettar olurum\".",
+      "ru": "\"Я был бы благодарен, если бы вы могли исправить это как можно скорее\".",
+      "source_item_id": "235:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "238:3": {
+      "source_word_sha256": "a65dd3628de58bb9f3eeac7e3fbc8508cd45e0c550cabd97271bba4e272719d0",
+      "word": "demonstrate",
+      "en": "The study demonstrates a significant link between sleep and memory.",
+      "tr": "Çalışma uyku ile hafıza arasında önemli bir bağlantı ortaya koyuyor.",
+      "ru": "Исследование выявляет значимую связь между сном и памятью.",
+      "source_item_id": "238:example:0",
+      "method": "curriculum_context"
+    },
+    "238:9": {
+      "source_word_sha256": "77b3debf78855696566a256da195e91b3d7b988e31a2a755023c24deb9e0e1c1",
+      "word": "shed light on",
+      "en": "This new data sheds light on the causes of the crisis.",
+      "tr": "Bu yeni veriler krizin nedenlerine ışık tutuyor.",
+      "ru": "Эти новые данные проливают свет на причины кризиса.",
+      "source_item_id": "238:example:2",
+      "method": "curriculum_context"
+    },
+    "239:0": {
+      "source_word_sha256": "d702e577cfc9289a44fb082d783ed62460375c25627d136775156f89c9833d22",
+      "word": "highly unlikely",
+      "en": "It's highly unlikely that the flight will leave on time.",
+      "tr": "Uçuşun zamanında kalkması pek olası değil.",
+      "ru": "Маловероятно, что рейс вылетит вовремя.",
+      "source_item_id": "239:example:0",
+      "method": "curriculum_context"
+    },
+    "239:1": {
+      "source_word_sha256": "6389003ac53e227c82e41132a2089680871a0d381c8689651cc19ab795f523b9",
+      "word": "deeply concerned",
+      "en": "We are deeply concerned about the lack of safety measures.",
+      "tr": "Güvenlik önlemlerinin eksikliğinden derin endişe duyuyoruz.",
+      "ru": "Нас глубоко беспокоит отсутствие мер безопасности.",
+      "source_item_id": "239:example:1",
+      "method": "curriculum_context"
+    },
+    "239:2": {
+      "source_word_sha256": "721f149612a04c83feb2f3bbe487fc6c23baa1459eaa95413eabd48d4e366767",
+      "word": "bitterly disappointed",
+      "en": "Not immediately. Several people were bitterly disappointed. But after a long meeting, we reached a compromise.",
+      "tr": "Hemen değil. Birkaç kişi acımasızca hayal kırıklığına uğradı. Ama uzun bir toplantıdan sonra uzlaşmaya vardık.",
+      "ru": "Не сразу. Несколько человек были очень разочарованы. Но после длительной встречи мы пришли к компромиссу.",
+      "source_item_id": "239:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "239:3": {
+      "source_word_sha256": "0745a6f78da3513851f31863200b5f6d5ce486997f9b46554cdbe2854ab3022f",
+      "word": "fully aware",
+      "en": "Good. Is management fully aware of the problems?",
+      "tr": "İyi. Yönetim sorunların tam olarak farkında mı?",
+      "ru": "Хорошо. Руководство полностью осведомлено о проблемах?",
+      "source_item_id": "239:dialogue:2",
+      "method": "curriculum_context"
+    },
+    "239:8": {
+      "source_word_sha256": "8a5d57fb618fe34d25c2b3c84bf2f1ec2d119badcab4d08fc43ef2954bf058ad",
+      "word": "reach a compromise",
+      "en": "After hours of debate, they finally reached a compromise.",
+      "tr": "Saatler süren tartışmanın ardından nihayet uzlaşmaya vardılar.",
+      "ru": "После многочасового обсуждения они наконец пришли к компромиссу.",
+      "source_item_id": "239:example:3",
+      "method": "curriculum_context"
+    },
+    "240:0": {
+      "source_word_sha256": "7f95f92cf381810c81ff94cda9d435e88bf708194a4923d0a949fcd8a378dbaf",
+      "word": "the tip of the iceberg",
+      "en": "These complaints are just the tip of the iceberg.",
+      "tr": "Bu şikâyetler buzdağının sadece görünen kısmı.",
+      "ru": "Эти жалобы — лишь верхушка айсберга.",
+      "source_item_id": "240:example:0",
+      "method": "curriculum_context"
+    },
+    "240:1": {
+      "source_word_sha256": "6c654557f69d6664d156f0a753c19626b3e4eae63cf44eec80de6f74f2c8cc62",
+      "word": "a blessing in disguise",
+      "en": "Losing that job was a blessing in disguise.",
+      "tr": "O işi kaybetmek aslında kılık değiştirmiş bir nimetti.",
+      "ru": "Потеря той работы на самом деле оказалась скрытым благом.",
+      "source_item_id": "240:example:1",
+      "method": "curriculum_context"
+    },
+    "240:2": {
+      "source_word_sha256": "cf163d0f222044455badb376d4c96f3e365abc8ab66427feefdfc8c5aa673393",
+      "word": "cut corners",
+      "en": "Exactly. We need to get to the bottom of why people are unhappy, not cut corners with quick fixes.",
+      "tr": "Aynen öyle. İnsanların neden mutsuz olduğunu derinlemesine anlamalıyız; üstünkörü, geçici çözümlerle yetinmemeliyiz.",
+      "ru": "Именно так. Нужно разобраться в причинах недовольства людей, а не идти по лёгкому пути, ограничиваясь временными решениями.",
+      "source_item_id": "240:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "240:4": {
+      "source_word_sha256": "c9087613d7e10a2dff9d0300ad9107852cb3a4d028f7cf066242f7ebf3b575af",
+      "word": "the elephant in the room",
+      "en": "Before that, let's address the elephant in the room — two of our best people resigned last week.",
+      "tr": "Ondan önce, odadaki fili ele alalım. En iyi çalışanlarımızdan ikisi geçen hafta istifa etti.",
+      "ru": "Прежде чем это произойдет, давайте обратимся к слону в комнате  двое наших лучших людей ушли в отставку на прошлой неделе.",
+      "source_item_id": "240:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "240:5": {
+      "source_word_sha256": "e025f1be4ffe83bcfffb2844fdac13103aafdbe18cbc8c3ef1331a3438edd0fb",
+      "word": "get to the bottom of",
+      "en": "We need to get to the bottom of this problem.",
+      "tr": "Bu sorunun kökenine inmemiz gerekiyor.",
+      "ru": "Нам нужно докопаться до сути этой проблемы.",
+      "source_item_id": "240:example:3",
+      "method": "curriculum_context"
+    },
+    "241:5": {
+      "source_word_sha256": "c9dde8b87fe224155b9d7c31d29c0729264d544fb54741b93e49f2f1e9d39ed0",
+      "word": "stem from",
+      "en": "Most of their problems stem from poor communication.",
+      "tr": "Sorunlarının çoğu kötü iletişimden kaynaklanıyor.",
+      "ru": "Большинство их проблем проистекает из плохой коммуникации.",
+      "source_item_id": "241:example:3",
+      "method": "curriculum_context"
+    },
+    "241:7": {
+      "source_word_sha256": "f1d62aab6c1098aba988569ae58cfdfaef7d798dc6bcff80e0c25ec409f32ba0",
+      "word": "iron out",
+      "en": "There are still a few details to iron out, but basically it boils down to price.",
+      "tr": "Hâlâ çözülmesi gereken birkaç detay var, ama temel olarak fiyatla alakalı.",
+      "ru": "Еще есть несколько деталей, но в основном все сводится к цене.",
+      "source_item_id": "241:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "241:8": {
+      "source_word_sha256": "752150c1129d9aec9fc4c13a0c860126e8bdf8b96a2aef7b7bc475ee40d00810",
+      "word": "boil down to",
+      "en": "There are still a few details to iron out, but basically it boils down to price.",
+      "tr": "Hâlâ çözülmesi gereken birkaç detay var, ama temel olarak fiyatla alakalı.",
+      "ru": "Еще есть несколько деталей, но в основном все сводится к цене.",
+      "source_item_id": "241:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "242:0": {
+      "source_word_sha256": "6c86df9c018ed59ee053af6e2a4448a2d4e7db32141ac3ac2e3f1300d0b96489",
+      "word": "misunderstand",
+      "en": "It is easy to misunderstand a short message without context.",
+      "tr": "Bağlamı olmayan kısa bir mesajı yanlış anlamak kolaydır.",
+      "ru": "Короткое сообщение без контекста легко неправильно понять.",
+      "method": "authored_context"
+    },
+    "242:3": {
+      "source_word_sha256": "3c8acf667613543c77f23ebe1d934d56e08f94b7deee67b173cc9016baf6b381",
+      "word": "irrelevant",
+      "en": "His explanation was completely irrelevant.",
+      "tr": "Açıklaması tamamen alakasızdı.",
+      "ru": "Его объяснение было совершенно не по существу.",
+      "source_item_id": "242:example:0",
+      "method": "curriculum_context"
+    },
+    "242:4": {
+      "source_word_sha256": "e55dea01f8db239db05a5d9f104b7670fa59de3d9621aa9336b6d86a8a620731",
+      "word": "simplify",
+      "en": "We need to simplify the process.",
+      "tr": "Süreci basitleştirmemiz gerekiyor.",
+      "ru": "Нам нужно упростить процесс.",
+      "source_item_id": "242:example:2",
+      "method": "curriculum_context"
+    },
+    "243:0": {
+      "source_word_sha256": "e4c05c565b8cac5ea25494e0abca7751fae5d5e17457de07f03f247b65666b0e",
+      "word": "actually",
+      "en": "Actually, I've never been to Paris.",
+      "tr": "Aslında hiç Paris'e gitmedim.",
+      "ru": "На самом деле я никогда не был в Париже.",
+      "source_item_id": "243:example:0",
+      "method": "curriculum_context"
+    },
+    "243:1": {
+      "source_word_sha256": "74b01175ba74602b476152129e175091ff9302071b85a52aa42e9ace3d21762d",
+      "word": "currently",
+      "en": "She's currently working in Berlin.",
+      "tr": "Şu anda Berlin'de çalışıyor.",
+      "ru": "Сейчас она работает в Берлине.",
+      "source_item_id": "243:example:1",
+      "method": "curriculum_context"
+    },
+    "243:2": {
+      "source_word_sha256": "c8bf82c2cbf5a469c5584886ab5caeea79d8e7a7bcf25a2c4495586317a15734",
+      "word": "eventually",
+      "en": "Eventually, a neighbour helped her.",
+      "tr": "Sonunda bir komşu yardım etti.",
+      "ru": "В конце ей помог сосед.",
+      "source_item_id": "skills-b1-summarise-a-story:example:1",
+      "method": "curriculum_context"
+    },
+    "243:3": {
+      "source_word_sha256": "a7cf0931601bd3a5c5f8d11feaf47576c633f8b18322a7a31fa34da9fc0db2fc",
+      "word": "affect / effect",
+      "en": "The delay may affect attendance, but its effect is still uncertain.",
+      "tr": "Gecikme katılımı etkileyebilir ama etkisi hâlâ belirsiz.",
+      "ru": "Задержка может повлиять на посещаемость, но её эффект пока неясен.",
+      "method": "authored_context"
+    },
+    "243:4": {
+      "source_word_sha256": "1ace211ac87365b2ef27e76349544f3dfcb490c9e2cf2534588ac0a8cc1f92bf",
+      "word": "economic / economical",
+      "en": "Economic growth does not always make large cars economical to run.",
+      "tr": "Ekonomik büyüme, büyük arabaların kullanımını her zaman tasarruflu hâle getirmez.",
+      "ru": "Экономический рост не всегда делает эксплуатацию больших автомобилей экономичной.",
+      "method": "authored_context"
+    },
+    "243:5": {
+      "source_word_sha256": "fa09b5875f5949b578d41cfb596f2bd27993448f96910f667a9e17da4a7fcde8",
+      "word": "sensible / sensitive",
+      "en": "It is sensible to be careful with sensitive information.",
+      "tr": "Hassas bilgiler konusunda dikkatli olmak akıllıcadır.",
+      "ru": "Разумно осторожно обращаться с конфиденциальной информацией.",
+      "method": "authored_context"
+    },
+    "243:8": {
+      "source_word_sha256": "31de7b21621b13f3a27f46a862997f13d270dc6d5f07376b06675feca4371646",
+      "word": "lose / loose",
+      "en": "You might lose your watch if the strap is too loose.",
+      "tr": "Kayış çok gevşekse saatini kaybedebilirsin.",
+      "ru": "Можно потерять часы, если ремешок слишком свободный.",
+      "method": "authored_context"
+    },
+    "245:0": {
+      "source_word_sha256": "41c57e4d55bf5205ae27a39e16171face6fb9fd80125842af7a798f4635e35c1",
+      "word": "be willing / prepared to",
+      "en": "We'd be willing to extend the deadline, provided that the price stays the same.",
+      "tr": "Fiyat aynı kalırsa son tarihi uzatmaya hazırız.",
+      "ru": "Мы готовы продлить срок, если цена останется прежней.",
+      "source_item_id": "245:example:0",
+      "method": "curriculum_context"
+    },
+    "245:1": {
+      "source_word_sha256": "208a1228bf9d0e8da86e0c15330817421bbb03cafef979a1391401a4e4fd2f34",
+      "word": "feasible",
+      "en": "I'm afraid a 20% discount isn't feasible for us.",
+      "tr": "Maalesef %20 indirim bizim için mümkün değil.",
+      "ru": "К сожалению, скидка 20% для нас невозможна.",
+      "source_item_id": "245:example:2",
+      "method": "curriculum_context"
+    },
+    "245:2": {
+      "source_word_sha256": "91ab4d276f2433107b47c2dbf0fafdca43329171aabc7309bfef018b0e845724",
+      "word": "flexibility",
+      "en": "Is there any flexibility on the delivery date?",
+      "tr": "Teslim tarihinde esneklik var mı?",
+      "ru": "Есть ли гибкость по сроку поставки?",
+      "source_item_id": "245:example:1",
+      "method": "curriculum_context"
+    },
+    "245:3": {
+      "source_word_sha256": "da590784578cb2ce56f21732a471dd7a9ace742b55455afb363f0d4eb3df0fdc",
+      "word": "meet halfway",
+      "en": "Perhaps we could meet halfway — 10%?",
+      "tr": "Belki ortada buluşabiliriz, %10?",
+      "ru": "Может, встретимся посередине — 10%?",
+      "source_item_id": "245:example:3",
+      "method": "curriculum_context"
+    },
+    "246:2": {
+      "source_word_sha256": "b3cdda4f9f13e99385762e5a71b42cedc53c960ba9a550ab0280644ac8f2a97e",
+      "word": "move on to",
+      "en": "OK, let's move on to possible solutions. We're running out of time.",
+      "tr": "Tamam, olası çözümlere geçelim. Zamanımız azalıyor.",
+      "ru": "Ладно, перейдем к возможным решениям. У нас заканчивается время.",
+      "source_item_id": "187:dialogue:6",
+      "method": "curriculum_context"
+    },
+    "246:3": {
+      "source_word_sha256": "f43dc8790ed6215684924d362753e3864cb66c0f06084e89ad36b57e15986c6e",
+      "word": "stress",
+      "en": "I would like to stress that the deadline has not changed.",
+      "tr": "Son tarihin değişmediğini vurgulamak isterim.",
+      "ru": "Я хотел бы подчеркнуть, что срок не изменился.",
+      "method": "authored_context"
+    },
+    "246:4": {
+      "source_word_sha256": "cd311eb1840621bc4aab85573537d8f0f3333cc290eafd131d1d064c1fb9a212",
+      "word": "chart / graph",
+      "en": "As you can see from this graph, sales doubled in the second quarter.",
+      "tr": "Bu grafikten görebileceğiniz gibi satışlar ikinci çeyrekte ikiye katlandı.",
+      "ru": "Как видно на этом графике, во втором квартале продажи удвоились.",
+      "source_item_id": "246:example:1",
+      "method": "curriculum_context"
+    },
+    "246:6": {
+      "source_word_sha256": "c306807ef82f8c8272b8a696feb081ea470b9081656fa194075c6cc4ddb10889",
+      "word": "get back to sb",
+      "en": "I don't have the exact figures with me, but I'll get back to you on that.",
+      "tr": "Tam rakamlar yanımda değil ama size döneceğim.",
+      "ru": "Точных цифр у меня с собой нет, но я вам сообщу позже.",
+      "source_item_id": "246:example:3",
+      "method": "curriculum_context"
+    },
+    "247:2": {
+      "source_word_sha256": "41adfd9ae3822438e3a3952b6006bad7de57feae88ec73e51f4832387adfb50b",
+      "word": "I was wondering if",
+      "en": "I was wondering if you could help me.",
+      "tr": "Bana yardım edip edemeyeceğinizi merak ediyordum.",
+      "ru": "Я хотел узнать, не могли бы вы мне помочь.",
+      "source_item_id": "149:example:2",
+      "method": "curriculum_context"
+    },
+    "247:3": {
+      "source_word_sha256": "3b14711a9ec83d0caaff7bbd1172828f0176c2b420093498f8ec7295f209ed1c",
+      "word": "Would it be worth…?",
+      "en": "Would it be worth adding a few more examples?",
+      "tr": "Birkaç örnek daha eklemeye değer mi?",
+      "ru": "Может, стоит добавить ещё несколько примеров?",
+      "source_item_id": "247:example:3",
+      "method": "curriculum_context"
+    },
+    "247:4": {
+      "source_word_sha256": "e862b51d7419ba6f589572cd4032419c790b93c181a1334f46e1b9ab2f51169b",
+      "word": "misunderstanding",
+      "en": "There seems to be a slight misunderstanding about the deadline.",
+      "tr": "Son tarih konusunda ufak bir yanlış anlaşılma var gibi görünüyor.",
+      "ru": "Похоже, возникло небольшое недопонимание насчёт срока.",
+      "source_item_id": "247:example:2",
+      "method": "curriculum_context"
+    },
+    "247:6": {
+      "source_word_sha256": "262ee46f24fd82ff6fc325ab50c4eda631c1f9118ff3952566141c2f91eca86f",
+      "word": "engaging",
+      "en": "Overall it was really engaging, and the visuals were excellent. I was slightly concerned that the middle section was a little long. Have you considered cutting a few slides?",
+      "tr": "Genel olarak gerçekten ilgi çekiciydi ve görseller mükemmeldi. Orta bölümün biraz uzun olması beni biraz endişelendiriyordu. Birkaç slayt kesmeyi düşündün mü?",
+      "ru": "В целом это было очень увлекательно, и визуальные эффекты были отличными. Я был немного обеспокоен тем, что середина была слишком длинной. Вы не думали о том, чтобы вырезать несколько слайдов?",
+      "source_item_id": "247:dialogue:1",
+      "method": "curriculum_context"
+    },
+    "248:1": {
+      "source_word_sha256": "00e3874b77243522c34e36a8daf98c2154b04630bce913e30854c13822aa1213",
+      "word": "respondent",
+      "en": "According to the survey, most respondents walk.",
+      "tr": "Ankete göre yanıtlayanların çoğu yürüyor.",
+      "ru": "По опросу большинство ответивших ходят пешком.",
+      "source_item_id": "skills-b1-news-and-evidence:example:0",
+      "method": "curriculum_context"
+    },
+    "248:5": {
+      "source_word_sha256": "f9bb818d84838e08127b97bdd81ce4d9f438ff0f0a221cace6e66146814223d0",
+      "word": "implement",
+      "en": "Implementing these measures would be likely to reduce stress, improve retention and, consequently, increase productivity.",
+      "tr": "Bu önlemlerin uygulanması, stresi azaltabilir, tutmayı iyileştirebilir ve sonuçta üretkenliği artırabilir.",
+      "ru": "Внедрение этих мер, вероятно, уменьшит стресс, улучшит удержание и, следовательно, повысит производительность.",
+      "source_item_id": "248:reading:8",
+      "method": "curriculum_context"
+    },
+    "248:7": {
+      "source_word_sha256": "25c15cb3e646171942c99babae5916833f7109229b5b6853963c0132420dafb9",
+      "word": "wellbeing",
+      "en": "Team size and management approach play a key role. I also raise some concerns about long-term wellbeing.",
+      "tr": "Takım büyüklüğü ve yönetim yaklaşımı kilit bir rol oynar. Uzun vadeli refah konusunda da endişelerim var.",
+      "ru": "Ключевую роль играют размер команды и подход к управлению. Я также высказываю некоторые опасения по поводу долгосрочного благополучия.",
+      "source_item_id": "238:dialogue:3",
+      "method": "curriculum_context"
+    },
+    "92:5": {
+      "source_word_sha256": "caf36f5a2cfb9e9b354f546cee58f5032f8e4410d0a84d4c7e8dcadc7577045e",
+      "word": "the UK / British",
+      "en": "She is British and lives in the UK.",
+      "tr": "O Britanyalı ve Birleşik Krallık'ta yaşıyor.",
+      "ru": "Она британка и живёт в Великобритании.",
+      "method": "authored_context"
+    },
+    "129:1": {
+      "source_word_sha256": "0ecd3ed6eebaf19fd353437da58bf5f1f9d994adb5fbc7eb9876e0a8959e4b7e",
+      "word": "slim / overweight",
+      "en": "The doctor said he was overweight, although his brother was slim.",
+      "tr": "Doktor, erkek kardeşi ince olmasına rağmen onun kilolu olduğunu söyledi.",
+      "ru": "Врач сказал, что у него лишний вес, хотя его брат был стройным.",
+      "method": "authored_context"
+    },
+    "157:3": {
+      "source_word_sha256": "35efa412dc46fed3f953ad938afbb2f0e153c5904cdfbc2d15e5ed681ca44e99",
+      "word": "How embarrassing!",
+      "en": "I called my teacher Mum. How embarrassing!",
+      "tr": "Öğretmenime anne dedim. Ne kadar utanç verici!",
+      "ru": "Я назвала учительницу мамой. Как неловко!",
+      "method": "authored_context"
+    },
+    "161:0": {
+      "source_word_sha256": "de817f1843dce7279636eb87355e1a06b9227e317a0f3d4268e18480742fa76a",
+      "word": "marine biologist",
+      "en": "A marine biologist studies life in the sea.",
+      "tr": "Bir deniz biyoloğu denizdeki yaşamı inceler.",
+      "ru": "Морской биолог изучает жизнь в море.",
+      "method": "authored_context"
+    },
+    "161:5": {
+      "source_word_sha256": "c020225b0cef86585bbd40390498da4c7d1a3c6c1808df9653c7887b7a1e2dea",
+      "word": "coral reef",
+      "en": "Many colourful fish live near the coral reef.",
+      "tr": "Mercan resifinin yakınında birçok renkli balık yaşar.",
+      "ru": "Возле кораллового рифа живёт много разноцветных рыб.",
+      "method": "authored_context"
+    },
+    "163:3": {
+      "source_word_sha256": "745326c9a3438d74179692d39778c50681172c6132667a6f7ba3da792fb7093b",
+      "word": "take a day off",
+      "en": "I need to take a day off to visit the dentist.",
+      "tr": "Dişçiye gitmek için bir gün izin almam gerekiyor.",
+      "ru": "Мне нужно взять выходной, чтобы сходить к стоматологу.",
+      "method": "authored_context"
+    },
+    "163:6": {
+      "source_word_sha256": "fa43b23b01a4262fbdae4763df72ba2ff2044ac81c9d8216f5f697bac81b9b61",
+      "word": "I'll think about it.",
+      "en": "Thanks for the offer. I'll think about it.",
+      "tr": "Teklif için teşekkürler. Düşüneceğim.",
+      "ru": "Спасибо за предложение. Я подумаю об этом.",
+      "method": "authored_context"
+    },
+    "164:6": {
+      "source_word_sha256": "4c424a68bbc374bc8aa7619d341c742b37fb35af7cccfb2e1a8d0d340e617c16",
+      "word": "clue",
+      "en": "This old photograph could be a clue.",
+      "tr": "Bu eski fotoğraf bir ipucu olabilir.",
+      "ru": "Эта старая фотография может быть подсказкой.",
+      "method": "authored_context"
+    },
+    "252:5": {
+      "source_word_sha256": "da643e22b90830abab844836a43a4f53388d1fdb9504a9ee8a8304f63648d9d6",
+      "word": "move in / move out",
+      "en": "We move out on Friday and move in on Saturday.",
+      "tr": "Cuma günü eski evden çıkıp cumartesi günü yeni eve taşınıyoruz.",
+      "ru": "В пятницу мы съезжаем, а в субботу въезжаем в новый дом.",
+      "method": "authored_context"
+    },
+    "252:8": {
+      "source_word_sha256": "2879c2bdb36dd5ecc25f910a12cbb8ec9b083d36ff5b26c726552e2ef7a8f5b9",
+      "word": "well-connected",
+      "en": "The flat is in a well-connected neighbourhood near two stations.",
+      "tr": "Daire, iki istasyona yakın, ulaşımı kolay bir mahallede.",
+      "ru": "Квартира находится в районе с удобным транспортным сообщением, рядом с двумя станциями.",
+      "method": "authored_context"
+    },
+    "171:0": {
+      "source_word_sha256": "39a832a49093800e12943c393f562e8a617c1aba3e91e2167b48cdc924004231",
+      "word": "take an exam",
+      "en": "I have to take an exam before I can start the course.",
+      "tr": "Kursa başlamadan önce bir sınava girmem gerekiyor.",
+      "ru": "Мне нужно сдать экзамен, прежде чем я смогу начать курс.",
+      "method": "authored_context"
+    },
+    "175:6": {
+      "source_word_sha256": "ccc6d155c3c8cb7f92212ac1d37731ac0f76f605523fab1ea3ebadf8be14204b",
+      "word": "get divorced",
+      "en": "They decided to get divorced but remained friends.",
+      "tr": "Boşanmaya karar verdiler ama arkadaş kaldılar.",
+      "ru": "Они решили развестись, но остались друзьями.",
+      "method": "authored_context"
+    },
+    "177:6": {
+      "source_word_sha256": "1d19d96bfedbade746610820599e28166b4ef6c291fd4d186b95055e0cf22074",
+      "word": "on the other hand",
+      "en": "The hotel is expensive. On the other hand, it is very central.",
+      "tr": "Otel pahalı. Diğer yandan, çok merkezi bir yerde.",
+      "ru": "Отель дорогой. С другой стороны, он находится в самом центре.",
+      "method": "authored_context"
+    },
+    "253:1": {
+      "source_word_sha256": "c12da0a0660af1f9de37e073c79305eb18e932d8e29da21c5859ffed560701da",
+      "word": "It was my fault.",
+      "en": "I'm sorry I broke the cup. It was my fault.",
+      "tr": "Fincanı kırdığım için üzgünüm. Benim hatamdı.",
+      "ru": "Прости, что я разбил чашку. Это была моя вина.",
+      "method": "authored_context"
+    },
+    "253:4": {
+      "source_word_sha256": "40191a547cbe47aca51d4c92b54040012bea3784eb9e2591d4fee793e3439d02",
+      "word": "No harm done.",
+      "en": "Don't worry about the mistake. No harm done.",
+      "tr": "Hata için endişelenme. Bir şey olmadı.",
+      "ru": "Не переживай из-за ошибки. Ничего страшного не случилось.",
+      "method": "authored_context"
+    },
+    "179:3": {
+      "source_word_sha256": "c88baa810a3509134520fb4c646b3acd4f1296d5ab007205c320ff0c14d056f3",
+      "word": "Kind regards",
+      "en": "Please find the report attached. Kind regards, Anna.",
+      "tr": "Raporu ekte bulabilirsiniz. Saygılarımla, Anna.",
+      "ru": "Отчёт находится во вложении. С уважением, Анна.",
+      "method": "authored_context"
+    },
+    "182:0": {
+      "source_word_sha256": "43a465ad40eaa798a6185319f048f3a7595a72f0492c12234996cd5141adb14c",
+      "word": "out of breath",
+      "en": "After running upstairs, I was out of breath.",
+      "tr": "Merdivenleri koşarak çıktıktan sonra nefes nefese kaldım.",
+      "ru": "После того как я вбежал по лестнице, я запыхался.",
+      "method": "authored_context"
+    },
+    "183:4": {
+      "source_word_sha256": "e1ba4919bdb5bbdafdf9183454686dc99ae5197524d4821c83de6ee37624abca",
+      "word": "get fed up",
+      "en": "You will get fed up if you do the same task every day.",
+      "tr": "Her gün aynı işi yaparsan bıkarsın.",
+      "ru": "Тебе надоест, если ты будешь каждый день делать одно и то же.",
+      "method": "authored_context"
+    },
+    "185:5": {
+      "source_word_sha256": "90a522ee8b1f526454ff67b3567d276e7752e758c85e162bf9fa617ed31a220b",
+      "word": "culture shock",
+      "en": "Moving abroad can cause culture shock at first.",
+      "tr": "Yurt dışına taşınmak başlangıçta kültür şokuna yol açabilir.",
+      "ru": "Переезд за границу поначалу может вызвать культурный шок.",
+      "method": "authored_context"
+    },
+    "186:0": {
+      "source_word_sha256": "0af94d35dfd041055c4877fe2280b0891e3d0636b5e984e9121feb21a63f39bf",
+      "word": "meet a deadline",
+      "en": "We need to meet a deadline, so let's finish today.",
+      "tr": "Son tarihe yetişmemiz gerekiyor, bu yüzden bugün bitirelim.",
+      "ru": "Нам нужно уложиться в срок, поэтому давайте закончим сегодня.",
+      "method": "authored_context"
+    },
+    "186:1": {
+      "source_word_sha256": "4b9bf399e468a8d5871b3f11fbaa56449113b83f8cc61ca1e993305bc978c987",
+      "word": "run a business",
+      "en": "She learned how to run a business from her parents.",
+      "tr": "İşletme yönetmeyi anne ve babasından öğrendi.",
+      "ru": "Она научилась управлять бизнесом у родителей.",
+      "method": "authored_context"
+    },
+    "186:5": {
+      "source_word_sha256": "0d99cbb8172d99ac0511fbb772542c56de066efde593db14410fc8e5c66af749",
+      "word": "cut costs",
+      "en": "The company wants to cut costs without reducing quality.",
+      "tr": "Şirket, kaliteyi düşürmeden maliyetleri kısmak istiyor.",
+      "ru": "Компания хочет сократить расходы без снижения качества.",
+      "method": "authored_context"
+    },
+    "186:8": {
+      "source_word_sha256": "f8282ad1579e42933758cce1f1e2b999d490ac99153b6a6e187339e689af5cd8",
+      "word": "work under pressure",
+      "en": "Nurses often have to work under pressure.",
+      "tr": "Hemşireler sık sık baskı altında çalışmak zorunda kalır.",
+      "ru": "Медсёстрам часто приходится работать в напряжённых условиях.",
+      "method": "authored_context"
+    },
+    "187:4": {
+      "source_word_sha256": "14b84122cdf97f885fbff9a867a216c1835c130173015fbd292daa0fe1ca5d1a",
+      "word": "action points",
+      "en": "Please send everyone the action points after the meeting.",
+      "tr": "Lütfen toplantıdan sonra yapılacaklar listesini herkese gönder.",
+      "ru": "Пожалуйста, отправь всем список задач после совещания.",
+      "method": "authored_context"
+    },
+    "189:2": {
+      "source_word_sha256": "e1bd82abffe169c5d30f17ee22b859ba3869c15ea97500dd2846b8ffd9dbd047",
+      "word": "by chance",
+      "en": "We met by chance at the station.",
+      "tr": "İstasyonda tesadüfen karşılaştık.",
+      "ru": "Мы случайно встретились на вокзале.",
+      "method": "authored_context"
+    },
+    "189:3": {
+      "source_word_sha256": "d1d57e0f62c6f350055d718db7c791ed64647604d78378c55eb08d98754cda98",
+      "word": "lucky escape",
+      "en": "Missing that falling branch was a lucky escape.",
+      "tr": "Düşen o daldan kurtulmak kıl payı bir kurtuluştu.",
+      "ru": "Нам повезло увернуться от той падающей ветки.",
+      "method": "authored_context"
+    },
+    "190:3": {
+      "source_word_sha256": "769753c8be2f967624803028d6edd44dc2d66dfe79354b2012be59294ae34c17",
+      "word": "take a different path",
+      "en": "After university, she decided to take a different path.",
+      "tr": "Üniversiteden sonra farklı bir yol seçmeye karar verdi.",
+      "ru": "После университета она решила пойти другим путём.",
+      "method": "authored_context"
+    },
+    "192:5": {
+      "source_word_sha256": "565801448fd517b60f0a091cfd71784272cc8d1583873dd727aad05548865be8",
+      "word": "on condition that",
+      "en": "You can borrow my car on condition that you return it tonight.",
+      "tr": "Bu gece geri getirmen şartıyla arabamı ödünç alabilirsin.",
+      "ru": "Ты можешь взять мою машину при условии, что вернёшь её сегодня вечером.",
+      "method": "authored_context"
+    },
+    "193:5": {
+      "source_word_sha256": "ab8e1efe40afa48721fe45280e5992d5676836efb4cc79d272e5dd613324b47d",
+      "word": "furious",
+      "en": "He was furious when he discovered the damage.",
+      "tr": "Hasarı görünce öfkeden deliye döndü.",
+      "ru": "Он пришёл в ярость, когда обнаружил повреждения.",
+      "method": "authored_context"
+    },
+    "193:7": {
+      "source_word_sha256": "ec482f96672a2fe71f419362e515fff8be413aba5b630f51cb41da3df854ffd0",
+      "word": "astonished",
+      "en": "We were astonished by how quickly the town had changed.",
+      "tr": "Kasabanın ne kadar hızlı değiştiğine hayret ettik.",
+      "ru": "Мы были поражены тем, как быстро изменился городок.",
+      "method": "authored_context"
+    },
+    "195:0": {
+      "source_word_sha256": "4c424a68bbc374bc8aa7619d341c742b37fb35af7cccfb2e1a8d0d340e617c16",
+      "word": "clue",
+      "en": "The muddy footprints gave the detective a clue.",
+      "tr": "Çamurlu ayak izleri dedektife bir ipucu verdi.",
+      "ru": "Грязные следы дали детективу зацепку.",
+      "method": "authored_context"
+    },
+    "195:3": {
+      "source_word_sha256": "7dd9614889b60ff4711d826d4117a4b963272c34b3a13cdd5db8c5fb9ecb84ae",
+      "word": "by accident",
+      "en": "I deleted the message by accident.",
+      "tr": "Mesajı kazara sildim.",
+      "ru": "Я случайно удалил сообщение.",
+      "method": "authored_context"
+    },
+    "195:4": {
+      "source_word_sha256": "2e8f99a7351db0e3ee61893d1952ff26ff1d1b24c7c2848140bce32f607051ea",
+      "word": "misplace",
+      "en": "I often misplace my keys when I am in a hurry.",
+      "tr": "Acelem olduğunda anahtarlarımı sık sık yanlış yere koyarım.",
+      "ru": "Когда я спешу, я часто кладу ключи не туда.",
+      "method": "authored_context"
+    },
+    "196:2": {
+      "source_word_sha256": "f6167337f2938dfe8b8dc2cbec3f5f8945728c8f8d673d74b98a99cd3ceba9d9",
+      "word": "ought to",
+      "en": "You ought to tell her the truth.",
+      "tr": "Ona gerçeği söylemelisin.",
+      "ru": "Тебе следует сказать ей правду.",
+      "method": "authored_context"
+    },
+    "196:3": {
+      "source_word_sha256": "c9b91fc30cd294d537152ca47b8e6b05466c68044c9a690b7d41404bc6efd884",
+      "word": "in hindsight",
+      "en": "In hindsight, we should have booked an earlier train.",
+      "tr": "Şimdi geriye bakınca, daha erken bir trene rezervasyon yaptırmalıydık.",
+      "ru": "Оглядываясь назад, нам следовало забронировать более ранний поезд.",
+      "method": "authored_context"
+    },
+    "196:4": {
+      "source_word_sha256": "25fc635a4194f23a6ea75fe1f19bf9f2aaf597976d1dd15df71ead0864951151",
+      "word": "overreact",
+      "en": "Try not to overreact to a minor mistake.",
+      "tr": "Küçük bir hataya aşırı tepki vermemeye çalış.",
+      "ru": "Постарайся не реагировать слишком бурно на небольшую ошибку.",
+      "method": "authored_context"
+    },
+    "197:5": {
+      "source_word_sha256": "85441a43c7cb9f242a5c20c6648026689c795ad4e8321e215bf68d48fc9a4b1c",
+      "word": "permit",
+      "en": "They do not permit parking here without a permit.",
+      "tr": "Burada izin belgesi olmadan park etmeye izin vermiyorlar.",
+      "ru": "Здесь не разрешают парковаться без разрешения.",
+      "method": "authored_context"
+    },
+    "201:0": {
+      "source_word_sha256": "e828475612652415ff3c0c3d8759eb0728ae1500349596be21b8b67545e732eb",
+      "word": "allegedly",
+      "en": "The painting was allegedly stolen last night.",
+      "tr": "İddiaya göre tablo dün gece çalındı.",
+      "ru": "Предположительно, картину украли прошлой ночью.",
+      "method": "authored_context"
+    },
+    "201:1": {
+      "source_word_sha256": "7cf5341568af85d17ec016c54e01d123a05eeeeb90a062952bfe8064b8c290a1",
+      "word": "be reported to",
+      "en": "The passengers were reported to be safe.",
+      "tr": "Yolcuların güvende olduğu bildirildi.",
+      "ru": "Сообщалось, что пассажиры в безопасности.",
+      "method": "authored_context"
+    },
+    "201:5": {
+      "source_word_sha256": "3007c3adf45897242d52e590ea085fdcc467c5e2ae1b5890e4394cbb55437f82",
+      "word": "rumour",
+      "en": "Please check the facts before you repeat that rumour.",
+      "tr": "Lütfen o söylentiyi tekrar etmeden önce gerçekleri kontrol et.",
+      "ru": "Пожалуйста, проверь факты, прежде чем повторять этот слух.",
+      "method": "authored_context"
+    },
+    "203:1": {
+      "source_word_sha256": "f4718fbf2d9f31454bf60d5323d38db39d7b5c699ed6e2b38ee55b767686e6b3",
+      "word": "breaking news",
+      "en": "The station interrupted its programme for breaking news.",
+      "tr": "Kanal, son dakika haberi için programını kesti.",
+      "ru": "Канал прервал программу ради срочных новостей.",
+      "method": "authored_context"
+    },
+    "203:7": {
+      "source_word_sha256": "074cdde4132a64f0abe703cfd21858a21d525ae944a8c11ad975fada0ae5a7ff",
+      "word": "follower",
+      "en": "Each new follower receives a welcome message.",
+      "tr": "Her yeni takipçi bir karşılama mesajı alır.",
+      "ru": "Каждый новый подписчик получает приветственное сообщение.",
+      "method": "authored_context"
+    },
+    "203:8": {
+      "source_word_sha256": "23b49489a8757897b9fc8fccab4fca5ef81a51ee43ba8e9213d962470849f36d",
+      "word": "influencer",
+      "en": "The influencer clearly labelled the video as an advertisement.",
+      "tr": "Fenomen, videonun reklam olduğunu açıkça belirtti.",
+      "ru": "Блогер ясно указал, что видео является рекламой.",
+      "method": "authored_context"
+    },
+    "206:2": {
+      "source_word_sha256": "0163f1eea7894350060624d315234d40c508ab251ba121714e234503045faadd",
+      "word": "jar",
+      "en": "She put the homemade jam in a glass jar.",
+      "tr": "Ev yapımı reçeli cam bir kavanoza koydu.",
+      "ru": "Она положила домашнее варенье в стеклянную банку.",
+      "method": "authored_context"
+    },
+    "208:4": {
+      "source_word_sha256": "85d958e563aac57de21be755d23fca38f1b38a9a47c8bf2b4e9c0126a8b893bb",
+      "word": "bring up",
+      "en": "Please bring up the budget at tomorrow's meeting.",
+      "tr": "Lütfen yarınki toplantıda bütçeyi gündeme getir.",
+      "ru": "Пожалуйста, подними вопрос бюджета на завтрашнем совещании.",
+      "method": "authored_context"
+    },
+    "210:1": {
+      "source_word_sha256": "41223f6cd4bd8e94d404fc1a2b4042840f1183e5ba76577d571693fb43dc3ab2",
+      "word": "all of whom",
+      "en": "I invited six colleagues, all of whom accepted.",
+      "tr": "Altı iş arkadaşımı davet ettim; hepsi kabul etti.",
+      "ru": "Я пригласил шестерых коллег, и все они согласились.",
+      "method": "authored_context"
+    },
+    "210:4": {
+      "source_word_sha256": "73889ca8323ce513cd74e896ee9ff6be2cd9316e4f73d8168ae00234f7e8fd5d",
+      "word": "grow up – grew up",
+      "en": "I grew up in a village where children could grow up safely.",
+      "tr": "Çocukların güven içinde büyüyebildiği bir köyde büyüdüm.",
+      "ru": "Я вырос в деревне, где дети могли расти в безопасности.",
+      "method": "authored_context"
+    },
+    "211:5": {
+      "source_word_sha256": "f2c137763be2a9dfcb2855305a8ef6f54bec206ffc78955d6787b02088f70862",
+      "word": "on the contrary",
+      "en": "The task was not easy. On the contrary, it was extremely difficult.",
+      "tr": "Görev kolay değildi. Tam tersine, son derece zordu.",
+      "ru": "Задание было нелёгким. Наоборот, оно было чрезвычайно трудным.",
+      "method": "authored_context"
+    },
+    "212:1": {
+      "source_word_sha256": "bae0db182974fd4655951483355ed85f4ea949b601bbb33524485915c124a5d1",
+      "word": "therefore",
+      "en": "The bridge is closed; therefore, we must take another route.",
+      "tr": "Köprü kapalı; bu nedenle başka bir yoldan gitmeliyiz.",
+      "ru": "Мост закрыт, поэтому нам придётся поехать другим путём.",
+      "method": "authored_context"
+    },
+    "213:5": {
+      "source_word_sha256": "ef5988103d7b93b73646abbb5aed1a42975d3c3885c264826fff7ca9b7fee6f6",
+      "word": "recycle",
+      "en": "We recycle paper, glass and plastic separately.",
+      "tr": "Kâğıt, cam ve plastiği ayrı ayrı geri dönüştürüyoruz.",
+      "ru": "Мы отдельно сдаём на переработку бумагу, стекло и пластик.",
+      "method": "authored_context"
+    },
+    "213:9": {
+      "source_word_sha256": "d823fcce2b9c7d578b5f6bbbd7c0f9902f036055290db0dd39c23ea375190bf0",
+      "word": "raise awareness",
+      "en": "The campaign aims to raise awareness of water waste.",
+      "tr": "Kampanya, su israfı konusunda farkındalık yaratmayı amaçlıyor.",
+      "ru": "Кампания направлена на повышение осведомлённости о нерациональном расходовании воды.",
+      "method": "authored_context"
+    },
+    "214:2": {
+      "source_word_sha256": "1a6674898edecd10d1817d82acc5ab640047ea606d8da2c30a8666c156b9cb01",
+      "word": "commute",
+      "en": "I commute to work by train every morning.",
+      "tr": "Her sabah işe trenle gidip gelirim.",
+      "ru": "Каждое утро я езжу на работу на поезде.",
+      "method": "authored_context"
+    },
+    "214:3": {
+      "source_word_sha256": "60c394d0e768748735a8ad11901555dcf66a8af88798bd07c001af3cc2d569e8",
+      "word": "productive",
+      "en": "I am more productive when I take regular breaks.",
+      "tr": "Düzenli molalar verdiğimde daha verimli oluyorum.",
+      "ru": "Я работаю продуктивнее, когда делаю регулярные перерывы.",
+      "method": "authored_context"
+    },
+    "214:4": {
+      "source_word_sha256": "cbc3d30b2a88d68fe0e8dd0a7f7db4a1951c140235b777a3e6bd22d4ae1f0f00",
+      "word": "interruption",
+      "en": "We finished the discussion without interruption.",
+      "tr": "Tartışmayı kesintiye uğramadan tamamladık.",
+      "ru": "Мы закончили обсуждение без перерывов и помех.",
+      "method": "authored_context"
+    },
+    "214:6": {
+      "source_word_sha256": "23f30ce8ce5069c90abfe8e2d98c2dd20ae5a97fcef541eb03756968d0de57ce",
+      "word": "valid point",
+      "en": "You make a valid point about the cost.",
+      "tr": "Maliyet konusunda geçerli bir noktaya değiniyorsun.",
+      "ru": "Ты высказываешь обоснованное замечание о стоимости.",
+      "method": "authored_context"
+    },
+    "216:1": {
+      "source_word_sha256": "89059909fb111819054b61fd5692305144b6e4472e03a7daac703350a754f03f",
+      "word": "make progress",
+      "en": "You can make progress by practising a little every day.",
+      "tr": "Her gün biraz pratik yaparak ilerleme kaydedebilirsin.",
+      "ru": "Можно добиться прогресса, понемногу занимаясь каждый день.",
+      "method": "authored_context"
+    },
+    "216:2": {
+      "source_word_sha256": "f2f1d6af914f9b013e7a42f158e895e1feff7143a19867ea29cb920cff0e101d",
+      "word": "make a difference",
+      "en": "Even a small donation can make a difference.",
+      "tr": "Küçük bir bağış bile fark yaratabilir.",
+      "ru": "Даже небольшое пожертвование может изменить ситуацию к лучшему.",
+      "method": "authored_context"
+    },
+    "216:3": {
+      "source_word_sha256": "4d6622a0bb5239f6827901839bc742fe187bad885d2671619b09b9a6db5505a3",
+      "word": "do someone a favour",
+      "en": "Could you do me a favour and collect the parcel?",
+      "tr": "Bana bir iyilik yapıp paketi alabilir misin?",
+      "ru": "Можешь оказать мне услугу и забрать посылку?",
+      "method": "authored_context"
+    },
+    "216:4": {
+      "source_word_sha256": "fc31c87bea12a6be00ffab7d1f4a0a4d9eb00b6578a6c6e97ff24d4294e70d75",
+      "word": "do research",
+      "en": "Students need to do research before writing their reports.",
+      "tr": "Öğrencilerin raporlarını yazmadan önce araştırma yapması gerekiyor.",
+      "ru": "Студентам необходимо провести исследование, прежде чем писать отчёты.",
+      "method": "authored_context"
+    },
+    "216:5": {
+      "source_word_sha256": "4062a6f939025ba01b0594787be96ea4008ddffe5ee269e3933da76a6692ea82",
+      "word": "take a risk",
+      "en": "We should not take a risk without understanding the consequences.",
+      "tr": "Sonuçlarını anlamadan risk almamalıyız.",
+      "ru": "Не следует рисковать, не понимая последствий.",
+      "method": "authored_context"
+    },
+    "216:9": {
+      "source_word_sha256": "d2f48cd2449956fa4a7bed02e0164e9822aa6c3f6cf709fea1a7b088d92137b0",
+      "word": "strong coffee",
+      "en": "I prefer strong coffee without sugar.",
+      "tr": "Şekersiz sert kahveyi tercih ederim.",
+      "ru": "Я предпочитаю крепкий кофе без сахара.",
+      "method": "authored_context"
+    },
+    "217:3": {
+      "source_word_sha256": "b329e4e894a98c16bf463a3922e0371cb0e6df587396d8d472a8c5e140900ffa",
+      "word": "cost an arm and a leg",
+      "en": "Repairs to this old car could cost an arm and a leg.",
+      "tr": "Bu eski arabanın tamiri çok pahalıya mal olabilir.",
+      "ru": "Ремонт этой старой машины может обойтись в целое состояние.",
+      "method": "authored_context"
+    },
+    "217:4": {
+      "source_word_sha256": "fc6dbfb7bbf3da70153e60148a0290e1b3697f3c4dafbd2b710e9ede37b4bf1c",
+      "word": "hit the nail on the head",
+      "en": "Your explanation hit the nail on the head.",
+      "tr": "Açıklaman tam üstüne bastı.",
+      "ru": "Твоё объяснение попало в самую точку.",
+      "method": "authored_context"
+    },
+    "217:6": {
+      "source_word_sha256": "840f0263486ce3806233b4f66da9510a471100ce0c16e15536f09a3a16990ba1",
+      "word": "once in a blue moon",
+      "en": "We eat at that restaurant once in a blue moon.",
+      "tr": "O restoranda kırk yılda bir yemek yeriz.",
+      "ru": "Мы едим в том ресторане крайне редко.",
+      "method": "authored_context"
+    },
+    "217:7": {
+      "source_word_sha256": "c64e2510e6459f0b455160edbf95b3a42edeca05dd4d15d9d9063fea535ff183",
+      "word": "in the nick of time",
+      "en": "We reached the station in the nick of time.",
+      "tr": "İstasyona son anda yetiştik.",
+      "ru": "Мы добрались до вокзала в самый последний момент.",
+      "method": "authored_context"
+    },
+    "217:9": {
+      "source_word_sha256": "8f16da54da33edb9ecbcb96ce1e0cb636ef07c7811139ee36aa7ed76d3d9e97b",
+      "word": "keep sb posted",
+      "en": "Please keep me posted about any changes.",
+      "tr": "Lütfen değişikliklerden beni haberdar et.",
+      "ru": "Пожалуйста, держи меня в курсе любых изменений.",
+      "method": "authored_context"
+    },
+    "218:3": {
+      "source_word_sha256": "c72a5eb0b5bce17a399593b242ea9ac507fe32f3c8eefc5cfaeca91a36c8d890",
+      "word": "put it another way",
+      "en": "To put it another way, we need more time.",
+      "tr": "Başka şekilde ifade etmek gerekirse, daha fazla zamana ihtiyacımız var.",
+      "ru": "Иными словами, нам нужно больше времени.",
+      "method": "authored_context"
+    },
+    "218:4": {
+      "source_word_sha256": "54b759dba2ded0937372b57006091a1ed2f0de474dd6ad7904a411daa715844b",
+      "word": "specific",
+      "en": "Could you give me a specific example?",
+      "tr": "Bana belirli bir örnek verebilir misin?",
+      "ru": "Можешь привести конкретный пример?",
+      "method": "authored_context"
+    },
+    "218:6": {
+      "source_word_sha256": "97fe21bcd36ae81c1cb0fb7d379f7ab4738b5dfc99b8345b993a3650bfc2090c",
+      "word": "hedge",
+      "en": "Writers often hedge claims by using words such as may.",
+      "tr": "Yazarlar, may gibi sözcükler kullanarak iddialarını sıklıkla yumuşatır.",
+      "ru": "Авторы часто смягчают утверждения с помощью таких слов, как may.",
+      "method": "authored_context"
+    },
+    "219:1": {
+      "source_word_sha256": "12030b27f64ec032634ab953b5667207003715112d3f937828d343e494a3c574",
+      "word": "share your screen",
+      "en": "Could you share your screen so we can see the chart?",
+      "tr": "Grafiği görebilmemiz için ekranını paylaşabilir misin?",
+      "ru": "Можешь показать свой экран, чтобы мы увидели диаграмму?",
+      "method": "authored_context"
+    },
+    "219:4": {
+      "source_word_sha256": "b06a8807111a7ab27a0818fca00f693186a3950a6778e520fe1795aac239583b",
+      "word": "talk over each other",
+      "en": "Let's take turns so we do not talk over each other.",
+      "tr": "Birbirimizin sözünü kesmemek için sırayla konuşalım.",
+      "ru": "Давайте говорить по очереди, чтобы не перебивать друг друга.",
+      "method": "authored_context"
+    },
+    "219:5": {
+      "source_word_sha256": "1b8f809025c4437da4f200da9c177707e5dbf8e3666e0556f28f6afd11aa2ec2",
+      "word": "take sth offline",
+      "en": "Let's take this issue offline and discuss it after the call.",
+      "tr": "Bu konuyu toplantı dışında ele alıp görüşmeden sonra konuşalım.",
+      "ru": "Давайте обсудим этот вопрос отдельно после звонка.",
+      "method": "authored_context"
+    },
+    "219:6": {
+      "source_word_sha256": "7a194905102cecf5e683328d1a3af513ae25cc962debdcf829bc9b744a4ab056",
+      "word": "wrap up",
+      "en": "We need to wrap up the meeting in five minutes.",
+      "tr": "Toplantıyı beş dakika içinde bitirmemiz gerekiyor.",
+      "ru": "Нам нужно завершить совещание через пять минут.",
+      "method": "authored_context"
+    },
+    "219:7": {
+      "source_word_sha256": "25e3e88271339bd1706b1e0f230d98cb0c2d78743289a14f50d84c6d0348d31f",
+      "word": "follow-up email",
+      "en": "I sent a follow-up email to confirm our agreement.",
+      "tr": "Anlaşmamızı teyit etmek için bir takip e-postası gönderdim.",
+      "ru": "Я отправил письмо по итогам встречи, чтобы подтвердить нашу договорённость.",
+      "method": "authored_context"
+    },
+    "220:0": {
+      "source_word_sha256": "168eb76614380c7edb31502544ba0e06feb741c4baa39eed80ad9fd0ff76b39e",
+      "word": "explain sth to sb",
+      "en": "Could you explain the process to me?",
+      "tr": "Süreci bana açıklayabilir misin?",
+      "ru": "Можешь объяснить мне этот процесс?",
+      "method": "authored_context"
+    },
+    "220:2": {
+      "source_word_sha256": "f5362423349001832de3efa2a0bea1b340227be12408064f7af558583187def3",
+      "word": "sympathetic",
+      "en": "My manager was sympathetic when I explained the problem.",
+      "tr": "Sorunu açıkladığımda yöneticim anlayışlı davrandı.",
+      "ru": "Мой руководитель отнёсся с пониманием, когда я объяснил проблему.",
+      "method": "authored_context"
+    },
+    "223:1": {
+      "source_word_sha256": "90042723689abffb9a0a5a28c0925f7347dab497c25ff3214aae3d9e455bf473",
+      "word": "no sooner … than",
+      "en": "No sooner had we arrived than it started to rain.",
+      "tr": "Biz varır varmaz yağmur yağmaya başladı.",
+      "ru": "Не успели мы приехать, как начался дождь.",
+      "method": "authored_context"
+    },
+    "223:5": {
+      "source_word_sha256": "36068470ca059b435eba4c3e57bd59b63219ed55b6f6143343d7406a429f56b0",
+      "word": "only then",
+      "en": "Only then did I understand why she had left.",
+      "tr": "Ancak o zaman neden ayrıldığını anladım.",
+      "ru": "Только тогда я понял, почему она ушла.",
+      "method": "authored_context"
+    },
+    "224:0": {
+      "source_word_sha256": "c51faa148557a08cbf790156578b7a82b41f22dd01227f7dde057e34c18a365f",
+      "word": "focus",
+      "en": "The focus of this report is public transport.",
+      "tr": "Bu raporun odağı toplu taşımadır.",
+      "ru": "Этот отчёт посвящён общественному транспорту.",
+      "method": "authored_context"
+    },
+    "224:1": {
+      "source_word_sha256": "a794766960b4e8edeb21990cacc7cdd9e2c241e2506170040a055e535b752546",
+      "word": "emphasise",
+      "en": "I would like to emphasise the importance of clear instructions.",
+      "tr": "Açık talimatların önemini vurgulamak isterim.",
+      "ru": "Я хотел бы подчеркнуть важность понятных инструкций.",
+      "method": "authored_context"
+    },
+    "224:2": {
+      "source_word_sha256": "8f8ff07f92798bb3e2fa7898cfb7c76e06994a6d9280b181665769bc49ada18d",
+      "word": "the reason why",
+      "en": "The reason why I called was to check the address.",
+      "tr": "Aramamın sebebi adresi kontrol etmekti.",
+      "ru": "Я позвонил, чтобы уточнить адрес.",
+      "method": "authored_context"
+    },
+    "225:1": {
+      "source_word_sha256": "e7fbe4df65775d0a6e97bf1362a855614bf219b522cadc8caeb592952d778727",
+      "word": "concise",
+      "en": "Please keep your explanation concise and clear.",
+      "tr": "Lütfen açıklamanı kısa, öz ve açık tut.",
+      "ru": "Пожалуйста, излагай объяснение кратко и понятно.",
+      "method": "authored_context"
+    },
+    "225:2": {
+      "source_word_sha256": "64c03f86226cedbce0ffbeaae711ff3c359500badf6bf8dc707a0e97a5b9e6e7",
+      "word": "dangling participle",
+      "en": "A dangling participle can make it unclear who performs an action.",
+      "tr": "Öznesi uyumsuz bir ortaç, eylemi kimin yaptığını belirsizleştirebilir.",
+      "ru": "Причастный оборот без согласованного субъекта может мешать понять, кто выполняет действие.",
+      "method": "authored_context"
+    },
+    "226:6": {
+      "source_word_sha256": "9c6a54b90dad1a96b9684232e4e8a60bb966bc361002d8f6006c764aa7a2d88d",
+      "word": "supposing",
+      "en": "Supposing you lost your phone, how would you contact us?",
+      "tr": "Telefonunu kaybettiğini varsayalım; bize nasıl ulaşırsın?",
+      "ru": "Предположим, ты потерял телефон. Как бы ты с нами связался?",
+      "method": "authored_context"
+    },
+    "229:5": {
+      "source_word_sha256": "16d34b5e7bcb341ee6cb3d16495d90e93fbe57c46d3827432613210a24ebca30",
+      "word": "failure",
+      "en": "The failure of the experiment taught us something useful.",
+      "tr": "Deneyin başarısızlığı bize yararlı bir şey öğretti.",
+      "ru": "Неудача эксперимента научила нас кое-чему полезному.",
+      "method": "authored_context"
+    },
+    "229:6": {
+      "source_word_sha256": "5674991da3fa1a3efcc45ffccdaf770a7a1a6d0fa0e00a1d6eed5a979285e4bc",
+      "word": "awareness",
+      "en": "There is growing awareness of the need to save water.",
+      "tr": "Su tasarrufu gerekliliği konusunda farkındalık artıyor.",
+      "ru": "Растёт осознание необходимости экономить воду.",
+      "method": "authored_context"
+    },
+    "230:2": {
+      "source_word_sha256": "e6cdee1e64de0dc5ec8ef5fbbcbf4df620b6d9b2945c61f2d8925936da132bca",
+      "word": "I suppose so",
+      "en": "Will the shop be open? I suppose so, but let's check.",
+      "tr": "Mağaza açık olur mu? Herhalde öyle, ama kontrol edelim.",
+      "ru": "Магазин будет открыт? Думаю, да, но давай проверим.",
+      "method": "authored_context"
+    },
+    "231:5": {
+      "source_word_sha256": "e9323c87c2e56962f17f623ca4db6aed8b0f753f542ae9b9b3c05890f8d20b04",
+      "word": "imminent",
+      "en": "The dark clouds suggested that a storm was imminent.",
+      "tr": "Kara bulutlar, fırtınanın an meselesi olduğunu gösteriyordu.",
+      "ru": "Тёмные тучи указывали на то, что буря вот-вот начнётся.",
+      "method": "authored_context"
+    },
+    "233:6": {
+      "source_word_sha256": "dd515d1975b8e5a83bab3420bea5dacefe5451ac7cf617d23c4393cc79e4db99",
+      "word": "granted",
+      "en": "Granted, the plan is expensive, but it could save time.",
+      "tr": "Kabul, plan pahalı ama zaman kazandırabilir.",
+      "ru": "Признаю, план дорогой, но он может сэкономить время.",
+      "method": "authored_context"
+    },
+    "233:7": {
+      "source_word_sha256": "79ebb6176d5d3463729b24903c1660410a47f138542383cb7a23aef06d5b487e",
+      "word": "not to mention",
+      "en": "The flat is small and noisy, not to mention expensive.",
+      "tr": "Daire küçük ve gürültülü; pahalı olması da cabası.",
+      "ru": "Квартира маленькая и шумная, не говоря уже о высокой цене.",
+      "method": "authored_context"
+    },
+    "234:5": {
+      "source_word_sha256": "e2b3211f28929d889076a1938714901c01255163a8d09cda397779d965d9bc15",
+      "word": "relatively",
+      "en": "The journey was relatively short compared with our last trip.",
+      "tr": "Yolculuk, önceki seyahatimize göre nispeten kısaydı.",
+      "ru": "Поездка была относительно короткой по сравнению с предыдущей.",
+      "method": "authored_context"
+    },
+    "234:7": {
+      "source_word_sha256": "65d33f4a829468aa50d5b2be7c9e3ffee87d8b08ed41b6db19021a379e29a074",
+      "word": "contribute to",
+      "en": "Everyone can contribute to making the neighbourhood cleaner.",
+      "tr": "Herkes mahallenin daha temiz olmasına katkıda bulunabilir.",
+      "ru": "Каждый может внести вклад в чистоту района.",
+      "method": "authored_context"
+    },
+    "235:0": {
+      "source_word_sha256": "cf3c3437a865359b6bdba561df9b47b9286f32dcb62351b3335b386c762f505f",
+      "word": "obtain",
+      "en": "You must obtain permission before entering the laboratory.",
+      "tr": "Laboratuvara girmeden önce izin almalısın.",
+      "ru": "Перед входом в лабораторию необходимо получить разрешение.",
+      "method": "authored_context"
+    },
+    "235:1": {
+      "source_word_sha256": "7048dc8aa7663e713097535171b4ed72ab015705a885de9636e66d4b1fa18804",
+      "word": "purchase",
+      "en": "You can purchase tickets at the entrance.",
+      "tr": "Biletleri girişten satın alabilirsiniz.",
+      "ru": "Билеты можно приобрести у входа.",
+      "method": "authored_context"
+    },
+    "235:4": {
+      "source_word_sha256": "7b0363b65576ead3e362cc81287dad95d77146f76802ce0688e4e91adb7112eb",
+      "word": "assist",
+      "en": "A member of staff will assist you with your application.",
+      "tr": "Bir görevli başvurunuz konusunda size yardımcı olacak.",
+      "ru": "Сотрудник поможет вам с заявлением.",
+      "method": "authored_context"
+    },
+    "235:6": {
+      "source_word_sha256": "9d248136bfbecd673d501f6ca1948a610e524c27c7473699ac993e5f76d7b6ee",
+      "word": "commence",
+      "en": "The ceremony will commence at ten o'clock.",
+      "tr": "Tören saat onda başlayacak.",
+      "ru": "Церемония начнётся в десять часов.",
+      "method": "authored_context"
+    },
+    "238:8": {
+      "source_word_sha256": "2c84ce5c18c9104e5ca31fbe26ccaeaaecdf7dd03c3bba7f40c434c9c2edfc4f",
+      "word": "pose a threat",
+      "en": "Rising sea levels pose a threat to coastal communities.",
+      "tr": "Yükselen deniz seviyeleri kıyı toplulukları için tehdit oluşturuyor.",
+      "ru": "Повышение уровня моря представляет угрозу для прибрежных сообществ.",
+      "method": "authored_context"
+    },
+    "239:4": {
+      "source_word_sha256": "f325bf4ea4da758cd3b077eeda70e304a13f7a164d811cfc1ae67b57d83aeaa4",
+      "word": "widely accepted",
+      "en": "This explanation is widely accepted among researchers.",
+      "tr": "Bu açıklama araştırmacılar arasında geniş çapta kabul görüyor.",
+      "ru": "Это объяснение широко признано среди исследователей.",
+      "method": "authored_context"
+    },
+    "239:5": {
+      "source_word_sha256": "6a237463f6683ec15b28a5e9941db203bdb245a5b798f528f858b4451a30fd0b",
+      "word": "utterly ridiculous",
+      "en": "The claim that nobody needs sleep is utterly ridiculous.",
+      "tr": "Kimsenin uykuya ihtiyacı olmadığı iddiası tamamen saçma.",
+      "ru": "Утверждение, что никому не нужен сон, совершенно нелепо.",
+      "method": "authored_context"
+    },
+    "239:6": {
+      "source_word_sha256": "b551a1679f76d07086e6ff093f2708cb23aea9dcdb1fe41997d83d67db39d429",
+      "word": "address an issue",
+      "en": "We need to address the issue before it becomes serious.",
+      "tr": "Sorun ciddileşmeden önce onu ele almalıyız.",
+      "ru": "Нам нужно решить этот вопрос, прежде чем он станет серьёзным.",
+      "method": "authored_context"
+    },
+    "239:7": {
+      "source_word_sha256": "cbd947b74e68511c1dc2772d6fd23fa6d09884bf703f1f7a7dd6562d316b65af",
+      "word": "meet demand",
+      "en": "The factory hired more workers to meet demand.",
+      "tr": "Fabrika, talebi karşılamak için daha fazla işçi aldı.",
+      "ru": "Фабрика наняла больше рабочих, чтобы удовлетворить спрос.",
+      "method": "authored_context"
+    },
+    "239:9": {
+      "source_word_sha256": "59f6710efc850054ed3f1b71c862e414e8fb402a6cb76f2d8fdb122a3cdd15f3",
+      "word": "bear responsibility",
+      "en": "Managers bear responsibility for their decisions.",
+      "tr": "Yöneticiler kararlarının sorumluluğunu taşır.",
+      "ru": "Руководители несут ответственность за свои решения.",
+      "method": "authored_context"
+    },
+    "240:3": {
+      "source_word_sha256": "9a4816d05409dced7384d378ecd4d7a27ce41107010212c46758ba3b97e96c65",
+      "word": "a double-edged sword",
+      "en": "Working from home can be a double-edged sword.",
+      "tr": "Evden çalışmak iki ucu keskin bir kılıç olabilir.",
+      "ru": "Работа из дома может оказаться палкой о двух концах.",
+      "method": "authored_context"
+    },
+    "240:7": {
+      "source_word_sha256": "50470c49fd7293cfe6badc48302bf9405d3bc6290d1efaaf08ad1db79d6d976f",
+      "word": "on the same page",
+      "en": "Let's check that we are on the same page before we start.",
+      "tr": "Başlamadan önce aynı fikirde olduğumuzu kontrol edelim.",
+      "ru": "Прежде чем начать, давайте убедимся, что одинаково понимаем задачу.",
+      "method": "authored_context"
+    },
+    "240:8": {
+      "source_word_sha256": "35a76c047e9a69bdfc003f9cd714a85078282e95c5b96c37538189a0225af451",
+      "word": "bite the bullet",
+      "en": "I decided to bite the bullet and apologise.",
+      "tr": "Dişimi sıkıp özür dilemeye karar verdim.",
+      "ru": "Я решил собраться с духом и извиниться.",
+      "method": "authored_context"
+    },
+    "240:9": {
+      "source_word_sha256": "7e8087c54a2347de18a914dae5611b8b9a323f13d27e20bc028cd4bcd59bba67",
+      "word": "a far cry from",
+      "en": "The finished building is a far cry from the original design.",
+      "tr": "Tamamlanan bina ilk tasarımdan çok farklı.",
+      "ru": "Готовое здание сильно отличается от первоначального проекта.",
+      "method": "authored_context"
+    },
+    "241:3": {
+      "source_word_sha256": "da30dfd59a8a5d057c0c5ad126b46e5530bd7b09c3e13c0c7029cbaba87b791d",
+      "word": "rule out",
+      "en": "We cannot rule out the possibility of delays.",
+      "tr": "Gecikme olasılığını ihtimal dışı bırakamayız.",
+      "ru": "Мы не можем исключить возможность задержек.",
+      "method": "authored_context"
+    },
+    "241:4": {
+      "source_word_sha256": "40f8fbbd9ce0873bc7c1f4c0add182f289680205c5c8fb23ef4e550994a53722",
+      "word": "play down",
+      "en": "The company tried to play down the seriousness of the problem.",
+      "tr": "Şirket, sorunun ciddiyetini önemsizmiş gibi göstermeye çalıştı.",
+      "ru": "Компания пыталась преуменьшить серьёзность проблемы.",
+      "method": "authored_context"
+    },
+    "242:1": {
+      "source_word_sha256": "4b38d369ea82dfef24bc0c6f2ac7680905e64843379ae7e81ebede87acb868d4",
+      "word": "underestimate",
+      "en": "Do not underestimate how long this task will take.",
+      "tr": "Bu işin ne kadar süreceğini hafife alma.",
+      "ru": "Не недооценивай время, которое потребуется для этой задачи.",
+      "method": "authored_context"
+    },
+    "242:2": {
+      "source_word_sha256": "3ed83b89af7c54a337aa4527f7612670a8136dbcc22510ea7bbf14cc6ef49636",
+      "word": "reconsider",
+      "en": "We should reconsider our decision in light of the new evidence.",
+      "tr": "Yeni kanıtlar ışığında kararımızı yeniden düşünmeliyiz.",
+      "ru": "Нам следует пересмотреть решение с учётом новых доказательств.",
+      "method": "authored_context"
+    },
+    "242:5": {
+      "source_word_sha256": "0e617009b3fe478431320f3cff404010b6911221da697bf54e49a83e25676691",
+      "word": "strengthen",
+      "en": "These exercises will strengthen your writing skills.",
+      "tr": "Bu alıştırmalar yazma becerilerini güçlendirecek.",
+      "ru": "Эти упражнения укрепят твои навыки письма.",
+      "method": "authored_context"
+    },
+    "242:6": {
+      "source_word_sha256": "819bb986f4199f141bc48a85fee53780516ee28183b3cc883c3411ff7d9e4ada",
+      "word": "reliability",
+      "en": "We tested the reliability of the new equipment.",
+      "tr": "Yeni ekipmanın güvenilirliğini test ettik.",
+      "ru": "Мы проверили надёжность нового оборудования.",
+      "method": "authored_context"
+    },
+    "242:7": {
+      "source_word_sha256": "5674991da3fa1a3efcc45ffccdaf770a7a1a6d0fa0e00a1d6eed5a979285e4bc",
+      "word": "awareness",
+      "en": "The course develops awareness of common language mistakes.",
+      "tr": "Kurs, yaygın dil hatalarına ilişkin farkındalık geliştirir.",
+      "ru": "Курс развивает умение замечать распространённые языковые ошибки.",
+      "method": "authored_context"
+    },
+    "243:7": {
+      "source_word_sha256": "baa5d96297c8ff6f3c7882542dab54b5982c6e9dbcd939ff93adc1be701ea9af",
+      "word": "principle / principal",
+      "en": "The principal explained the principle of equal treatment.",
+      "tr": "Okul müdürü eşit muamele ilkesini açıkladı.",
+      "ru": "Директор школы объяснил принцип равного отношения.",
+      "method": "authored_context"
+    },
+    "245:4": {
+      "source_word_sha256": "447e5a80a89c6aa21306c0d58bd915273f5ceed8da38c53bd742660537b7d0cc",
+      "word": "middle ground",
+      "en": "Both sides tried to find some middle ground.",
+      "tr": "İki taraf da bir orta yol bulmaya çalıştı.",
+      "ru": "Обе стороны пытались найти компромисс.",
+      "method": "authored_context"
+    },
+    "246:1": {
+      "source_word_sha256": "84359f255ff0f6aa7d508523f5691bcfd096f8eff103b9e50bae6db0c9e60a4e",
+      "word": "signpost",
+      "en": "Use a signpost such as firstly to guide your audience.",
+      "tr": "Dinleyicilerine yol göstermek için firstly gibi bir geçiş ifadesi kullan.",
+      "ru": "Используй связующее слово, например firstly, чтобы слушателям было легче следить за мыслью.",
+      "method": "authored_context"
+    },
+    "246:5": {
+      "source_word_sha256": "7a194905102cecf5e683328d1a3af513ae25cc962debdcf829bc9b744a4ab056",
+      "word": "wrap up",
+      "en": "Let's wrap up by reviewing the main points.",
+      "tr": "Ana noktaları gözden geçirerek toparlayalım.",
+      "ru": "Давайте завершим, повторив основные мысли.",
+      "method": "authored_context"
+    },
+    "246:7": {
+      "source_word_sha256": "16eafea0dafeecdd6206171c4b17335a190e8fb43dcbdc6420260b89da8e12f4",
+      "word": "call to action",
+      "en": "End your presentation with a clear call to action.",
+      "tr": "Sunumunu açık bir eylem çağrısıyla bitir.",
+      "ru": "Закончи презентацию чётким призывом к действию.",
+      "method": "authored_context"
+    },
+    "247:7": {
+      "source_word_sha256": "525aa435225e2c36aba843374c72a8060c392cf141213f2e87065dcb999c4d0f",
+      "word": "understatement",
+      "en": "Calling the flooded room a little damp was an understatement.",
+      "tr": "Su basmış odaya biraz nemli demek hafif bir ifadeydi.",
+      "ru": "Назвать затопленную комнату слегка сырой было явным преуменьшением.",
+      "method": "authored_context"
+    },
+    "248:0": {
+      "source_word_sha256": "14b9005e4f90ef7ebbee9f3e6559a67ce4fb2c16d0dff884213e4d1a0b825ff9",
+      "word": "assess",
+      "en": "We need to assess the results before making a recommendation.",
+      "tr": "Bir öneride bulunmadan önce sonuçları değerlendirmeliyiz.",
+      "ru": "Нам нужно оценить результаты, прежде чем давать рекомендацию.",
+      "method": "authored_context"
+    },
+    "248:2": {
+      "source_word_sha256": "ef0fad8709f57113f59a7d74c589fc82223fd770dbe39028c2415469bf5191e5",
+      "word": "the majority of",
+      "en": "The majority of respondents preferred the earlier opening time.",
+      "tr": "Anket katılımcılarının çoğu daha erken açılış saatini tercih etti.",
+      "ru": "Большинство опрошенных предпочло более раннее время открытия.",
+      "method": "authored_context"
+    },
+    "248:3": {
+      "source_word_sha256": "d998262a26d6842c034084d7d97de940139ce85c6a1fccee80fce258387c6441",
+      "word": "overtime",
+      "en": "She worked overtime to finish the report.",
+      "tr": "Raporu bitirmek için fazla mesai yaptı.",
+      "ru": "Она работала сверхурочно, чтобы закончить отчёт.",
+      "method": "authored_context"
+    },
+    "249:0": {
+      "source_word_sha256": "4527031e5b27fee382a53acd9445bce9f0abf220e166ff316b388051e8a1573f",
+      "word": "juggling",
+      "en": "Juggling several responsibilities can be exhausting.",
+      "tr": "Aynı anda birkaç sorumluluğu idare etmek yorucu olabilir.",
+      "ru": "Совмещать несколько обязанностей может быть утомительно.",
+      "method": "authored_context"
+    },
+    "249:1": {
+      "source_word_sha256": "b5e87af18a61218cbe386e37362bc888d309984b0fc1546e0b3edf1afbf1c8f4",
+      "word": "task-switching",
+      "en": "Frequent task-switching can reduce concentration.",
+      "tr": "Görevler arasında sık geçiş yapmak dikkati azaltabilir.",
+      "ru": "Частое переключение между задачами может снижать концентрацию.",
+      "method": "authored_context"
+    },
+    "249:2": {
+      "source_word_sha256": "de790defb8525b43fb46bfcd1ae09e4d52210a0887fa80c94b1c46a67fb55775",
+      "word": "residue",
+      "en": "A sticky residue remained on the glass after we removed the label.",
+      "tr": "Etiketi çıkardıktan sonra camın üzerinde yapışkan bir kalıntı kaldı.",
+      "ru": "После удаления этикетки на стекле остался липкий след.",
+      "method": "authored_context"
+    },
+    "249:3": {
+      "source_word_sha256": "6d4c9cf5e022a07ea8013a4b07a30a88270c65dfd5223ccc3964d9a7b4525008",
+      "word": "trivial",
+      "en": "Do not let a trivial disagreement damage your friendship.",
+      "tr": "Önemsiz bir anlaşmazlığın arkadaşlığınıza zarar vermesine izin verme.",
+      "ru": "Не позволяй незначительному разногласию испортить вашу дружбу.",
+      "method": "authored_context"
+    },
+    "249:4": {
+      "source_word_sha256": "e3b1f58e9bd1e8b95067072e7b4f9590ef9d8265489e775c73b7f8d5102b79ad",
+      "word": "interference",
+      "en": "Radio interference made the message difficult to hear.",
+      "tr": "Radyo paraziti mesajı duymayı zorlaştırdı.",
+      "ru": "Радиопомехи мешали расслышать сообщение.",
+      "method": "authored_context"
+    },
+    "249:5": {
+      "source_word_sha256": "180d477f07c89c69ee0ee1f51898dce7cfc05f3db51bb5c4f54b0455f65fc63b",
+      "word": "overlooked",
+      "en": "We discovered an important detail that had been overlooked.",
+      "tr": "Gözden kaçırılmış önemli bir ayrıntı bulduk.",
+      "ru": "Мы обнаружили важную деталь, которую упустили из виду.",
+      "method": "authored_context"
+    },
+    "249:6": {
+      "source_word_sha256": "943ae60b331ded4aee350b572b7dcfc0bfcf1caa07622e5b6ca94318de73c822",
+      "word": "substance",
+      "en": "The speech had impressive language but little substance.",
+      "tr": "Konuşmanın dili etkileyiciydi ama içeriği pek dolu değildi.",
+      "ru": "Речь звучала впечатляюще, но в ней было мало содержания.",
+      "method": "authored_context"
+    }
+  }
+}

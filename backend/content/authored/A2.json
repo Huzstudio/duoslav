@@ -1,0 +1,2405 @@
+[
+  {
+    "slug": "travel-delay",
+    "title": [
+      "Geciken yolculukta çözüm bulma",
+      "Решение при задержке поездки"
+    ],
+    "outcome": [
+      "Bir gecikmeyi anlatıp yeni plan yapabilirim.",
+      "Могу объяснить задержку и изменить план."
+    ],
+    "rule": [
+      "Past simple bitmiş olayı, going to önceden kararlaştırılan planı anlatır. Çünkü ile gerekçe verirken because kullan. Will o anda alınan kararlarda doğaldır; her gelecek cümlesini aynı kalıba zorlama.",
+      "Past simple описывает завершённое событие, going to — уже принятый план. Because объясняет причину. Will естественно для решения в момент речи; не используйте одну форму для любого будущего."
+    ],
+    "form": "missed / am going to / I’ll …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "We missed the bus.",
+        "Otobüsü kaçırdık.",
+        "Мы опоздали на автобус."
+      ],
+      [
+        "We are going to take a train.",
+        "Trene bineceğiz.",
+        "Мы собираемся поехать поездом."
+      ],
+      [
+        "I'll call the hotel.",
+        "Oteli arayacağım.",
+        "Я позвоню в отель."
+      ]
+    ],
+    "reading": "Leila and Dan planned to arrive in Oxford at noon. Their bus broke down outside the city, so they missed their connection. The driver gave them a new ticket at no extra cost. They are going to take the two o'clock train instead. Leila decides to call the hotel now because they will arrive after lunch. They still have time for their evening booking.",
+    "dialogue": [
+      "Dan: We missed the connection. What can we do?",
+      "Leila: The driver gave us a train ticket.",
+      "Dan: Good. We are going to arrive late.",
+      "Leila: I’ll call the hotel now."
+    ],
+    "vocab": [
+      [
+        "connection",
+        "aktarma",
+        "пересадка",
+        "We missed our connection."
+      ],
+      [
+        "delay",
+        "gecikme",
+        "задержка",
+        "There is a delay."
+      ],
+      [
+        "instead",
+        "yerine",
+        "вместо этого",
+        "We will take a train instead."
+      ],
+      [
+        "booking",
+        "rezervasyon",
+        "бронь",
+        "Our evening booking is safe."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Yeni bilet için ne ödüyorlar?",
+          "Сколько стоит новый билет?"
+        ],
+        [
+          "Nothing extra"
+        ],
+        [
+          "No extra cost ek ücret yok demektir.",
+          "No extra cost означает без доплаты."
+        ],
+        [
+          "Nothing extra",
+          "Half the price",
+          "The full price"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Leila neden oteli arıyor?",
+          "Почему Лейла звонит в отель?"
+        ],
+        [
+          "To explain their late arrival"
+        ],
+        [
+          "Gerekçe geç varıştır, rezervasyon iptali değil.",
+          "Причина — поздний приезд, не отмена."
+        ],
+        [
+          "To explain their late arrival",
+          "To cancel dinner",
+          "To buy a bus ticket"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We ___ the bus yesterday. (miss)",
+          "Дополните: We ___ the bus yesterday. (miss)"
+        ],
+        [
+          "missed"
+        ],
+        [
+          "Yesterday bitmiş geçmişi gösterir.",
+          "Yesterday требует прошедшего времени."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We are going ___ take a train.",
+          "Дополните: We are going ___ take a train."
+        ],
+        [
+          "to"
+        ],
+        [
+          "Plan: be going to + fiil.",
+          "План: be going to + глагол."
+        ]
+      ]
+    ],
+    "mistake": [
+      "We are going take a train.",
+      "We are going to take a train.",
+      "Going to içinde to gerekir.",
+      "В going to нужно to."
+    ],
+    "writing": [
+      {
+        "tr": "Otele dört cümlelik gecikme mesajı yaz: ne oldu, yeni ulaşım, yeni saat ve özür.",
+        "ru": "Напишите отелю четыре предложения: проблема, новый транспорт, время и извинение.",
+        "model": "Our bus broke down. We are taking a train now. We will arrive at four. Sorry for the delay.",
+        "feedback_tr": "Nedeni ve yeni planı birbirinden ayır.",
+        "feedback_ru": "Отделите причину от нового плана."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Leila and Dan planned to arrive in Oxford at noon. Their bus broke down outside the city, so they missed their connection. The driver gave them a new ticket at no extra cost. They are going to take the two o'clock train instead. Leila decides to call the hotel now because they will arrive after lunch. They still have time for their evening booking.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "flat-search",
+    "title": [
+      "İki evi karşılaştırma",
+      "Сравнение двух квартир"
+    ],
+    "outcome": [
+      "Fiyat ve konuma göre iki seçeneği karşılaştırabilirim.",
+      "Могу сравнить варианты по цене и расположению."
+    ],
+    "rule": [
+      "Kısa sıfatlarda -er, çoğu uzun sıfatta more kullanılır. Karşılaştırılan ikinci unsur than ile gelir. Good→better ve bad→worse düzensizdir. Cheaper olumlu olabilir ama her koşulda better demek değildir.",
+      "Для коротких прилагательных обычно используется -er, для длинных more. Второй объект вводится than. Good→better и bad→worse неправильные. Cheaper не обязательно означает better."
+    ],
+    "form": "cheaper than / more convenient than / better",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "This flat is cheaper.",
+        "Bu ev daha ucuz.",
+        "Эта квартира дешевле."
+      ],
+      [
+        "The station is closer.",
+        "İstasyon daha yakın.",
+        "Вокзал ближе."
+      ],
+      [
+        "It is more convenient than the first flat.",
+        "İlk evden daha elverişli.",
+        "Она удобнее первой квартиры."
+      ]
+    ],
+    "reading": "Nina views two flats. The first costs 700 pounds a month and is near her office, but it has no balcony. The second costs 650 pounds and has a balcony, but the bus journey to work takes forty minutes. Nina cycles, and the second flat has safe bicycle storage. She chooses it because saving money and keeping her bicycle safe matter more to her than a short bus journey.",
+    "dialogue": [
+      "Agent: The first flat is closer to your office.",
+      "Nina: Is the second one cheaper?",
+      "Agent: Yes, and it has bicycle storage.",
+      "Nina: That is more useful for me."
+    ],
+    "vocab": [
+      [
+        "storage",
+        "depolama alanı",
+        "место для хранения",
+        "The flat has bicycle storage."
+      ],
+      [
+        "journey",
+        "yolculuk",
+        "поездка",
+        "The bus journey takes forty minutes."
+      ],
+      [
+        "convenient",
+        "elverişli",
+        "удобный",
+        "The location is convenient."
+      ],
+      [
+        "monthly",
+        "aylık",
+        "ежемесячный",
+        "What is the monthly rent?"
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Nina için ikinci evin avantajı nedir?",
+          "Какое преимущество у второй квартиры для Нины?"
+        ],
+        [
+          "Lower rent and safe bicycle storage"
+        ],
+        [
+          "Kararı onun öncelikleri belirliyor.",
+          "Решение зависит от её приоритетов."
+        ],
+        [
+          "Lower rent and safe bicycle storage",
+          "A shorter bus journey",
+          "A bigger office"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hangisi ofise daha yakın?",
+          "Какая квартира ближе к офису?"
+        ],
+        [
+          "The first flat"
+        ],
+        [
+          "İlk evin konumu metinde açık.",
+          "Расположение первой квартиры указано прямо."
+        ],
+        [
+          "The first flat",
+          "The second flat",
+          "Both are equally close"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: 650 pounds is ___ than 700 pounds. (cheap)",
+          "Дополните: 650 pounds is ___ than 700 pounds. (cheap)"
+        ],
+        [
+          "cheaper"
+        ],
+        [
+          "Cheap karşılaştırması cheaper.",
+          "Сравнительная форма cheap — cheaper."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: This location is more convenient ___ that one.",
+          "Дополните: This location is more convenient ___ that one."
+        ],
+        [
+          "than"
+        ],
+        [
+          "İkinci karşılaştırma unsuru than ile gelir.",
+          "Второй объект сравнения вводится than."
+        ]
+      ]
+    ],
+    "mistake": [
+      "more cheaper",
+      "cheaper",
+      "İki karşılaştırma ekini üst üste kullanma.",
+      "Не объединяйте more и -er."
+    ],
+    "writing": [
+      {
+        "tr": "İki kurgusal ev arasında seçim yap. Üç karşılaştırma ve kişisel bir gerekçe yaz.",
+        "ru": "Выберите одну из двух вымышленных квартир: три сравнения и личная причина.",
+        "model": "Flat A is cheaper than Flat B. It is smaller, but it is closer to work. I prefer it because I can walk.",
+        "feedback_tr": "Tek bir ölçütü genel üstünlük gibi sunma.",
+        "feedback_ru": "Не выдавайте один показатель за общее превосходство."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Nina views two flats. The first costs 700 pounds a month and is near her office, but it has no balcony. The second costs 650 pounds and has a balcony, but the bus journey to work takes forty minutes. Nina cycles, and the second flat has safe bicycle storage. She chooses it because saving money and keeping her bicycle safe matter more to her than a short bus journey.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "appointment-change",
+    "title": [
+      "Randevuyu yeniden planlama",
+      "Перенос встречи"
+    ],
+    "outcome": [
+      "Kibar bir istekte bulunup uygun zaman önerebilirim.",
+      "Могу вежливо попросить и предложить удобное время."
+    ],
+    "rule": [
+      "Could you …? ve Would it be possible to …? kibar istektir. Uygunluk için available, on Tuesday ve at three kullanılır. Could burada geçmiş yetenek değil, nezaket anlamı taşır.",
+      "Could you …? и Would it be possible to …? выражают вежливую просьбу. Для времени используются available, on Tuesday, at three. Could здесь не про прошлую способность."
+    ],
+    "form": "Could we move …? / Are you available …?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Could we move our appointment?",
+        "Randevumuzu değiştirebilir miyiz?",
+        "Можем перенести встречу?"
+      ],
+      [
+        "Are you available on Tuesday?",
+        "Salı uygun musunuz?",
+        "Вы свободны во вторник?"
+      ],
+      [
+        "Three o’clock works for me.",
+        "Saat üç bana uygun.",
+        "Три часа мне подходят."
+      ]
+    ],
+    "reading": "Ivan has an appointment at the community office on Monday morning. His manager asks him to work that morning, so he emails the office. He asks to move the appointment to Tuesday afternoon. The receptionist offers two thirty, but Ivan has a class until three. They agree on three thirty. Ivan writes the new time in his calendar and thanks the receptionist for helping.",
+    "dialogue": [
+      "Ivan: Could we move my appointment to Tuesday?",
+      "Receptionist: We have two thirty available.",
+      "Ivan: I have a class then. Is three thirty possible?",
+      "Receptionist: Yes. I’ll update the booking."
+    ],
+    "vocab": [
+      [
+        "appointment",
+        "randevu",
+        "запись на приём",
+        "I need to change my appointment."
+      ],
+      [
+        "available",
+        "müsait",
+        "свободный",
+        "Are you available at three?"
+      ],
+      [
+        "receptionist",
+        "resepsiyon görevlisi",
+        "администратор",
+        "The receptionist changes the time."
+      ],
+      [
+        "calendar",
+        "takvim",
+        "календарь",
+        "I put it in my calendar."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Neden pazartesi gelemiyor?",
+          "Почему он не может прийти в понедельник?"
+        ],
+        [
+          "He has to work."
+        ],
+        [
+          "Manager çalışma talep etmiş.",
+          "Руководитель попросил его работать."
+        ],
+        [
+          "He has to work.",
+          "The office is closed.",
+          "He has a class all day."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Yeni randevu kaçta?",
+          "Во сколько новая встреча?"
+        ],
+        [
+          "Tuesday at three thirty"
+        ],
+        [
+          "Son anlaşma önceki öneriden farklı.",
+          "Итог отличается от первого предложения."
+        ],
+        [
+          "Tuesday at three thirty",
+          "Tuesday at two thirty",
+          "Monday at three"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ we move the appointment, please?",
+          "Дополните: ___ we move the appointment, please?"
+        ],
+        [
+          "Could",
+          "Can"
+        ],
+        [
+          "Could daha kibar, can da mümkündür.",
+          "Could вежливее, can тоже возможно."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Are you available ___ Tuesday afternoon?",
+          "Дополните: Are you available ___ Tuesday afternoon?"
+        ],
+        [
+          "on"
+        ],
+        [
+          "Belirli günün bölümünde on.",
+          "Перед частью конкретного дня — on."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I am available in Tuesday.",
+      "I am available on Tuesday.",
+      "Gün adlarında on gerekir.",
+      "Перед днём недели нужно on."
+    ],
+    "writing": [
+      {
+        "tr": "Bir randevuyu değiştirmek için kısa e-posta yaz. Gerekçe, iki alternatif ve teşekkür ekle.",
+        "ru": "Напишите письмо о переносе встречи: причина, два варианта и благодарность.",
+        "model": "Could we move our appointment? I have to work on Monday. I am available on Tuesday or Thursday afternoon. Thank you for your help.",
+        "feedback_tr": "Talebin açık, tonu kibar olsun.",
+        "feedback_ru": "Просьба должна быть ясной и вежливой."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Ivan has an appointment at the community office on Monday morning. His manager asks him to work that morning, so he emails the office. He asks to move the appointment to Tuesday afternoon. The receptionist offers two thirty, but Ivan has a class until three. They agree on three thirty. Ivan writes the new time in his calendar and thanks the receptionist for helping.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "restaurant-problem",
+    "title": [
+      "Restoranda sorunu kibarca çözme",
+      "Вежливое решение проблемы в ресторане"
+    ],
+    "outcome": [
+      "Siparişteki bir sorunu açıklayıp değişiklik isteyebilirim.",
+      "Могу объяснить проблему с заказом и попросить замену."
+    ],
+    "rule": [
+      "Ordered geçmişteki siparişi, is/isn’t mevcut durumu anlatır. I asked for … ile gelen ürünün farkını belirt. Could I have … instead? çözüm ister. Alerji hakkında gerçek tavsiye değil, iletişim kalıbı çalışıyoruz.",
+      "Ordered описывает прошлый заказ, is/isn’t — текущее состояние. I asked for … показывает различие. Could I have … instead? предлагает замену. Здесь изучается язык, а не медицинские рекомендации."
+    ],
+    "form": "I ordered … / This isn’t … / Could I have … instead?",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I ordered vegetable soup.",
+        "Sebze çorbası sipariş ettim.",
+        "Я заказал(а) овощной суп."
+      ],
+      [
+        "This dish is cold.",
+        "Bu yemek soğuk.",
+        "Это блюдо холодное."
+      ],
+      [
+        "Could you check the order?",
+        "Siparişi kontrol eder misiniz?",
+        "Можете проверить заказ?"
+      ]
+    ],
+    "reading": "Rosa orders vegetable soup and bread. When the food arrives, she sees chicken in the bowl. She does not eat meat, so she asks the server to check the order. The server apologises and takes the bowl away. Ten minutes later, Rosa receives vegetable soup. The server offers a free drink, but Rosa asks only for water. She thanks the server for correcting the mistake.",
+    "dialogue": [
+      "Rosa: Excuse me, I ordered vegetable soup.",
+      "Server: I’m sorry. Is this the wrong dish?",
+      "Rosa: Yes, there is chicken in it.",
+      "Server: I’ll bring the correct soup."
+    ],
+    "vocab": [
+      [
+        "dish",
+        "yemek",
+        "блюдо",
+        "This is the wrong dish."
+      ],
+      [
+        "bowl",
+        "kâse",
+        "миска",
+        "The soup is in a bowl."
+      ],
+      [
+        "apologise",
+        "özür dilemek",
+        "извиняться",
+        "The server wants to apologise."
+      ],
+      [
+        "instead",
+        "yerine",
+        "вместо этого",
+        "Could I have water instead?"
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Rosa’nın sorunu nedir?",
+          "В чём проблема Розы?"
+        ],
+        [
+          "The soup contains meat."
+        ],
+        [
+          "Metinde çorbada tavuk görülüyor.",
+          "В супе есть курица."
+        ],
+        [
+          "The soup contains meat.",
+          "The bread is missing.",
+          "The drink costs too much."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Ücretsiz içecek yerine ne istiyor?",
+          "Что она просит вместо предложенного напитка?"
+        ],
+        [
+          "Water"
+        ],
+        [
+          "Son bölümde only water diyor.",
+          "В конце она просит only water."
+        ],
+        [
+          "Water",
+          "Juice",
+          "Coffee"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I ___ vegetable soup yesterday. (order)",
+          "Дополните: I ___ vegetable soup yesterday. (order)"
+        ],
+        [
+          "ordered"
+        ],
+        [
+          "Bitmiş sipariş geçmiş zamanda.",
+          "Завершённый заказ — прошедшее время."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Could you ___ the order? (check)",
+          "Дополните: Could you ___ the order? (check)"
+        ],
+        [
+          "check"
+        ],
+        [
+          "Could ardından yalın fiil.",
+          "После could исходная форма."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I am ordered soup yesterday.",
+      "I ordered soup yesterday.",
+      "Past simple için fazladan am ekleme.",
+      "Не добавляйте am к past simple."
+    ],
+    "writing": [
+      {
+        "tr": "Yanlış gelen bir ürün için üç cümlelik kibar şikâyet yaz: sipariş, sorun, çözüm.",
+        "ru": "Напишите вежливую жалобу в трёх предложениях: заказ, проблема, решение.",
+        "model": "I ordered a small tea. This is a large coffee. Could I have the tea instead, please?",
+        "feedback_tr": "Hakaret yerine gözlem ve somut istek kullan.",
+        "feedback_ru": "Используйте факт и конкретную просьбу, не оскорбление."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Rosa orders vegetable soup and bread. When the food arrives, she sees chicken in the bowl. She does not eat meat, so she asks the server to check the order. The server apologises and takes the bowl away. Ten minutes later, Rosa receives vegetable soup. The server offers a free drink, but Rosa asks only for water. She thanks the server for correcting the mistake.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "holiday-story",
+    "title": [
+      "Tatil hikâyesinde olay sırası",
+      "Последовательность событий в отпуске"
+    ],
+    "outcome": [
+      "Geçmiş olayları sıralayıp arka plan ekleyebilirim.",
+      "Могу упорядочить события и описать фон."
+    ],
+    "rule": [
+      "Past continuous o anda sürmekte olan arka planı, past simple onu kesen olayı anlatabilir. While arka planla, when kısa olayla sık görülür. Bağlaç tek başına zamanı belirlemez; anlamı kontrol et.",
+      "Past continuous может описывать продолжающийся фон, past simple — прервавшее его событие. While часто вводит фон, when — событие. Выбор времени зависит от смысла, не только союза."
+    ],
+    "form": "was/were + -ing / when + past simple",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "We were walking when it started to rain.",
+        "Yağmur başladığında yürüyorduk.",
+        "Мы гуляли, когда начался дождь."
+      ],
+      [
+        "I dropped my phone.",
+        "Telefonumu düşürdüm.",
+        "Я уронил(а) телефон."
+      ],
+      [
+        "A guide helped us.",
+        "Bir rehber bize yardım etti.",
+        "Нам помог гид."
+      ]
+    ],
+    "reading": "On their last morning in Porto, Emre and his sister were walking by the river when it started to rain. They went into a small museum to stay dry. While Emre was buying tickets, his sister found a notice about a free guided tour. They joined the tour and learned about the old bridges. Their unexpected visit became their favourite part of the holiday.",
+    "dialogue": [
+      "Sister: What were you doing when the rain started?",
+      "Emre: I was looking at the river.",
+      "Sister: The museum was a good surprise.",
+      "Emre: Yes, especially the tour about the bridges."
+    ],
+    "vocab": [
+      [
+        "guided tour",
+        "rehberli tur",
+        "экскурсия с гидом",
+        "We joined a guided tour."
+      ],
+      [
+        "unexpected",
+        "beklenmedik",
+        "неожиданный",
+        "It was an unexpected visit."
+      ],
+      [
+        "bridge",
+        "köprü",
+        "мост",
+        "The old bridge crosses the river."
+      ],
+      [
+        "notice",
+        "duyuru",
+        "объявление",
+        "There is a notice by the door."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Müzeye ilk giriş nedenleri neydi?",
+          "Зачем они сначала вошли в музей?"
+        ],
+        [
+          "To stay dry"
+        ],
+        [
+          "İlk amaç yağmurdan korunmaktı.",
+          "Первой причиной был дождь."
+        ],
+        [
+          "To stay dry",
+          "To meet a friend",
+          "To buy a phone"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Tur hakkında kim bilgi buldu?",
+          "Кто нашёл информацию об экскурсии?"
+        ],
+        [
+          "Emre’s sister"
+        ],
+        [
+          "Emre bilet alırken kız kardeşi duyuruyu buldu.",
+          "Сестра увидела объявление, пока Эмре покупал билеты."
+        ],
+        [
+          "Emre’s sister",
+          "The driver",
+          "Emre’s father"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We were ___ when the rain started. (walk)",
+          "Дополните: We were ___ when the rain started. (walk)"
+        ],
+        [
+          "walking"
+        ],
+        [
+          "Sürmekte olan eylem: were walking.",
+          "Продолжающееся действие: were walking."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: It ___ to rain suddenly. (start)",
+          "Дополните: It ___ to rain suddenly. (start)"
+        ],
+        [
+          "started"
+        ],
+        [
+          "Başlama anı tamamlanmış olaydır.",
+          "Начало дождя — отдельное событие."
+        ]
+      ]
+    ],
+    "mistake": [
+      "We was walking.",
+      "We were walking.",
+      "We ile were kullan.",
+      "С we используется were."
+    ],
+    "writing": [
+      {
+        "tr": "Kısa bir gezi hikâyesi yaz: arka plan, beklenmedik olay ve sonuç.",
+        "ru": "Напишите историю поездки: фон, неожиданное событие и результат.",
+        "model": "We were waiting for a bus when we saw a festival. We walked into the square. We spent the afternoon there.",
+        "feedback_tr": "Zaman çizgisini ve kişi uyumunu kontrol et.",
+        "feedback_ru": "Проверьте последовательность и согласование."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "On their last morning in Porto, Emre and his sister were walking by the river when it started to rain. They went into a small museum to stay dry. While Emre was buying tickets, his sister found a notice about a free guided tour. They joined the tour and learned about the old bridges. Their unexpected visit became their favourite part of the holiday.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "shopping-return",
+    "title": [
+      "Bir ürünü iade etme",
+      "Возврат покупки"
+    ],
+    "outcome": [
+      "Alışveriş sorununu ve iade nedenini açıklayabilirim.",
+      "Могу объяснить причину возврата."
+    ],
+    "rule": [
+      "Too + sıfat gereğinden fazlalık, not + sıfat + enough yetersizlik bildirir. Bought geçmiş buy biçimidir. İade politikaları ülkeye ve mağazaya göre değişir; bu dersteki kurallar yalnızca kurgusal dükkâna aittir.",
+      "Too + прилагательное выражает избыток, not + прилагательное + enough — недостаток. Bought — прошедшее buy. Правила возврата здесь относятся только к вымышленному магазину."
+    ],
+    "form": "too small / not large enough / I bought …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "These shoes are too small.",
+        "Bu ayakkabılar fazla küçük.",
+        "Эти туфли слишком малы."
+      ],
+      [
+        "They are not comfortable enough.",
+        "Yeterince rahat değiller.",
+        "Они недостаточно удобны."
+      ],
+      [
+        "I kept the receipt.",
+        "Fişi sakladım.",
+        "Я сохранил(а) чек."
+      ]
+    ],
+    "reading": "Marta bought a jacket online last week. It looks like the photo, but the sleeves are too short. She takes it to the shop with the receipt. The assistant offers a larger size, but it is too wide. Under this fictional shop's policy, she can choose a refund because the jacket is unused. She asks for the refund and decides to try clothes on before her next purchase.",
+    "dialogue": [
+      "Marta: I bought this jacket last week.",
+      "Assistant: What is the problem?",
+      "Marta: The sleeves are too short.",
+      "Assistant: Would you like an exchange or a refund?"
+    ],
+    "vocab": [
+      [
+        "receipt",
+        "fiş",
+        "чек",
+        "Please keep the receipt."
+      ],
+      [
+        "refund",
+        "para iadesi",
+        "возврат денег",
+        "She asks for a refund."
+      ],
+      [
+        "sleeve",
+        "kol",
+        "рукав",
+        "The sleeve is too short."
+      ],
+      [
+        "unused",
+        "kullanılmamış",
+        "неиспользованный",
+        "The jacket is unused."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk ceketteki sorun ne?",
+          "Какая проблема у первой куртки?"
+        ],
+        [
+          "The sleeves are too short."
+        ],
+        [
+          "Görünüş doğru ama kollar kısa.",
+          "Внешний вид верный, рукава короткие."
+        ],
+        [
+          "The sleeves are too short.",
+          "The colour is wrong.",
+          "There is no receipt."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Sonunda ne seçiyor?",
+          "Что она выбирает в итоге?"
+        ],
+        [
+          "A refund"
+        ],
+        [
+          "İkinci beden de uymuyor.",
+          "Больший размер тоже не подошёл."
+        ],
+        [
+          "A refund",
+          "A wider jacket",
+          "A different photo"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The sleeves are ___ short.",
+          "Дополните: The sleeves are ___ short."
+        ],
+        [
+          "too"
+        ],
+        [
+          "İstenenden fazla kısalık: too short.",
+          "Избыточная краткость: too short."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I ___ it last week. (buy)",
+          "Дополните: I ___ it last week. (buy)"
+        ],
+        [
+          "bought"
+        ],
+        [
+          "Buy düzensiz: bought.",
+          "Buy — неправильный: bought."
+        ]
+      ]
+    ],
+    "mistake": [
+      "enough comfortable",
+      "comfortable enough",
+      "Enough sıfattan sonra gelir.",
+      "Enough стоит после прилагательного."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir mağazaya iade mesajı yaz: ürün, satın alma zamanı, sorun ve istediğin çözüm.",
+        "ru": "Напишите магазину: товар, время покупки, проблема и желаемое решение.",
+        "model": "I bought these shoes on Friday. They are too small. I have the receipt. Could I exchange them for a larger size?",
+        "feedback_tr": "Talebi mağazanın bu kurgusal koşullarından ayırmadan anlat.",
+        "feedback_ru": "Сформулируйте просьбу в рамках вымышленной ситуации."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Marta bought a jacket online last week. It looks like the photo, but the sleeves are too short. She takes it to the shop with the receipt. The assistant offers a larger size, but it is too wide. Under this fictional shop's policy, she can choose a refund because the jacket is unused. She asks for the refund and decides to try clothes on before her next purchase.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "healthy-habits",
+    "title": [
+      "Alışkanlık önerileri",
+      "Советы о привычках"
+    ],
+    "outcome": [
+      "Gündelik bir alışkanlık için öneri verebilirim.",
+      "Могу предложить полезную повседневную привычку."
+    ],
+    "rule": [
+      "Should/shouldn’t öneri verir, have to dış zorunluluk anlatabilir. Should tıbbi tanı veya kesin sonuç iddiası değildir. Dil çalışmasında basit günlük düzen örnekleriyle sınırlı kalıyoruz.",
+      "Should/shouldn’t выражают совет, have to может обозначать внешнюю необходимость. Should не является диагнозом или гарантией. Здесь обсуждаются лишь простые повседневные привычки."
+    ],
+    "form": "should + verb / have to + verb",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "You should take a short break.",
+        "Kısa bir mola vermelisin.",
+        "Стоит сделать небольшой перерыв."
+      ],
+      [
+        "I have to leave at six.",
+        "Altıda ayrılmam gerekiyor.",
+        "Мне нужно уйти в шесть."
+      ],
+      [
+        "You shouldn't skip every break.",
+        "Her molayı atlamamalısın.",
+        "Не стоит пропускать все перерывы."
+      ]
+    ],
+    "reading": "Pavel studies at a desk for long periods. His friend suggests setting a reminder for short breaks. Pavel cannot change his morning class, but he can stand up between lessons. He decides to keep a bottle of water nearby and stop studying at a regular time in the evening. These are practical changes to his routine, not treatment for a medical problem.",
+    "dialogue": [
+      "Friend: You look tired after studying.",
+      "Pavel: I forget to take breaks.",
+      "Friend: You could set a reminder.",
+      "Pavel: Good idea. I’ll try it tomorrow."
+    ],
+    "vocab": [
+      [
+        "reminder",
+        "hatırlatıcı",
+        "напоминание",
+        "Set a reminder for your break."
+      ],
+      [
+        "regular",
+        "düzenli",
+        "регулярный",
+        "Keep a regular study time."
+      ],
+      [
+        "nearby",
+        "yakında",
+        "поблизости",
+        "Keep your water nearby."
+      ],
+      [
+        "break",
+        "mola",
+        "перерыв",
+        "Take a short break between lessons."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Pavel neyi değiştiremiyor?",
+          "Что Павел не может изменить?"
+        ],
+        [
+          "His morning class"
+        ],
+        [
+          "Ders saati sabit, molalar değişebilir.",
+          "Время занятий фиксировано, перерывы можно менять."
+        ],
+        [
+          "His morning class",
+          "His reminder sound",
+          "The water bottle"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Arkadaşının somut önerisi ne?",
+          "Каков конкретный совет друга?"
+        ],
+        [
+          "Set a reminder"
+        ],
+        [
+          "Hatırlatıcı mola almayı kolaylaştırabilir.",
+          "Напоминание помогает не забывать перерывы."
+        ],
+        [
+          "Set a reminder",
+          "Stop all studying",
+          "Buy a new desk"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: You should ___ a short break. (take)",
+          "Дополните: You should ___ a short break. (take)"
+        ],
+        [
+          "take"
+        ],
+        [
+          "Should ardından yalın fiil.",
+          "После should — исходная форма."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I have ___ leave at six.",
+          "Дополните: I have ___ leave at six."
+        ],
+        [
+          "to"
+        ],
+        [
+          "Have to kalıbı to içerir.",
+          "В have to требуется to."
+        ]
+      ]
+    ],
+    "mistake": [
+      "You should to rest.",
+      "You should rest.",
+      "Modal should sonrasında to yoktur.",
+      "После модального should нет to."
+    ],
+    "writing": [
+      {
+        "tr": "Ders çalışmayı düzenlemek için iki öneri ve bir zorunluluk yaz. Tıbbi iddiada bulunma.",
+        "ru": "Напишите два совета об учёбе и одно обязательство, без медицинских утверждений.",
+        "model": "You should plan short sessions. You should take breaks. I have to attend my morning class.",
+        "feedback_tr": "Öneri ve zorunluluğu doğru yapıyla ayır.",
+        "feedback_ru": "Различайте совет и обязанность."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Pavel studies at a desk for long periods. His friend suggests setting a reminder for short breaks. Pavel cannot change his morning class, but he can stand up between lessons. He decides to keep a bottle of water nearby and stop studying at a regular time in the evening. These are practical changes to his routine, not treatment for a medical problem.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "first-experiences",
+    "title": [
+      "Deneyim ve tarih ayırma",
+      "Опыт и конкретная дата"
+    ],
+    "outcome": [
+      "Bir deneyimi sorup ne zaman olduğunu açıklayabilirim.",
+      "Могу спросить об опыте и уточнить время."
+    ],
+    "rule": [
+      "Have/has + past participle tarih vermeden yaşam deneyimini anlatabilir. Belirli bitmiş zaman söylendiğinde past simple kullan: last year, in 2022. Ever soru, never olumsuz deneyim için kullanılır.",
+      "Have/has + причастие может описывать опыт без даты. С конкретным завершённым временем используется past simple: last year, in 2022. Ever — в вопросах об опыте, never — об отсутствии опыта."
+    ],
+    "form": "Have you ever …? / Yes, I went … last year.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Have you ever visited Lisbon?",
+        "Hiç Lizbon’a gittin mi?",
+        "Ты когда-нибудь был(а) в Лиссабоне?"
+      ],
+      [
+        "I went there last year.",
+        "Geçen yıl gittim.",
+        "Я ездил(а) туда в прошлом году."
+      ],
+      [
+        "I have never flown alone.",
+        "Hiç yalnız uçmadım.",
+        "Я никогда не летал(а) один/одна."
+      ]
+    ],
+    "reading": "Nadia has visited three countries, but she has never travelled alone. Last summer she went to Greece with her cousins. They stayed in a small town and took a boat to a nearby island. Her friend has travelled alone several times and says planning the first night helps. Nadia is interested, but she has not booked anything yet.",
+    "dialogue": [
+      "Friend: Have you ever travelled alone?",
+      "Nadia: No, but I have visited three countries.",
+      "Friend: When did you go to Greece?",
+      "Nadia: Last summer, with my cousins."
+    ],
+    "vocab": [
+      [
+        "alone",
+        "yalnız",
+        "один/одна",
+        "She has never travelled alone."
+      ],
+      [
+        "island",
+        "ada",
+        "остров",
+        "We took a boat to an island."
+      ],
+      [
+        "yet",
+        "henüz",
+        "ещё",
+        "I have not booked anything yet."
+      ],
+      [
+        "several",
+        "birkaç",
+        "несколько",
+        "He has travelled alone several times."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Nadia hangi deneyimi henüz yaşamamış?",
+          "Какого опыта у Надии ещё не было?"
+        ],
+        [
+          "Travelling alone"
+        ],
+        [
+          "Ülke ziyareti ile yalnız seyahat farklı.",
+          "Поездка в страну и одиночная поездка различаются."
+        ],
+        [
+          "Travelling alone",
+          "Visiting Greece",
+          "Taking a boat"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Yunanistan’a ne zaman gitti?",
+          "Когда она ездила в Грецию?"
+        ],
+        [
+          "Last summer"
+        ],
+        [
+          "Belirli tarih past simple ile veriliyor.",
+          "Конкретное прошлое передано past simple."
+        ],
+        [
+          "Last summer",
+          "Yesterday",
+          "Next month"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Have you ever ___ Greece? (visit)",
+          "Дополните: Have you ever ___ Greece? (visit)"
+        ],
+        [
+          "visited"
+        ],
+        [
+          "Have + past participle gerekir.",
+          "Нужно have + причастие."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I ___ there last summer. (go)",
+          "Дополните: I ___ there last summer. (go)"
+        ],
+        [
+          "went"
+        ],
+        [
+          "Last summer bitmiş zamanı belirtir.",
+          "Last summer обозначает завершённый период."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I have visited Greece last summer.",
+      "I visited Greece last summer.",
+      "Bitmiş belirli zamanla past simple kullan.",
+      "С конкретным завершённым временем используйте past simple."
+    ],
+    "writing": [
+      {
+        "tr": "Bir deneyim sorusu ve buna iki cümlelik cevap yaz. Cevapta bitmiş bir tarih ver.",
+        "ru": "Напишите вопрос об опыте и ответ из двух предложений с конкретной датой.",
+        "model": "Have you ever taken a boat? Yes, I have. I took one last summer.",
+        "feedback_tr": "Deneyim ile tarihi farklı zamanlarla anlat.",
+        "feedback_ru": "Разделите опыт и дату разными временами."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Nadia has visited three countries, but she has never travelled alone. Last summer she went to Greece with her cousins. They stayed in a small town and took a boat to a nearby island. Her friend has travelled alone several times and says planning the first night helps. Nadia is interested, but she has not booked anything yet.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "future-arrangements",
+    "title": [
+      "Arkadaşlarla planı netleştirme",
+      "Уточнение планов с друзьями"
+    ],
+    "outcome": [
+      "Düzenlenmiş bir buluşmayı ve niyetimi ayırabilirim.",
+      "Могу отличить договорённость от намерения."
+    ],
+    "rule": [
+      "Present continuous gelecek zaman ifadesiyle düzenlenmiş plan anlatabilir. Going to niyeti vurgular. Karar ve düzenleme arasında tek bir mekanik çizgi yoktur; rezervasyon veya karşılıklı anlaşma bağlamı yardımcıdır.",
+      "Present continuous с будущим временем может описывать договорённость. Going to подчёркивает намерение. Различие не механическое: бронь или согласование помогают понять контекст."
+    ],
+    "form": "We are meeting tomorrow. / I am going to practise.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "We are meeting at six tomorrow.",
+        "Yarın altıda buluşuyoruz.",
+        "Мы встречаемся завтра в шесть."
+      ],
+      [
+        "I am going to practise tonight.",
+        "Bu akşam çalışmayı planlıyorum.",
+        "Я собираюсь заниматься вечером."
+      ],
+      [
+        "The train leaves at five.",
+        "Tren beşte kalkıyor.",
+        "Поезд отправляется в пять."
+      ]
+    ],
+    "reading": "Three friends are organising a weekend walk. They have booked train tickets for Saturday morning and are meeting outside the station at eight. Mei is going to buy snacks on Friday. Arun already has a map, so he is bringing it. They have not chosen a lunch stop because the weather may change. They will decide when they see the conditions.",
+    "dialogue": [
+      "Mei: Are we meeting at eight?",
+      "Arun: Yes. The tickets are booked.",
+      "Mei: I’m going to buy snacks tomorrow.",
+      "Arun: Great. I’m bringing the map."
+    ],
+    "vocab": [
+      [
+        "arrangement",
+        "düzenlenmiş plan",
+        "договорённость",
+        "Our arrangement is to meet at eight."
+      ],
+      [
+        "snack",
+        "atıştırmalık",
+        "перекус",
+        "I will buy a snack."
+      ],
+      [
+        "condition",
+        "koşul",
+        "условие",
+        "Check the weather condition before walking."
+      ],
+      [
+        "organise",
+        "düzenlemek",
+        "организовывать",
+        "We need to organise the trip."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Hangi ayrıntı kesinleşmiş?",
+          "Какая деталь уже согласована?"
+        ],
+        [
+          "The train tickets"
+        ],
+        [
+          "Bilet alınmış, öğle molası seçilmemiş.",
+          "Билеты куплены, место обеда ещё не выбрано."
+        ],
+        [
+          "The train tickets",
+          "The lunch stop",
+          "The weather"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Haritayı kim getiriyor?",
+          "Кто приносит карту?"
+        ],
+        [
+          "Arun"
+        ],
+        [
+          "Arun already has a map.",
+          "У Аруна уже есть карта."
+        ],
+        [
+          "Arun",
+          "Mei",
+          "The driver"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We are ___ outside the station tomorrow. (meet)",
+          "Дополните: We are ___ outside the station tomorrow. (meet)"
+        ],
+        [
+          "meeting"
+        ],
+        [
+          "Düzenlenmiş plan için continuous kullanılabilir.",
+          "Для договорённости возможен continuous."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I am going to ___ snacks. (buy)",
+          "Дополните: I am going to ___ snacks. (buy)"
+        ],
+        [
+          "buy"
+        ],
+        [
+          "Going to ardından yalın fiil.",
+          "После going to — исходная форма."
+        ]
+      ]
+    ],
+    "mistake": [
+      "We meeting tomorrow.",
+      "We are meeting tomorrow.",
+      "Continuous için be gerekir.",
+      "Для continuous нужен be."
+    ],
+    "writing": [
+      {
+        "tr": "Bir hafta sonu planını arkadaşına yaz. Bir kesinleşmiş ayrıntı ve bir henüz verilmemiş karar belirt.",
+        "ru": "Опишите другу план выходных: одна договорённость и одно ещё не принятое решение.",
+        "model": "We are meeting at the station at nine. I have booked the tickets. We have not chosen a cafe yet. We can decide on Saturday.",
+        "feedback_tr": "Kesin ve belirsiz ayrıntıları karıştırma.",
+        "feedback_ru": "Не смешивайте согласованные и неопределённые детали."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Three friends are organising a weekend walk. They have booked train tickets for Saturday morning and are meeting outside the station at eight. Mei is going to buy snacks on Friday. Arun already has a map, so he is bringing it. They have not chosen a lunch stop because the weather may change. They will decide when they see the conditions.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "simple-instructions",
+    "title": [
+      "Bir işin adımlarını açıklama",
+      "Объяснение последовательности действий"
+    ],
+    "outcome": [
+      "Bir işlemi sırayla ve güvenli sınırlar içinde anlatabilirim.",
+      "Могу последовательно объяснить простую процедуру."
+    ],
+    "rule": [
+      "Emir cümlesinde özne çoğu zaman yazılmaz: Open the page. Olumsuz emir don’t + fiildir. First, next, then, finally işlem sırasını düzenler. Kritik uyarıyı doğru adımın önüne koy.",
+      "В повелительном предложении подлежащее обычно опущено: Open the page. Отрицание: don’t + глагол. First, next, then, finally задают порядок. Важное предупреждение ставьте перед соответствующим шагом."
+    ],
+    "form": "First … / Next … / Don’t … / Finally …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "First, open the form.",
+        "Önce formu aç.",
+        "Сначала откройте форму."
+      ],
+      [
+        "Do not share your password.",
+        "Şifreni paylaşma.",
+        "Не сообщайте пароль."
+      ],
+      [
+        "Finally, check the details.",
+        "Son olarak ayrıntıları kontrol et.",
+        "В конце проверьте данные."
+      ]
+    ],
+    "reading": "A community centre asks visitors to reserve a study room online. First, choose the date and room size. Next, enter a name and an email address. Do not enter a password used on another service. Before sending the form, check the date carefully. A confirmation message arrives by email. If it does not arrive, contact the centre rather than making several identical bookings.",
+    "dialogue": [
+      "Visitor: How do I reserve a room?",
+      "Staff: First, choose a date online.",
+      "Visitor: What happens after I send the form?",
+      "Staff: You receive a confirmation email."
+    ],
+    "vocab": [
+      [
+        "reserve",
+        "ayırtmak",
+        "бронировать",
+        "You can reserve a study room."
+      ],
+      [
+        "confirmation",
+        "onay",
+        "подтверждение",
+        "Wait for a confirmation email."
+      ],
+      [
+        "details",
+        "ayrıntılar",
+        "данные",
+        "Please check the details."
+      ],
+      [
+        "identical",
+        "aynı",
+        "одинаковый",
+        "Do not make identical bookings."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Formu göndermeden önce ne kontrol edilmeli?",
+          "Что проверяют перед отправкой формы?"
+        ],
+        [
+          "The date"
+        ],
+        [
+          "Before sending ile kontrol sırası belirtilmiş.",
+          "Before sending задаёт момент проверки."
+        ],
+        [
+          "The date",
+          "The weather",
+          "The train ticket"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "E-posta gelmezse önerilen adım ne?",
+          "Что сделать, если письма нет?"
+        ],
+        [
+          "Contact the centre"
+        ],
+        [
+          "Son cümle yinelenen rezervasyon yerine iletişimi önerir.",
+          "В конце предлагается связаться, а не повторять бронь."
+        ],
+        [
+          "Contact the centre",
+          "Book repeatedly",
+          "Share a password"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Olumsuz emir: ___ share your password.",
+          "Отрицательный приказ: ___ share your password."
+        ],
+        [
+          "Don't",
+          "Do not"
+        ],
+        [
+          "Don’t/do not + yalın fiil.",
+          "Don’t/do not + исходная форма."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Son adım bağlacı: ___, check the details.",
+          "Связка последнего шага: ___, check the details."
+        ],
+        [
+          "Finally"
+        ],
+        [
+          "Finally işlemin sonunu belirtir.",
+          "Finally отмечает последний шаг."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Don’t to share.",
+      "Don’t share.",
+      "Emir olumsuzunda to yoktur.",
+      "В отрицательном приказе нет to."
+    ],
+    "writing": [
+      {
+        "tr": "Bir kütüphane kitabını ödünç almak için dört adım yaz; bir olumsuz uyarı ekle.",
+        "ru": "Опишите четыре шага получения книги в библиотеке и добавьте одно предупреждение.",
+        "model": "First, find the book. Next, take it to the desk. Show your card. Finally, check the return date. Do not lose the book.",
+        "feedback_tr": "Sıra ve son tarih anlaşılır mı?",
+        "feedback_ru": "Понятны ли порядок и срок возврата?"
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A community centre asks visitors to reserve a study room online. First, choose the date and room size. Next, enter a name and an email address. Do not enter a password used on another service. Before sending the form, check the date carefully. A confirmation message arrives by email. If it does not arrive, contact the centre rather than making several identical bookings.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "social-message",
+    "title": [
+      "Mesajda özür ve gerekçe",
+      "Извинение и причина в сообщении"
+    ],
+    "outcome": [
+      "Kısa bir özür mesajı yazıp yeni öneri sunabilirim.",
+      "Могу написать короткое извинение и предложить альтернативу."
+    ],
+    "rule": [
+      "Because neden, so sonuç belirtir. Aynı ilişkiyi because … so … şeklinde iki kez bağlama. Sorry I can’t … ardından kısa ve gerekli bir gerekçe yeterli olabilir. Samimiyet düzeyini alıcıya göre ayarla.",
+      "Because вводит причину, so — следствие. Не соединяйте одну связь одновременно because … so …. После Sorry I can’t … достаточно краткой причины. Тон зависит от адресата."
+    ],
+    "form": "I can’t … because … / …, so …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I cannot come because I am working.",
+        "Çalıştığım için gelemiyorum.",
+        "Не могу прийти, потому что работаю."
+      ],
+      [
+        "I am working, so I cannot come.",
+        "Çalışıyorum, bu yüzden gelemiyorum.",
+        "Я работаю, поэтому не могу прийти."
+      ],
+      [
+        "Could we meet on Sunday instead?",
+        "Onun yerine pazar buluşabilir miyiz?",
+        "Можем вместо этого встретиться в воскресенье?"
+      ]
+    ],
+    "reading": "Luis promised to help Ana move on Saturday. On Thursday, his manager changes his work schedule. Luis sends Ana a message immediately rather than waiting until Saturday. He explains the problem and offers to help on Friday evening or Sunday morning. Ana has already hired a van for Saturday, so Friday is more useful. They agree to pack the boxes together before the van arrives.",
+    "dialogue": [
+      "Luis: Sorry, I can’t help on Saturday because I’m working.",
+      "Ana: Thanks for telling me early.",
+      "Luis: Could I help pack on Friday?",
+      "Ana: Yes, that would be really useful."
+    ],
+    "vocab": [
+      [
+        "schedule",
+        "çalışma programı",
+        "график",
+        "My work schedule has changed."
+      ],
+      [
+        "immediately",
+        "hemen",
+        "сразу",
+        "He sends a message immediately."
+      ],
+      [
+        "pack",
+        "paketlemek",
+        "упаковывать",
+        "We can pack the boxes on Friday."
+      ],
+      [
+        "van",
+        "kamyonet",
+        "фургон",
+        "The van arrives on Saturday."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Cuma neden daha yararlı?",
+          "Почему пятница удобнее?"
+        ],
+        [
+          "They can pack before the van arrives."
+        ],
+        [
+          "Hazırlık ile taşıma gününü ayır.",
+          "Различайте день упаковки и день переезда."
+        ],
+        [
+          "They can pack before the van arrives.",
+          "The van arrives on Friday.",
+          "Ana works on Sunday."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Luis ne zaman haber veriyor?",
+          "Когда Луис сообщает об изменении?"
+        ],
+        [
+          "As soon as his schedule changes"
+        ],
+        [
+          "Immediately gecikmeden haber verdiğini gösterir.",
+          "Immediately означает без задержки."
+        ],
+        [
+          "As soon as his schedule changes",
+          "On Saturday evening",
+          "After the move"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I am working, ___ I cannot come.",
+          "Дополните: I am working, ___ I cannot come."
+        ],
+        [
+          "so"
+        ],
+        [
+          "İkinci bölüm sonuçtur.",
+          "Вторая часть — следствие."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I cannot come ___ I am working.",
+          "Дополните: I cannot come ___ I am working."
+        ],
+        [
+          "because"
+        ],
+        [
+          "İkinci bölüm gerekçedir.",
+          "Вторая часть — причина."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Because I am working, so I cannot come.",
+      "Because I am working, I cannot come.",
+      "Bu neden-sonuçta iki bağlacı birlikte kullanma.",
+      "В этой связи не нужны оба союза."
+    ],
+    "writing": [
+      {
+        "tr": "Bir arkadaşına söz verdiğin planı değiştiren mesaj yaz. Özür, kısa neden ve alternatif sun.",
+        "ru": "Напишите другу об изменении обещанного плана: извинение, причина и альтернатива.",
+        "model": "Sorry, I cannot join you on Saturday because I have to work. Could we meet on Sunday instead? I am free in the morning.",
+        "feedback_tr": "Gerekçenin yanında uygulanabilir alternatif var mı?",
+        "feedback_ru": "Есть ли выполнимая альтернатива помимо причины?"
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Luis promised to help Ana move on Saturday. On Thursday, his manager changes his work schedule. Luis sends Ana a message immediately rather than waiting until Saturday. He explains the problem and offers to help on Friday evening or Sunday morning. Ana has already hired a van for Saturday, so Friday is more useful. They agree to pack the boxes together before the van arrives.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "new-job-duties",
+    "title": [
+      "Yeni işte görev ve kurallar",
+      "Обязанности на новой работе"
+    ],
+    "outcome": [
+      "Görevleri, zorunlulukları ve yasakları ayırabilirim.",
+      "Могу различать обязанности, отсутствие необходимости и запрет."
+    ],
+    "rule": [
+      "Have to zorunluluk, don’t have to gerek olmaması, mustn’t yasak bildirir. Don’t have to ile mustn’t aynı değildir. Kuralları açıklarken kimin ne yapması gerektiğini açık belirt.",
+      "Have to — необходимость, don’t have to — отсутствие необходимости, mustn’t — запрет. Don’t have to и mustn’t не равны. Уточняйте, кто и что должен делать."
+    ],
+    "form": "have to / don’t have to / mustn’t",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "You have to wear a name badge.",
+        "Yaka kartı takmalısın.",
+        "Нужно носить бейдж."
+      ],
+      [
+        "You don't have to bring lunch.",
+        "Öğle yemeği getirmen gerekmiyor.",
+        "Необязательно приносить обед."
+      ],
+      [
+        "You mustn't share customer details.",
+        "Müşteri bilgilerini paylaşmamalısın.",
+        "Нельзя раскрывать данные клиентов."
+      ]
+    ],
+    "reading": "On her first day at a fictional bookshop, Elin reads the staff guide. Everyone has to wear a name badge. Staff do not have to wear a uniform, but their clothes should be suitable for work. The shop provides lunch on training days, so new staff do not have to bring food. Customer contact details must stay private. Elin asks her supervisor when she is unsure rather than guessing a rule.",
+    "dialogue": [
+      "Supervisor: You have to wear this badge.",
+      "Elin: Do I have to wear a uniform too?",
+      "Supervisor: No, you don’t.",
+      "Elin: And customer details must stay private, right?"
+    ],
+    "vocab": [
+      [
+        "badge",
+        "yaka kartı",
+        "бейдж",
+        "Wear your name badge."
+      ],
+      [
+        "uniform",
+        "üniforma",
+        "форма",
+        "We do not wear a uniform."
+      ],
+      [
+        "supervisor",
+        "sorumlu yönetici",
+        "руководитель",
+        "Ask your supervisor."
+      ],
+      [
+        "private",
+        "özel",
+        "конфиденциальный",
+        "Customer details are private."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Üniforma zorunlu mu?",
+          "Обязательна ли форма?"
+        ],
+        [
+          "No, it is not required."
+        ],
+        [
+          "Gerek olmaması yasak olması değildir.",
+          "Отсутствие необходимости не означает запрет."
+        ],
+        [
+          "No, it is not required.",
+          "Yes, always.",
+          "It is forbidden."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Elin emin olmadığında ne yapıyor?",
+          "Что Элин делает, если не уверена?"
+        ],
+        [
+          "She asks her supervisor."
+        ],
+        [
+          "Son cümle güvenilir açıklama istemeyi gösterir.",
+          "В конце она обращается за уточнением."
+        ],
+        [
+          "She asks her supervisor.",
+          "She invents a rule.",
+          "She shares customer details."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: You do not have ___ bring lunch.",
+          "Дополните: You do not have ___ bring lunch."
+        ],
+        [
+          "to"
+        ],
+        [
+          "Have to yapısı olumsuzda da to içerir.",
+          "В отрицании have to сохраняет to."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: You ___ share customer details. (yasak)",
+          "Дополните: You ___ share customer details. (запрет)"
+        ],
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "Yasak mustn’t; don’t have to değil.",
+          "Запрет — mustn’t, не don’t have to."
+        ]
+      ]
+    ],
+    "mistake": [
+      "You don’t have to share passwords. (yasak demek için)",
+      "You mustn’t share passwords.",
+      "Yasak ile gereksizlik farklıdır.",
+      "Запрет отличается от отсутствия необходимости."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal iş yerine üç kural yaz: bir zorunluluk, bir gerek olmayan şey ve bir yasak.",
+        "ru": "Напишите три правила: необходимость, необязательное действие и запрет.",
+        "model": "You have to wear a badge. You do not have to wear a uniform. You must not share private details.",
+        "feedback_tr": "Üç modal anlamı açıkça ayrılmalı.",
+        "feedback_ru": "Все три значения должны различаться."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "On her first day at a fictional bookshop, Elin reads the staff guide. Everyone has to wear a name badge. Staff do not have to wear a uniform, but their clothes should be suitable for work. The shop provides lunch on training days, so new staff do not have to bring food. Customer contact details must stay private. Elin asks her supervisor when she is unsure rather than guessing a rule.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "city-changes",
+    "title": [
+      "Eski ve yeni mahalleyi karşılaştırma",
+      "Район раньше и сейчас"
+    ],
+    "outcome": [
+      "Eskiden olan ama şimdi olmayan alışkanlıkları anlatabilirim.",
+      "Могу описать прошлые привычки, которые изменились."
+    ],
+    "rule": [
+      "Used to + yalın fiil geçmiş alışkanlık veya durum için kullanılır; şimdi farklı olduğu ima edilir. Did sorusunda use to yazılır. Be used to + isim/-ing alışkın olma anlamındadır ve ayrı yapıdır.",
+      "Used to + исходная форма описывает прежнюю привычку или состояние, обычно изменившиеся. После did пишется use to. Be used to + существительное/-ing означает привыкнуть и отличается по структуре."
+    ],
+    "form": "used to + verb / didn’t use to + verb",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "There used to be a cinema here.",
+        "Eskiden burada sinema vardı.",
+        "Раньше здесь был кинотеатр."
+      ],
+      [
+        "We used to walk to school.",
+        "Eskiden okula yürürdük.",
+        "Раньше мы ходили в школу пешком."
+      ],
+      [
+        "The street is quieter now.",
+        "Sokak şimdi daha sakin.",
+        "Теперь улица тише."
+      ]
+    ],
+    "reading": "When Tessa was a child, her street used to have a small cinema and two busy shops. The cinema closed five years ago, and the building is now a library. She used to buy sweets after school. Today she visits the library with her daughter. There are fewer cars because the council changed the road. Tessa misses the cinema, but she likes the quieter street.",
+    "dialogue": [
+      "Daughter: Was this always a library?",
+      "Tessa: No, it used to be a cinema.",
+      "Daughter: Did you use to come here?",
+      "Tessa: Yes, nearly every Saturday."
+    ],
+    "vocab": [
+      [
+        "council",
+        "yerel belediye",
+        "муниципалитет",
+        "The council changed the road."
+      ],
+      [
+        "quieter",
+        "daha sakin",
+        "тише",
+        "The street is quieter now."
+      ],
+      [
+        "building",
+        "bina",
+        "здание",
+        "The old building is a library."
+      ],
+      [
+        "miss",
+        "özlemek",
+        "скучать по",
+        "I miss the old cinema."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Eski sinema şimdi ne?",
+          "Что теперь в бывшем кинотеатре?"
+        ],
+        [
+          "A library"
+        ],
+        [
+          "Aynı bina farklı işlev görüyor.",
+          "То же здание имеет новую функцию."
+        ],
+        [
+          "A library",
+          "A sweet shop",
+          "A car park"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Tessa şimdiki sokağın nesini seviyor?",
+          "Что Тессе нравится в нынешней улице?"
+        ],
+        [
+          "It is quieter."
+        ],
+        [
+          "Özlemek değişimin tümünü reddetmek değildir.",
+          "Ностальгия не означает отказ от всех перемен."
+        ],
+        [
+          "It is quieter.",
+          "It has more cars.",
+          "It has two cinemas."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: There used ___ be a cinema.",
+          "Дополните: There used ___ be a cinema."
+        ],
+        [
+          "to"
+        ],
+        [
+          "Used to yapısı to içerir.",
+          "В used to нужно to."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Did you ___ to live here?",
+          "Дополните: Did you ___ to live here?"
+        ],
+        [
+          "use"
+        ],
+        [
+          "Did ardından use yalındır.",
+          "После did — use без -d."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Did you used to live here?",
+      "Did you use to live here?",
+      "Geçmişlik did üzerinde.",
+      "Прошедшее уже выражено did."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir mahallenin eski ve yeni hâlini karşılaştır: iki geçmiş özellik, bir güncel değişim ve görüşün.",
+        "ru": "Сравните район раньше и сейчас: две прошлые особенности, одна перемена и мнение.",
+        "model": "There used to be a factory here. We used to hear trucks all night. Now there is a park. I prefer the quieter area.",
+        "feedback_tr": "Eski alışkanlık ile şu anki durumu ayır.",
+        "feedback_ru": "Разделите прошлую привычку и нынешнее состояние."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "When Tessa was a child, her street used to have a small cinema and two busy shops. The cinema closed five years ago, and the building is now a library. She used to buy sweets after school. Today she visits the library with her daughter. There are fewer cars because the council changed the road. Tessa misses the cinema, but she likes the quieter street.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "conditional-picnic",
+    "title": [
+      "Koşula göre alternatif plan",
+      "План в зависимости от условия"
+    ],
+    "outcome": [
+      "Gerçekçi bir olasılığa göre plan önerebilirim.",
+      "Могу предложить план для реального возможного условия."
+    ],
+    "rule": [
+      "First conditional genellikle if + present simple, will + yalın fiildir. If bölümünde geleceği anlatmak için otomatik olarak will koyma. Koşul gerçekleşmezse alternatif planı ayrıca belirt.",
+      "First conditional обычно строится if + present simple, will + исходная форма. Не ставьте will автоматически в части с if. Отдельно объясняйте запасной вариант."
+    ],
+    "form": "If it rains, we will stay inside.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "If it rains, we will meet indoors.",
+        "Yağmur yağarsa içeride buluşacağız.",
+        "Если пойдёт дождь, встретимся внутри."
+      ],
+      [
+        "We will take a bus if we are late.",
+        "Geç kalırsak otobüse bineceğiz.",
+        "Если опоздаем, поедем на автобусе."
+      ],
+      [
+        "Unless it rains, we can walk.",
+        "Yağmur yağmazsa yürüyebiliriz.",
+        "Если не будет дождя, можем пойти пешком."
+      ]
+    ],
+    "reading": "A class is planning a picnic on Friday. If the weather is dry, they will meet by the lake at eleven. If it rains, they will use the community room instead. Everyone will bring something to eat, but Jo will bring the plates. The teacher asks students to check their messages at nine because that is when the final location will be announced. Nobody needs to decide alone.",
+    "dialogue": [
+      "Jo: What will we do if it rains?",
+      "Teacher: We will meet in the community room.",
+      "Jo: Should I still bring the plates?",
+      "Teacher: Yes, we need them in both places."
+    ],
+    "vocab": [
+      [
+        "indoors",
+        "iç mekânda",
+        "в помещении",
+        "We will meet indoors."
+      ],
+      [
+        "announce",
+        "duyurmak",
+        "объявлять",
+        "They will announce the location."
+      ],
+      [
+        "location",
+        "konum",
+        "место",
+        "Check the final location."
+      ],
+      [
+        "plate",
+        "tabak",
+        "тарелка",
+        "Jo will bring a plate for everyone."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Son yer ne zaman duyuruluyor?",
+          "Когда объявят окончательное место?"
+        ],
+        [
+          "At nine"
+        ],
+        [
+          "Eleven buluşma, nine duyuru saati.",
+          "Eleven — встреча, nine — объявление."
+        ],
+        [
+          "At nine",
+          "At eleven",
+          "On Saturday"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Yağmurda tabak gerekli mi?",
+          "Нужны ли тарелки в дождь?"
+        ],
+        [
+          "Yes, in either location."
+        ],
+        [
+          "Both places iki seçeneği kapsar.",
+          "Both places охватывает оба варианта."
+        ],
+        [
+          "Yes, in either location.",
+          "No, only by the lake.",
+          "Only if Jo is absent."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: If it ___, we will meet indoors. (rain)",
+          "Дополните: If it ___, we will meet indoors. (rain)"
+        ],
+        [
+          "rains"
+        ],
+        [
+          "If bölümünde present simple.",
+          "В части с if — present simple."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We ___ take a bus if we are late.",
+          "Дополните: We ___ take a bus if we are late."
+        ],
+        [
+          "will"
+        ],
+        [
+          "Sonuç bölümünde will + fiil.",
+          "В результате — will + глагол."
+        ]
+      ]
+    ],
+    "mistake": [
+      "If it will rain, we will stay inside.",
+      "If it rains, we will stay inside.",
+      "Bu gerçekçi koşulda if bölümünü present simple kur.",
+      "В этом условии используйте present simple после if."
+    ],
+    "writing": [
+      {
+        "tr": "Bir buluşma için iyi hava ve yağmur planlarını yaz. Haberleşme saatini ekle.",
+        "ru": "Напишите план встречи для хорошей погоды и дождя и укажите время сообщения.",
+        "model": "If it is sunny, we will meet in the park. If it rains, we will go to the cafe. Check your messages at ten.",
+        "feedback_tr": "İki koşulun sonuçları açık mı?",
+        "feedback_ru": "Понятны ли результаты обоих условий?"
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A class is planning a picnic on Friday. If the weather is dry, they will meet by the lake at eleven. If it rains, they will use the community room instead. Everyone will bring something to eat, but Jo will bring the plates. The teacher asks students to check their messages at nine because that is when the final location will be announced. Nobody needs to decide alone.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "study-progress",
+    "title": [
+      "Öğrenme sürecini anlatma",
+      "Описание прогресса в учёбе"
+    ],
+    "outcome": [
+      "Ne zamandır çalıştığımı ve henüz bitmeyen işi anlatabilirim.",
+      "Могу рассказать, как давно учусь и что ещё не завершено."
+    ],
+    "rule": [
+      "For süreyi, since başlangıç noktasını belirtir. Present perfect geçmişten şimdiye uzanan durumu anlatabilir. Already tamamlanmış beklentiyi, yet çoğu soru/olumsuzda henüz anlamını verir.",
+      "For обозначает длительность, since — начальную точку. Present perfect может связывать прошлое с настоящим. Already относится к уже выполненному, yet часто используется в вопросах и отрицаниях."
+    ],
+    "form": "for three weeks / since March / not … yet",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I have studied here for a month.",
+        "Bir aydır burada çalışıyorum.",
+        "Я занимаюсь здесь месяц."
+      ],
+      [
+        "She has lived here since March.",
+        "Marttan beri burada yaşıyor.",
+        "Она живёт здесь с марта."
+      ],
+      [
+        "I have not finished yet.",
+        "Henüz bitirmedim.",
+        "Я ещё не закончил(а)."
+      ]
+    ],
+    "reading": "Ari joined an evening course in September. It is now November, and he has studied with the group for two months. He has already completed the first project, but he has not finished the second one yet. He keeps short notes after each class. His aim is to explain everyday problems more clearly, not simply to collect perfect scores. He plans to compare his first and latest messages.",
+    "dialogue": [
+      "Tutor: How long have you studied with us?",
+      "Ari: For two months, since September.",
+      "Tutor: Have you finished the second project yet?",
+      "Ari: Not yet, but I have completed the first."
+    ],
+    "vocab": [
+      [
+        "aim",
+        "amaç",
+        "цель",
+        "My aim is to explain things clearly."
+      ],
+      [
+        "complete",
+        "tamamlamak",
+        "завершать",
+        "I want to complete the project."
+      ],
+      [
+        "compare",
+        "karşılaştırmak",
+        "сравнивать",
+        "Compare your first and latest notes."
+      ],
+      [
+        "progress",
+        "ilerleme",
+        "прогресс",
+        "Keep a record of your progress."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Ari’nin asıl amacı ne?",
+          "Какова главная цель Ари?"
+        ],
+        [
+          "Explaining everyday problems clearly"
+        ],
+        [
+          "Metin iletişim hedefini puandan ayırır.",
+          "Текст отличает коммуникативную цель от оценки."
+        ],
+        [
+          "Explaining everyday problems clearly",
+          "Getting only perfect scores",
+          "Finishing every project in September"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hangi proje bitmiş?",
+          "Какой проект завершён?"
+        ],
+        [
+          "The first"
+        ],
+        [
+          "Already first, not second yet.",
+          "Первый уже завершён, второй ещё нет."
+        ],
+        [
+          "The first",
+          "The second",
+          "Neither"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I have studied here ___ two months.",
+          "Дополните: I have studied here ___ two months."
+        ],
+        [
+          "for"
+        ],
+        [
+          "Two months bir süredir.",
+          "Two months — длительность."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I have studied here ___ September.",
+          "Дополните: I have studied here ___ September."
+        ],
+        [
+          "since"
+        ],
+        [
+          "September başlangıç noktasıdır.",
+          "September — начальная точка."
+        ]
+      ]
+    ],
+    "mistake": [
+      "since two months",
+      "for two months",
+      "Süre için for gerekir.",
+      "Для длительности нужен for."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir kurs sürecini anlat: başlangıç, süre, biten bir iş ve henüz bitmeyen bir iş.",
+        "ru": "Опишите вымышленное обучение: начало, длительность, готовая и незавершённая работа.",
+        "model": "I have studied here since June. I have practised for three months. I have finished one project. I have not completed the next one yet.",
+        "feedback_tr": "For/since ve already/yet anlamlarını kontrol et.",
+        "feedback_ru": "Проверьте смысл for/since и already/yet."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Ari joined an evening course in September. It is now November, and he has studied with the group for two months. He has already completed the first project, but he has not finished the second one yet. He keeps short notes after each class. His aim is to explain everyday problems more clearly, not simply to collect perfect scores. He plans to compare his first and latest messages.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+name: Backend checks
+on:
+  push:
+    branches: [main]
+    paths: ['frontend/**', 'backend/**', 'contracts/**', 'scripts/**', 'deploy/**', 'compose.yaml', '.env.example', '.dockerignore', '.github/workflows/backend.yml']
+  pull_request:
+    paths: ['frontend/**', 'backend/**', 'contracts/**', 'scripts/**', 'deploy/**', 'compose.yaml', '.github/workflows/backend.yml']
+permissions:
+  contents: read
+concurrency:
+  group: backend-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: duoslav
+          POSTGRES_PASSWORD: ci-only-password
+          POSTGRES_DB: duoslav_test
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      DUOSLAV_BACKEND_IMAGE: duoslav-backend:ci
+      TEST_API_TRACE_PATH: /tmp/duoslav-integration-trace.json
+      TEST_EXPANSION_TRACE_PATH: /tmp/duoslav-expansion-trace.json
+      TEST_LEARNING_TRACE_PATH: /tmp/duoslav-learning-trace.json
+      TEST_DATABASE_URL: postgres://duoslav:ci-only-password@localhost:5432/duoslav_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - run: cargo fmt --manifest-path backend/Cargo.toml -- --check
+      - run: cargo clippy --locked --manifest-path backend/Cargo.toml --all-targets -- -D warnings
+      - run: cargo test --locked --manifest-path backend/Cargo.toml -- --include-ignored
+      - run: python3 scripts/build_expansion.py --check
+      - run: python3 scripts/validate_contract.py
+      - run: python3 -m pip install jsonschema==4.26.0 openapi-spec-validator==0.9.0 mutagen==1.47.0
+      - run: openapi-spec-validator contracts/openapi.yaml
+      - run: python3 scripts/check_integration_trace.py "$TEST_API_TRACE_PATH"
+      - run: python3 scripts/check_integration_trace.py "$TEST_EXPANSION_TRACE_PATH"
+      - run: python3 scripts/check_integration_trace.py "$TEST_LEARNING_TRACE_PATH"
+      - run: docker compose --env-file .env.example config --quiet
+      - run: docker build -f backend/Dockerfile -t duoslav-backend:ci .
+      - name: Verify backend Compose persistence and isolated restore
+        run: |
+          cp .env.example .env
+          docker compose up -d --wait db backend
+          docker compose run --rm backend import-content --dry-run
+          docker compose run --rm backend import-content
+          docker compose run --rm backend import-expansion --dry-run
+          docker compose run --rm backend import-expansion
+          python3 scripts/check_api_contract.py
+          docker compose restart db
+          docker compose up -d --wait db
+          docker compose restart backend
+          docker compose up -d --wait backend
+          python3 scripts/check_api_contract.py
+          scripts/backup.sh
+          for backup_file in backups/*.dump; do scripts/restore-check.sh "$backup_file"; done
+      - name: Smoke-test the selected frontend through Caddy
+        run: scripts/check_frontend_deployment.sh
+      - name: Install Chromium for official-key browser checks
+        run: npx --yes playwright@1.64.1 install --with-deps chromium
+      - name: Exercise actual test-key authentication and listening skip through the selected frontend
+        run: scripts/check_turnstile_e2e.sh
+      - name: Stop isolated services
+        if: always()
+        run: docker compose --env-file .env.example --profile restore --profile web stop

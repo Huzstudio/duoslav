@@ -1,0 +1,9 @@
+{
+  "about": "Questions that ask for the learner's own information. `{x}` is a free slot: anything non-empty is accepted there, while the words around it are assessed normally. Keys are question ids; the authored answers stay as examples.",
+  "templates": {
+    "92-14": ["I'm from {x}", "I am from {x}", "I come from {x}"],
+    "98-15": ["I'm from {x}", "I am from {x}", "I come from {x}"],
+    "91-14": ["At {x}", "I usually get up at {x}", "I get up at {x}", "Usually at {x}"],
+    "118-15": ["I'm wearing {x}", "I am wearing {x}"]
+  }
+}

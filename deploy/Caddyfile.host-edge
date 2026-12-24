@@ -1,0 +1,18 @@
+# Existing host edge owns public ports. Keep HTTPS to the isolated Lingo gateway too.
+{$DOMAIN} {
+	tls internal
+	encode zstd gzip
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(), geolocation=()"
+		Strict-Transport-Security "max-age=31536000"
+	}
+	handle /api/v1/* {
+		reverse_proxy backend:8080
+	}
+	handle {
+		reverse_proxy frontend:3000
+	}
+	# No request/access logging: account fragments and private submissions stay out of logs.
+}

@@ -1,0 +1,17 @@
+{
+  "environment": {
+    "os": "Darwin",
+    "architecture": "arm64",
+    "logical_cpus": 10
+  },
+  "scenario": "25% curriculum, 75% lesson public reads; new HTTP connections via Python urllib; no TLS or provider calls",
+  "concurrency": 20,
+  "requests": 3000,
+  "errors": 0,
+  "elapsed_seconds": 2.67,
+  "requests_per_second": 1123.78,
+  "p50_ms": 14.46,
+  "p95_ms": 41.96,
+  "p99_ms": 61.98,
+  "bytes_received": 104967000
+}

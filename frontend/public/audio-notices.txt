@@ -1,0 +1,22 @@
+Duoslav — speech model and dataset notices
+
+English: Kokoro-82M (Apache-2.0), generated offline with MLX Audio.
+https://huggingface.co/mlx-community/Kokoro-82M-bf16
+
+Turkish/Russian: Piper 1.8.0 (GPL-3.0 runtime).
+https://github.com/OHF-Voice/piper1-gpl
+Turkish DFKI voice dataset: CC BY-NC-SA 4.0.
+https://github.com/marytts/dfki-ot-data/
+Russian Denis voice dataset: CC0. Retain upstream fine-tuning notices in the model card.
+https://github.com/OHF-Voice/voice-datasets
+https://huggingface.co/rhasspy/piper-voices
+
+Some translation drafts used NLLB-200-distilled-1.3B (CC BY-NC 4.0), with source-bound authored corrections.
+https://huggingface.co/facebook/nllb-200-distilled-1.3B
+
+Local writing checks: Harper 3.0.0 (Apache-2.0).
+https://github.com/automattic/harper
+Local speech recognition: whisper.cpp 1.8.3 and Whisper base.en (MIT).
+https://github.com/ggml-org/whisper.cpp
+
+This personal/non-commercial deployment uses synthetic speech. No human expert approval or CEFR/pronunciation certification is claimed.

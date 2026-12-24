@@ -1,0 +1,36 @@
+# Activate only after the catalogue, all clips and the pinned ASR model are verified.
+services:
+  backend:
+    environment:
+      READY_AUDIO_DIR: /opt/lingo/ready-audio
+      WHISPER_MODEL: /opt/lingo/speech-models/ggml-base.en-q5_1.bin
+    volumes:
+      - ${READY_AUDIO_HOST_DIR:?Complete immutable course pack required}:/opt/lingo/ready-audio:ro
+      - ${SPEECH_MODEL_HOST_DIR:?Pinned local speech model required}:/opt/lingo/speech-models:ro
+    mem_limit: 640m
+  speech-worker:
+    image: ${DUOSLAV_BACKEND_IMAGE:-${LINGO_BACKEND_IMAGE:?Backend image required}}
+    command: [speech-worker]
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      APP_BASE_URL: ${APP_BASE_URL:?Production origin required}
+      DATABASE_URL: postgres://${POSTGRES_USER:-lingo}:${POSTGRES_PASSWORD:?Database password required}@db:5432/${POSTGRES_DB:-lingo}
+      WHISPER_MODEL: /opt/lingo/speech-models/ggml-base.en-q5_1.bin
+      RUST_LOG: info
+      TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:?Production configuration required}
+      TURNSTILE_EXPECTED_HOSTNAME: ${TURNSTILE_EXPECTED_HOSTNAME:?Production hostname required}
+      RESEND_API_KEY: ${RESEND_API_KEY:?Production configuration required}
+      RESEND_FROM_EMAIL: ${RESEND_FROM_EMAIL:?Production sender required}
+      RESEND_WEBHOOK_SECRET: ${RESEND_WEBHOOK_SECRET:?Production webhook required}
+    volumes:
+      - ${SPEECH_MODEL_HOST_DIR:?Pinned local speech model required}:/opt/lingo/speech-models:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp:size=64m,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 768m
+    cpus: 1.0

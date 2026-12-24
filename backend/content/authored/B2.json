@@ -1,0 +1,2404 @@
+[
+  {
+    "slug": "remote-work-proposal",
+    "title": [
+      "Uzaktan çalışma önerisini tartışma",
+      "Обсуждение предложения об удалённой работе"
+    ],
+    "outcome": [
+      "Bir öneriyi yarar, maliyet ve koşullarıyla savunabilirim.",
+      "Могу обосновать предложение, учитывая выгоды, затраты и условия."
+    ],
+    "rule": [
+      "Although/even though tam cümlecik alır; despite/in spite of ardından isim veya -ing gelir. Karşıtlığı doğru kurmak, karşı görüşü yok saymadan kendi sonucunu açıklamayı sağlar. Bağlaç seçimi kanıtın gücünü artırmaz; ilişkinin türünü gösterir.",
+      "Although/even though требуют придаточного, despite/in spite of — существительного или -ing. Правильная уступка позволяет учитывать возражение и объяснять вывод. Союз обозначает связь, а не усиливает доказательства."
+    ],
+    "form": "Although + clause / despite + noun or -ing",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Although the trial was short, it revealed useful issues.",
+        "Deneme kısa olsa da yararlı sorunları ortaya çıkardı.",
+        "Хотя проба была короткой, она выявила полезные вопросы."
+      ],
+      [
+        "Despite saving travel time, some staff felt isolated.",
+        "Yol süresi kazanmalarına rağmen bazı çalışanlar yalnız hissetti.",
+        "Несмотря на экономию времени в дороге, некоторые чувствовали изоляцию."
+      ],
+      [
+        "The proposal depends on clear support arrangements.",
+        "Öneri açık destek düzenine bağlı.",
+        "Предложение зависит от ясной организации поддержки."
+      ]
+    ],
+    "reading": "A small publishing team tried working from home two days a week. Most staff reported saving travel time, although two new employees found it harder to ask quick questions. The manager proposed keeping the arrangement but adding a daily support slot and a shared office day. One colleague argued that a permanent policy was premature because the trial had lasted only three weeks. The team agreed to extend it for another month and collect information about response times, training and wellbeing. They would compare these results with their earlier office routine rather than treating personal preference as the only measure of success.",
+    "dialogue": [
+      "Manager: Despite the difficulties, the trial has some benefits.",
+      "Colleague: I agree, although three weeks is not much evidence.",
+      "Manager: What would make a longer trial fairer?",
+      "Colleague: Clear support hours and the same measures for both arrangements."
+    ],
+    "vocab": [
+      [
+        "premature",
+        "erken verilmiş",
+        "преждевременный",
+        "A permanent decision may be premature."
+      ],
+      [
+        "isolated",
+        "yalnızlaşmış",
+        "изолированный",
+        "New employees felt isolated."
+      ],
+      [
+        "arrangement",
+        "çalışma düzeni",
+        "организация работы",
+        "Review the support arrangement."
+      ],
+      [
+        "response time",
+        "yanıt süresi",
+        "время ответа",
+        "Measure the response time consistently."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Neden kalıcı politika için erken olduğu söyleniyor?",
+          "Почему постоянную политику считают преждевременной?"
+        ],
+        [
+          "The trial was brief."
+        ],
+        [
+          "Üç haftalık denemenin sınırı belirtiliyor.",
+          "Указывается ограничение трёхнедельной пробы."
+        ],
+        [
+          "The trial was brief.",
+          "Nobody saved time.",
+          "The office was sold."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Karşılaştırmayı daha adil yapan ne?",
+          "Что делает сравнение справедливее?"
+        ],
+        [
+          "Using the same measures for both arrangements"
+        ],
+        [
+          "Tutarlı ölçüt gerekir.",
+          "Нужны одинаковые критерии."
+        ],
+        [
+          "Using the same measures for both arrangements",
+          "Asking only satisfied staff",
+          "Ignoring training needs"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___ saving travel time, some staff felt isolated.",
+          "Дополните: ___ saving travel time, some staff felt isolated."
+        ],
+        [
+          "Despite"
+        ],
+        [
+          "Despite ardından -ing gelebilir.",
+          "После despite возможна форма -ing."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Although the trial ___ short, it was useful.",
+          "Дополните: Although the trial ___ short, it was useful."
+        ],
+        [
+          "was"
+        ],
+        [
+          "Although tam cümlecik gerektirir.",
+          "Although требует полного придаточного."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Despite the trial was short, it helped.",
+      "Although the trial was short, it helped.",
+      "Despite tek başına çekimli cümle almaz.",
+      "После despite без дополнения нельзя ставить личное придаточное."
+    ],
+    "writing": [
+      {
+        "tr": "120–150 sözcüklük çalışma düzeni önerisi yaz. Yarar, itiraz, sınırlama ve ölçülebilir deneme ekle.",
+        "ru": "Напишите предложение 120–150 слов: польза, возражение, ограничение и измеримая проба.",
+        "model": "I suggest extending the trial for a month. Although travel time fell, new staff needed more support. We should introduce support hours and compare response times before adopting a permanent policy.",
+        "feedback_tr": "Kısa modelin ötesinde gerekçe ve uygulama ayrıntıları geliştir; kesin başarı iddiası kurma.",
+        "feedback_ru": "Разверните краткую модель аргументами и деталями; не обещайте гарантированный успех."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A small publishing team tried working from home two days a week. Most staff reported saving travel time, although two new employees found it harder to ask quick questions. The manager proposed keeping the arrangement but adding a daily support slot and a shared office day. One colleague argued that a permanent policy was premature because the trial had lasted only three weeks. The team agreed to extend it for another month and collect information about response times, training and wellbeing. They would compare these results with their earlier office routine rather than treating personal preference as the only measure of success.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "third-conditional",
+    "title": [
+      "Geçmiş kararın alternatifini tartışma",
+      "Альтернатива прошлому решению"
+    ],
+    "outcome": [
+      "Geçmişte farklı bir kararın olası sonucunu açıklayabilirim.",
+      "Могу объяснить возможный результат другого прошлого решения."
+    ],
+    "rule": [
+      "Third conditional if + had + participle, would have + participle biçimindedir. Gerçekleşmeyen geçmiş alternatifi anlatır. Could/might have sonucu daha az kesin sunabilir. Geçmişteki açıklama, birini suçlamak için kesin nedensellik kanıtı değildir.",
+      "Third conditional: if + had + причастие, would have + причастие. Это нереализованный вариант прошлого. Could/might have снижают уверенность. Такая конструкция сама по себе не доказывает вину или причинность."
+    ],
+    "form": "If we had checked …, we might have avoided …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "If we had checked the address, we would have noticed the error.",
+        "Adresi kontrol etseydik hatayı fark ederdik.",
+        "Если бы проверили адрес, заметили бы ошибку."
+      ],
+      [
+        "The event might have started on time.",
+        "Etkinlik zamanında başlayabilirdi.",
+        "Мероприятие, возможно, началось бы вовремя."
+      ],
+      [
+        "We could have asked for confirmation.",
+        "Onay isteyebilirdik.",
+        "Мы могли бы запросить подтверждение."
+      ]
+    ],
+    "reading": "A workshop started late because the organiser and the venue had different versions of the booking. The organiser had emailed a revised time, but nobody at the venue had confirmed receiving it. Afterward, the team discussed what they could have done differently. If they had requested written confirmation, they might have discovered the disagreement earlier. However, they could not know whether that alone would have prevented every delay. They changed their procedure so that future updates would include a named contact and an explicit reply. The review focused on improving the process rather than finding one person to blame.",
+    "dialogue": [
+      "Organiser: If we had asked for confirmation, we might have noticed sooner.",
+      "Venue: Yes, but we should also have updated our shared calendar.",
+      "Organiser: Let’s change both procedures.",
+      "Venue: Agreed. Each change should receive an explicit reply."
+    ],
+    "vocab": [
+      [
+        "revised",
+        "güncellenmiş",
+        "пересмотренный",
+        "The revised time was emailed."
+      ],
+      [
+        "explicit",
+        "açıkça belirtilmiş",
+        "явный",
+        "We need an explicit reply."
+      ],
+      [
+        "procedure",
+        "işlem yöntemi",
+        "процедура",
+        "Review the booking procedure."
+      ],
+      [
+        "prevent",
+        "önlemek",
+        "предотвращать",
+        "The check may prevent confusion."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk sorun neydi?",
+          "Какова исходная проблема?"
+        ],
+        [
+          "Different versions of a booking"
+        ],
+        [
+          "İki farklı saat kaydı var.",
+          "Существовали две версии времени."
+        ],
+        [
+          "Different versions of a booking",
+          "No guests attended",
+          "The workshop had no organiser"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "İnceleme neye odaklandı?",
+          "На чём сосредоточили разбор?"
+        ],
+        [
+          "Improving the process"
+        ],
+        [
+          "Son bölüm süreç iyileştirmesini vurgular.",
+          "В конце подчёркивается улучшение процесса."
+        ],
+        [
+          "Improving the process",
+          "Proving one person was guilty",
+          "Cancelling future workshops"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: If we ___ checked, we would have noticed.",
+          "Дополните: If we ___ checked, we would have noticed."
+        ],
+        [
+          "had"
+        ],
+        [
+          "Koşul kısmı past perfect.",
+          "Условие — past perfect."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We might have ___ the delay. (prevent)",
+          "Дополните: We might have ___ the delay. (prevent)"
+        ],
+        [
+          "prevented"
+        ],
+        [
+          "Have ardından participle.",
+          "После have требуется причастие."
+        ]
+      ]
+    ],
+    "mistake": [
+      "If we would have checked, we would have noticed.",
+      "If we had checked, we would have noticed.",
+      "If bölümünde had + participle kullan.",
+      "В условии используйте had + причастие."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir proje gecikmesini değerlendir: iki geçmiş alternatif ve bir gelecek süreç değişikliği.",
+        "ru": "Разберите вымышленную задержку: две альтернативы прошлому и одно изменение процесса.",
+        "model": "If we had shared the schedule, we might have noticed the conflict. We could have asked for confirmation. In future, every update will need a reply.",
+        "feedback_tr": "Olasılık ile kesin sonucu ayır.",
+        "feedback_ru": "Различайте возможность и достоверный результат."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A workshop started late because the organiser and the venue had different versions of the booking. The organiser had emailed a revised time, but nobody at the venue had confirmed receiving it. Afterward, the team discussed what they could have done differently. If they had requested written confirmation, they might have discovered the disagreement earlier. However, they could not know whether that alone would have prevented every delay. They changed their procedure so that future updates would include a named contact and an explicit reply. The review focused on improving the process rather than finding one person to blame.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "mixed-conditional",
+    "title": [
+      "Geçmiş seçim ve bugünkü sonuç",
+      "Прошлый выбор и нынешний результат"
+    ],
+    "outcome": [
+      "Geçmiş olayın bugünkü etkisini varsayımsal olarak anlatabilirim.",
+      "Могу гипотетически описать влияние прошлого на настоящее."
+    ],
+    "rule": [
+      "Mixed conditional farklı zaman noktalarını bağlar. If + past perfect, would + yalın fiil geçmiş koşulun bugünkü sonucunu anlatabilir. Fiil zamanından önce hangi koşulun hangi zamana ait olduğunu belirle.",
+      "Mixed conditional связывает разные моменты. If + past perfect, would + исходная форма может показывать нынешний результат прошлого условия. Сначала определите время условия и результата."
+    ],
+    "form": "If I had …, I would be … now.",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "If I had taken that job, I would live abroad now.",
+        "O işi alsaydım şimdi yurt dışında yaşıyor olurdum.",
+        "Если бы принял(а) ту работу, сейчас жил(а) бы за границей."
+      ],
+      [
+        "If I knew the system, I would have finished yesterday.",
+        "Sistemi bilseydim dün bitirmiş olurdum.",
+        "Если бы знал(а) систему, закончил(а) бы вчера."
+      ],
+      [
+        "The decision still affects us.",
+        "Karar bizi hâlâ etkiliyor.",
+        "Решение всё ещё влияет на нас."
+      ]
+    ],
+    "reading": "Two years ago, Hana declined a job in another city because she wanted to finish a local qualification. She now has the qualification and works nearby. During a conversation, she says that if she had accepted the job, she would probably live in that city now. Her friend asks whether she regrets the decision. Hana says both paths had advantages, and she cannot know exactly how the alternative would have developed. The discussion helps her identify what matters for her next decision rather than treating the imagined outcome as a proven better life.",
+    "dialogue": [
+      "Friend: Would your life be different if you had moved?",
+      "Hana: Yes, I would probably live there now.",
+      "Friend: So do you regret staying?",
+      "Hana: Not necessarily. I gained something important here."
+    ],
+    "vocab": [
+      [
+        "decline",
+        "geri çevirmek",
+        "отклонять",
+        "She chose to decline the offer."
+      ],
+      [
+        "qualification",
+        "mesleki yeterlilik",
+        "квалификация",
+        "She completed a qualification."
+      ],
+      [
+        "regret",
+        "pişman olmak",
+        "сожалеть",
+        "Do you regret the decision?"
+      ],
+      [
+        "alternative",
+        "alternatif",
+        "альтернатива",
+        "The alternative is uncertain."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Varsayımsal sonuç hangi zamana ait?",
+          "К какому времени относится гипотетический результат?"
+        ],
+        [
+          "The present"
+        ],
+        [
+          "Now bugünkü sonucu işaret eder.",
+          "Now указывает на нынешний результат."
+        ],
+        [
+          "The present",
+          "Only yesterday",
+          "Only the distant future"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hana neden alternatif hayatın daha iyi olduğunu iddia etmiyor?",
+          "Почему Хана не утверждает, что другая жизнь была бы лучше?"
+        ],
+        [
+          "She cannot know how it would have developed."
+        ],
+        [
+          "Karşı-olgusal sonuç gözlenmiş değildir.",
+          "Контрфактический результат не наблюдался."
+        ],
+        [
+          "She cannot know how it would have developed.",
+          "She forgot the city.",
+          "She never received an offer."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: If I had accepted, I ___ live there now.",
+          "Дополните: If I had accepted, I ___ live there now."
+        ],
+        [
+          "would"
+        ],
+        [
+          "Bugünkü varsayımsal sonuç would + fiil.",
+          "Нынешний гипотетический результат — would + глагол."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: If she ___ moved, she would be here now.",
+          "Дополните: If she ___ moved, she would be here now."
+        ],
+        [
+          "had"
+        ],
+        [
+          "Geçmiş koşul past perfecttir.",
+          "Прошлое условие — past perfect."
+        ]
+      ]
+    ],
+    "mistake": [
+      "If I had moved, I would have live there now.",
+      "If I had moved, I would live there now.",
+      "Now ile bugünkü sonuç için would live.",
+      "Для нынешнего результата с now нужно would live."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir geçmiş seçimin iki olası bugünkü etkisini yaz; belirsizliği açıkça belirt.",
+        "ru": "Опишите два возможных нынешних следствия вымышленного прошлого выбора, отметив неопределённость.",
+        "model": "If I had moved earlier, I might have more local contacts now. However, I would not necessarily be happier, because other circumstances could have changed.",
+        "feedback_tr": "Zaman ilişkisi ile varsayımın sınırlarını koru.",
+        "feedback_ru": "Сохраните временную связь и границы гипотезы."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Two years ago, Hana declined a job in another city because she wanted to finish a local qualification. She now has the qualification and works nearby. During a conversation, she says that if she had accepted the job, she would probably live in that city now. Her friend asks whether she regrets the decision. Hana says both paths had advantages, and she cannot know exactly how the alternative would have developed. The discussion helps her identify what matters for her next decision rather than treating the imagined outcome as a proven better life.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "future-project",
+    "title": [
+      "Proje takvimini ileriye dönük açıklama",
+      "Будущие этапы проекта"
+    ],
+    "outcome": [
+      "Belirli bir tarihte sürecek ve bitmiş olacak işleri ayırabilirim.",
+      "Могу различить будущие продолжающиеся и завершённые действия."
+    ],
+    "rule": [
+      "Future continuous will be + -ing o anda süren işi, future perfect will have + participle o tarihe kadar tamamlanmayı vurgular. By son sınır, until sürenin devamını anlatır. Plan ile garantiyi ayır.",
+      "Future continuous will be + -ing — действие в процессе в будущем; future perfect will have + причастие — завершение к моменту. By задаёт срок, until — продолжение. План не равен гарантии."
+    ],
+    "form": "will be testing / will have finished by Friday",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "At ten we will be testing the form.",
+        "Saat onda formu test ediyor olacağız.",
+        "В десять мы будем тестировать форму."
+      ],
+      [
+        "By Friday we will have finished the checks.",
+        "Cumaya kadar kontrolleri bitirmiş olacağız.",
+        "К пятнице мы завершим проверки."
+      ],
+      [
+        "The office will remain open until six.",
+        "Ofis altıya kadar açık kalacak.",
+        "Офис будет открыт до шести."
+      ]
+    ],
+    "reading": "A library is introducing an online room-booking service. On Monday morning, staff will be testing the form with fictional records. By Wednesday, they expect to have corrected the main accessibility problems. The old telephone booking system will remain available until the new service has been checked. The project lead warns that Friday is a target, not an unconditional promise. If the tests reveal a serious problem, the team will postpone the launch and explain the change. Users will not be forced onto a system simply because a calendar date has arrived.",
+    "dialogue": [
+      "Lead: What will the team be doing on Monday?",
+      "Developer: Testing with fictional records.",
+      "Lead: Will everything be ready by Friday?",
+      "Developer: That is our target, provided the checks pass."
+    ],
+    "vocab": [
+      [
+        "postpone",
+        "ertelemek",
+        "откладывать",
+        "We may postpone the launch."
+      ],
+      [
+        "launch",
+        "kullanıma açılış",
+        "запуск",
+        "The launch depends on the checks."
+      ],
+      [
+        "unconditional",
+        "koşulsuz",
+        "безусловный",
+        "This is not an unconditional promise."
+      ],
+      [
+        "accessibility",
+        "erişilebilirlik",
+        "доступность",
+        "We test accessibility before launch."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Testlerde hangi kayıtlar kullanılıyor?",
+          "Какие записи используют в тестах?"
+        ],
+        [
+          "Fictional records"
+        ],
+        [
+          "Fictional gerçek kişisel veri değildir.",
+          "Fictional означает вымышленные, не личные данные."
+        ],
+        [
+          "Fictional records",
+          "Private user passwords",
+          "Unreviewed medical records"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Cuma neden garanti değil?",
+          "Почему пятница не гарантия?"
+        ],
+        [
+          "Serious test failures could delay launch."
+        ],
+        [
+          "Koşul kontrollerin geçmesidir.",
+          "Условие — успешные проверки."
+        ],
+        [
+          "Serious test failures could delay launch.",
+          "The old system is already deleted.",
+          "No tests are planned."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: At ten we will be ___ the form. (test)",
+          "Дополните: At ten we will be ___ the form. (test)"
+        ],
+        [
+          "testing"
+        ],
+        [
+          "Future continuous: will be testing.",
+          "Future continuous: will be testing."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: By Friday we will have ___ the checks. (finish)",
+          "Дополните: By Friday we will have ___ the checks. (finish)"
+        ],
+        [
+          "finished"
+        ],
+        [
+          "Future perfect participle alır.",
+          "Future perfect требует причастия."
+        ]
+      ]
+    ],
+    "mistake": [
+      "We will finish until Friday.",
+      "We will finish by Friday.",
+      "Tamamlanma son sınırı by ile verilir.",
+      "Предельный срок завершения задаётся by."
+    ],
+    "writing": [
+      {
+        "tr": "Bir projenin üç aşamasını yaz: o anda sürecek iş, bir tarihe kadar tamamlanacak iş ve gecikme koşulu.",
+        "ru": "Опишите три этапа: процесс в будущий момент, завершение к сроку и условие задержки.",
+        "model": "On Tuesday we will be testing the form. By Thursday we expect to have fixed the main issues. If a serious problem remains, we will postpone the launch.",
+        "feedback_tr": "Tarihi koşulsuz söz gibi sunma.",
+        "feedback_ru": "Не выдавайте срок за безусловное обещание."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A library is introducing an online room-booking service. On Monday morning, staff will be testing the form with fictional records. By Wednesday, they expect to have corrected the main accessibility problems. The old telephone booking system will remain available until the new service has been checked. The project lead warns that Friday is a target, not an unconditional promise. If the tests reveal a serious problem, the team will postpone the launch and explain the change. Users will not be forced onto a system simply because a calendar date has arrived.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "deduction-evidence",
+    "title": [
+      "Kanıttan ihtiyatlı çıkarım yapma",
+      "Осторожный вывод из признаков"
+    ],
+    "outcome": [
+      "Kesinlik derecesine uygun çıkarım kurabilirim.",
+      "Могу выразить вывод с подходящей уверенностью."
+    ],
+    "rule": [
+      "Must güçlü çıkarım, might/could olasılık, can’t güçlü olanaksızlık çıkarımı için kullanılabilir. Geçmiş için modal + have + participle kullanılır. Bunlar konuşanın değerlendirmesidir; doğrudan kanıtla aynı değildir.",
+      "Must выражает уверенный вывод, might/could — возможность, can’t — уверенное исключение. О прошлом: modal + have + причастие. Это оценка говорящего, не прямое доказательство."
+    ],
+    "form": "must have / might have / can’t have",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The file might have been moved.",
+        "Dosya taşınmış olabilir.",
+        "Файл, возможно, переместили."
+      ],
+      [
+        "She cannot have read the update yet.",
+        "Güncellemeyi henüz okumuş olamaz.",
+        "Она не могла ещё прочитать обновление."
+      ],
+      [
+        "There must be another explanation.",
+        "Başka bir açıklama olmalı.",
+        "Должно быть другое объяснение."
+      ]
+    ],
+    "reading": "A team cannot find a shared document before a meeting. One member says the author must have deleted it because her name appears in the edit history. Another points out that editing a file does not prove deleting it. The document might have been moved or its access settings might have changed. They check the activity log and discover that an automated folder rule moved it overnight. The author had made an unrelated spelling correction. The team restores access and agrees to verify technical evidence before attributing responsibility.",
+    "dialogue": [
+      "Member A: She must have deleted it.",
+      "Member B: Not necessarily. She might have edited only the text.",
+      "Member A: What else could have happened?",
+      "Member B: Let’s check the log before deciding."
+    ],
+    "vocab": [
+      [
+        "attribute",
+        "atfetmek",
+        "приписывать",
+        "Do not attribute responsibility without evidence."
+      ],
+      [
+        "activity log",
+        "işlem günlüğü",
+        "журнал действий",
+        "Check the activity log."
+      ],
+      [
+        "unrelated",
+        "ilgisiz",
+        "не связанный",
+        "It was an unrelated correction."
+      ],
+      [
+        "deduction",
+        "çıkarım",
+        "вывод",
+        "A deduction can still be wrong."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk suçlama neden zayıf?",
+          "Почему первое обвинение слабое?"
+        ],
+        [
+          "Editing does not prove deletion."
+        ],
+        [
+          "Kanıt eylem türünü ayırmıyor.",
+          "Признак не доказывает именно удаление."
+        ],
+        [
+          "Editing does not prove deletion.",
+          "The author has no name.",
+          "Every log is false."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Dosyayı gerçekte ne taşıdı?",
+          "Что на самом деле переместило файл?"
+        ],
+        [
+          "An automated folder rule"
+        ],
+        [
+          "Günlük otomatik taşıma gösterdi.",
+          "Журнал показал автоматическое перемещение."
+        ],
+        [
+          "An automated folder rule",
+          "A spelling mistake",
+          "The meeting invitation"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The file might have been ___. (move)",
+          "Дополните: The file might have been ___. (move)"
+        ],
+        [
+          "moved"
+        ],
+        [
+          "Modal perfect passive: might have been moved.",
+          "Модальный перфектный пассив: might have been moved."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: She ___ have deleted it; that is only a possibility.",
+          "Дополните: She ___ have deleted it; that is only a possibility."
+        ],
+        [
+          "might",
+          "could",
+          "may"
+        ],
+        [
+          "Olasılık might/could/may ile verilir.",
+          "Возможность выражают might/could/may."
+        ]
+      ]
+    ],
+    "mistake": [
+      "She must deleted it.",
+      "She must have deleted it.",
+      "Geçmiş çıkarım için have + participle.",
+      "Для вывода о прошлом — have + причастие."
+    ],
+    "writing": [
+      {
+        "tr": "Kayıp bir dosya için üç olası açıklama ve bunları sınayacak bir kontrol yaz.",
+        "ru": "Напишите три возможных объяснения пропажи файла и способ проверки.",
+        "model": "It might have been moved. The permissions may have changed. Someone could have renamed it. We should check the activity log before blaming a person.",
+        "feedback_tr": "Olasılığı gerçek olay diye yazma.",
+        "feedback_ru": "Не описывайте возможность как установленное событие."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A team cannot find a shared document before a meeting. One member says the author must have deleted it because her name appears in the edit history. Another points out that editing a file does not prove deleting it. The document might have been moved or its access settings might have changed. They check the activity log and discover that an automated folder rule moved it overnight. The author had made an unrelated spelling correction. The team restores access and agrees to verify technical evidence before attributing responsibility.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "service-repair",
+    "title": [
+      "Bir işi yaptırma",
+      "Заказ выполнения работы"
+    ],
+    "outcome": [
+      "Kendim yaptığım işle yaptırdığım işi ayırabilirim.",
+      "Могу отличить собственное действие от заказанной услуги."
+    ],
+    "rule": [
+      "Have/get + nesne + participle bir işi başkasına yaptırmayı anlatabilir. I repaired my bike ile I had my bike repaired aynı değildir. Get daha konuşma diline yakındır; kimin yaptığı gerekiyorsa ayrıca açıklanır.",
+      "Have/get + объект + причастие может обозначать заказ услуги. I repaired my bike и I had my bike repaired не одно и то же. Get более разговорное; исполнителя уточняют при необходимости."
+    ],
+    "form": "have something repaired / get something checked",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I had my bicycle repaired.",
+        "Bisikletimi tamir ettirdim.",
+        "Я отдал(а) велосипед в ремонт."
+      ],
+      [
+        "She got the lock replaced.",
+        "Kilidi değiştirtti.",
+        "Она заказала замену замка."
+      ],
+      [
+        "I repaired the shelf myself.",
+        "Rafı kendim tamir ettim.",
+        "Я сам(а) починил(а) полку."
+      ]
+    ],
+    "reading": "Before a cycling trip, Marcus had his bicycle checked at a workshop. The mechanic replaced the brake cable but said the tyres could still be used. Marcus had expected both tyres to be replaced, so he asked the mechanic to explain the recommendation. After hearing the explanation, he agreed to the cable repair and kept a written record of the work. He later repaired a loose basket himself. When describing the trip preparations, he distinguishes the professional service from the small repair he carried out personally, rather than implying he did every job.",
+    "dialogue": [
+      "Friend: Did you repair the brakes yourself?",
+      "Marcus: No, I had them checked at a workshop.",
+      "Friend: And the basket?",
+      "Marcus: I fixed that myself."
+    ],
+    "vocab": [
+      [
+        "mechanic",
+        "tamirci",
+        "механик",
+        "A mechanic checked the bicycle."
+      ],
+      [
+        "cable",
+        "kablo",
+        "трос",
+        "The brake cable was replaced."
+      ],
+      [
+        "recommendation",
+        "öneri",
+        "рекомендация",
+        "Ask for the reason behind a recommendation."
+      ],
+      [
+        "carry out",
+        "gerçekleştirmek",
+        "выполнять",
+        "Who will carry out the repair?"
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Marcus hangi işi kendisi yaptı?",
+          "Что Маркус сделал сам?"
+        ],
+        [
+          "Fixed the basket"
+        ],
+        [
+          "Sepet işi ayrı anlatılıyor.",
+          "Ремонт корзины описан отдельно."
+        ],
+        [
+          "Fixed the basket",
+          "Replaced the brake cable",
+          "Checked both tyres professionally"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Neden açıklama istedi?",
+          "Почему он попросил объяснение?"
+        ],
+        [
+          "He expected different work."
+        ],
+        [
+          "Beklenti ile öneri farklıydı.",
+          "Ожидание отличалось от рекомендации."
+        ],
+        [
+          "He expected different work.",
+          "He had no bicycle.",
+          "He wanted no written record."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I had my bicycle ___. (repair)",
+          "Дополните: I had my bicycle ___. (repair)"
+        ],
+        [
+          "repaired"
+        ],
+        [
+          "Causative have + object + participle.",
+          "Каузатив: have + объект + причастие."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: She got the lock ___. (replace)",
+          "Дополните: She got the lock ___. (replace)"
+        ],
+        [
+          "replaced"
+        ],
+        [
+          "Get yapısında da participle gerekir.",
+          "С get тоже нужно причастие."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I had repaired my bicycle. (tamir ettirdim demek için)",
+      "I had my bicycle repaired.",
+      "Past perfect ile causative yapı farklıdır.",
+      "Past perfect и заказ услуги различаются."
+    ],
+    "writing": [
+      {
+        "tr": "Bir etkinlik hazırlığında yaptığın ve yaptırdığın işleri açıkla; en az birer örnek ver.",
+        "ru": "Опишите подготовку к событию: что сделали сами и что заказали.",
+        "model": "I printed the labels myself, but I had the posters printed professionally. I also got the broken display stand repaired.",
+        "feedback_tr": "İşi yapanın kim olduğunu anlam düzeyinde koru.",
+        "feedback_ru": "Сохраните различие исполнителей."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Before a cycling trip, Marcus had his bicycle checked at a workshop. The mechanic replaced the brake cable but said the tyres could still be used. Marcus had expected both tyres to be replaced, so he asked the mechanic to explain the recommendation. After hearing the explanation, he agreed to the cable repair and kept a written record of the work. He later repaired a loose basket himself. When describing the trip preparations, he distinguishes the professional service from the small repair he carried out personally, rather than implying he did every job.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "nondefining-detail",
+    "title": [
+      "Ek bilgi ile tanımlamayı ayırma",
+      "Уточнение и добавочная информация"
+    ],
+    "outcome": [
+      "Yan cümlenin anlam kapsamını ve noktalamasını açıklayabilirim.",
+      "Могу объяснить смысл и пунктуацию относительного придаточного."
+    ],
+    "rule": [
+      "Defining relative hangi kişi/şey olduğunu sınırlar; non-defining ek bilgi verir ve virgülle ayrılır. Non-defining yapıda that kullanılmaz ve relative pronoun atılmaz. Virgül anlamı değiştirebilir.",
+      "Определительное придаточное ограничивает круг, а добавочное сообщает дополнительную информацию и выделяется запятыми. В добавочном нельзя that или пропуск местоимения. Запятые могут менять смысл."
+    ],
+    "form": "the students who … / the students, who …,",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "My sister, who lives in York, is visiting.",
+        "York’ta yaşayan kız kardeşim ziyarete geliyor.",
+        "Моя сестра, которая живёт в Йорке, приезжает."
+      ],
+      [
+        "The students who registered early got a place.",
+        "Erken kaydolan öğrenciler yer buldu.",
+        "Места получили студенты, записавшиеся рано."
+      ],
+      [
+        "The hall, which opened last year, is accessible.",
+        "Geçen yıl açılan salon erişilebilir.",
+        "Зал, открывшийся в прошлом году, доступен."
+      ]
+    ],
+    "reading": "A college newsletter reports on two workshops. In the first sentence, 'The students who registered early received printed materials', the relative clause identifies a particular group; it does not say that all students registered early. In a later sentence, 'The tutors, who had prepared the materials, stayed for questions', the commas present the preparation as extra information about the tutors already being discussed. The editor checks the intended meaning with the writer before adding punctuation. She does not insert commas simply because the clause is long or because the writer pauses when reading aloud.",
+    "dialogue": [
+      "Writer: Can you add commas to every relative clause?",
+      "Editor: No. First we need to know whether the information identifies the group.",
+      "Writer: Here I mean only the early registrants.",
+      "Editor: Then the defining clause should not be separated by commas."
+    ],
+    "vocab": [
+      [
+        "identify",
+        "ayırt etmek",
+        "определять",
+        "This detail helps identify the group."
+      ],
+      [
+        "registrant",
+        "kayıt yaptıran kişi",
+        "зарегистрировавшийся участник",
+        "Each early registrant received materials."
+      ],
+      [
+        "intended",
+        "amaçlanan",
+        "предполагаемый",
+        "Check the intended meaning."
+      ],
+      [
+        "punctuation",
+        "noktalama",
+        "пунктуация",
+        "Punctuation can affect meaning."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İlk cümle tüm öğrencilerin erken kaydolduğunu söyler mi?",
+          "Говорит ли первое предложение, что все записались рано?"
+        ],
+        [
+          "No, it identifies a subgroup."
+        ],
+        [
+          "Defining clause kapsamı sınırlar.",
+          "Определительное придаточное сужает группу."
+        ],
+        [
+          "No, it identifies a subgroup.",
+          "Yes, every student did.",
+          "It gives no group information."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Editör neyi önce kontrol ediyor?",
+          "Что редактор проверяет сначала?"
+        ],
+        [
+          "The intended meaning"
+        ],
+        [
+          "Noktalama amaçlanan anlamı yansıtmalı.",
+          "Пунктуация должна отражать смысл."
+        ],
+        [
+          "The intended meaning",
+          "The clause length only",
+          "The number of tutors only"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The hall, ___ opened last year, is accessible.",
+          "Дополните: The hall, ___ opened last year, is accessible."
+        ],
+        [
+          "which"
+        ],
+        [
+          "Non-defining nesne yan cümlesinde which.",
+          "В добавочном о предмете используется which."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: My sister, ___ lives in York, is visiting.",
+          "Дополните: My sister, ___ lives in York, is visiting."
+        ],
+        [
+          "who"
+        ],
+        [
+          "Kişi için non-defining who.",
+          "Для человека в добавочном — who."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The hall, that opened last year, is accessible.",
+      "The hall, which opened last year, is accessible.",
+      "Virgüllü non-defining yapıda that kullanılmaz.",
+      "В добавочном с запятыми нельзя that."
+    ],
+    "writing": [
+      {
+        "tr": "Bir grubu sınırlandıran cümle ve ek bilgi veren cümle yaz. Virgülün neden farklı olduğunu açıkla.",
+        "ru": "Напишите предложение, ограничивающее группу, и предложение с добавочной информацией. Объясните запятые.",
+        "model": "The volunteers who arrived early set up the room. Lina, who coordinates the team, checked the entrance. The first clause selects some volunteers; the second adds information about Lina.",
+        "feedback_tr": "Kişiler hakkında anlamı noktalama değiştirmesin.",
+        "feedback_ru": "Не допускайте непреднамеренного изменения смысла пунктуацией."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A college newsletter reports on two workshops. In the first sentence, 'The students who registered early received printed materials', the relative clause identifies a particular group; it does not say that all students registered early. In a later sentence, 'The tutors, who had prepared the materials, stayed for questions', the commas present the preparation as extra information about the tutors already being discussed. The editor checks the intended meaning with the writer before adding punctuation. She does not insert commas simply because the clause is long or because the writer pauses when reading aloud.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "academic-paragraph",
+    "title": [
+      "Kanıtlı bir paragraf kurma",
+      "Параграф с аргументами"
+    ],
+    "outcome": [
+      "İddia, örnek ve sınırlamayı tek paragrafta bağlayabilirim.",
+      "Могу связать тезис, пример и ограничение в абзаце."
+    ],
+    "rule": [
+      "Bir paragrafta iddiayı kapsamıyla tanımla, destekleyici ayrıntı ver, ayrıntının iddiayla ilişkisini açıkla. Therefore sonuç, however karşıtlık kurar. Bağlaç eklemek eksik kanıtı tamamlamaz.",
+      "В абзаце определите масштаб тезиса, приведите опору и объясните её связь с выводом. Therefore обозначает следствие, however — контраст. Союзы не заменяют отсутствующее доказательство."
+    ],
+    "form": "Claim → evidence → interpretation → limitation",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The findings suggest a possible benefit.",
+        "Bulgular olası bir yarara işaret ediyor.",
+        "Данные указывают на возможную пользу."
+      ],
+      [
+        "However, the comparison is limited.",
+        "Ancak karşılaştırma sınırlı.",
+        "Однако сравнение ограничено."
+      ],
+      [
+        "Further observation is needed.",
+        "Daha fazla gözlem gerekiyor.",
+        "Нужны дальнейшие наблюдения."
+      ]
+    ],
+    "reading": "A fictional school compares two ways of running a reading club. During a four-week trial, the group with shorter, more frequent meetings completed more discussion tasks. However, the groups contained different students and did not read the same texts. A careful report can describe the observed difference, but it cannot confidently attribute that difference to meeting frequency alone. The writer therefore suggests repeating the comparison with more similar conditions. This does not make the first trial useless: it provides a question worth investigating and shows which practical details should be recorded more consistently next time.",
+    "dialogue": [
+      "Student: Can I write that short meetings caused better learning?",
+      "Tutor: Not from this comparison alone.",
+      "Student: What can I say instead?",
+      "Tutor: Describe the difference and explain the limitations."
+    ],
+    "vocab": [
+      [
+        "attribute",
+        "bağlamak",
+        "приписывать",
+        "Do not attribute the change to one factor alone."
+      ],
+      [
+        "frequency",
+        "sıklık",
+        "частота",
+        "Meeting frequency changed."
+      ],
+      [
+        "observation",
+        "gözlem",
+        "наблюдение",
+        "The observation raises a useful question."
+      ],
+      [
+        "consistently",
+        "tutarlı biçimde",
+        "последовательно",
+        "Record conditions consistently."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Hangi sonuç destekleniyor?",
+          "Какой вывод поддерживается?"
+        ],
+        [
+          "One group completed more tasks during the trial."
+        ],
+        [
+          "Gözlem nedensel genellemeden daha dardır.",
+          "Наблюдение уже причинного обобщения."
+        ],
+        [
+          "One group completed more tasks during the trial.",
+          "Short meetings always improve learning.",
+          "Both groups read identical texts."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "İlk deneme neden değersiz değil?",
+          "Почему первая проба не бесполезна?"
+        ],
+        [
+          "It identifies a question and recording needs."
+        ],
+        [
+          "Sınırlı veri sonraki çalışmayı yönlendirebilir.",
+          "Ограниченные данные помогают следующей работе."
+        ],
+        [
+          "It identifies a question and recording needs.",
+          "It proves every explanation.",
+          "It removes the need for further work."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: The findings ___ a possible benefit. (suggest)",
+          "Дополните: The findings ___ a possible benefit. (suggest)"
+        ],
+        [
+          "suggest"
+        ],
+        [
+          "Çoğul findings ile yalın suggest.",
+          "С множественным findings используется suggest."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: ___, the groups read different texts. (karşıtlık)",
+          "Дополните: ___, the groups read different texts. (контраст)"
+        ],
+        [
+          "However"
+        ],
+        [
+          "However önceki çıkarımı sınırlar.",
+          "However ограничивает предыдущий вывод."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The trial proves the method always works.",
+      "The trial suggests a possible benefit under these conditions.",
+      "Kanıtın kapsamını aşan always/proves kullanımından kaçın.",
+      "Избегайте always/proves за пределами данных."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir karşılaştırma için 120–150 sözcüklük paragraf yaz: gözlem, yorum ve iki sınırlama.",
+        "ru": "Напишите абзац 120–150 слов о вымышленном сравнении: наблюдение, интерпретация и два ограничения.",
+        "model": "The shorter sessions were associated with more completed tasks. However, the participants and texts differed. The result suggests a useful question rather than proving that frequency caused the change.",
+        "feedback_tr": "Modeldeki ayrımı tam paragrafta kanıt ve açıklamayla geliştir.",
+        "feedback_ru": "Разверните различие из модели, добавив опору и пояснение."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A fictional school compares two ways of running a reading club. During a four-week trial, the group with shorter, more frequent meetings completed more discussion tasks. However, the groups contained different students and did not read the same texts. A careful report can describe the observed difference, but it cannot confidently attribute that difference to meeting frequency alone. The writer therefore suggests repeating the comparison with more similar conditions. This does not make the first trial useless: it provides a question worth investigating and shows which practical details should be recorded more consistently next time.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "negotiating-scope",
+    "title": [
+      "Proje kapsamı üzerinde uzlaşma",
+      "Согласование объёма проекта"
+    ],
+    "outcome": [
+      "İstek, kısıt ve teslim edilebilir kapsamı uzlaştırabilirim.",
+      "Могу согласовать пожелания, ограничения и выполнимый объём."
+    ],
+    "rule": [
+      "Provided that/as long as koşul getirir. Unless olumsuz koşuldur; otomatik olarak ikinci bir not ekleme. Koşullu teklif verirken neyin dahil olduğunu ve sonraya kaldığını açıkça söyle.",
+      "Provided that/as long as вводят условие. Unless — отрицательное условие; не добавляйте not автоматически. В условном предложении ясно определяйте включённый и отложенный объём."
+    ],
+    "form": "provided that / as long as / unless",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "We can include it provided that the deadline moves.",
+        "Son tarih değişirse bunu dahil edebiliriz.",
+        "Можем включить это при переносе срока."
+      ],
+      [
+        "We will not proceed unless the checks pass.",
+        "Kontroller geçmeden ilerlemeyeceğiz.",
+        "Не продолжим, если проверки не пройдут."
+      ],
+      [
+        "The first version will cover three tasks.",
+        "İlk sürüm üç görevi kapsayacak.",
+        "Первая версия охватит три задачи."
+      ]
+    ],
+    "reading": "A charity asks a designer to add several features to an event website one week before launch. The designer explains that ticket information and accessible navigation are already in scope, but a new discussion forum would require moderation and privacy work. She offers to add a simple contact form provided that someone is responsible for answering it. The team agrees to postpone the forum. They record the decision, the reason and the owner of the contact inbox. This makes the compromise reviewable and prevents a polite conversation from becoming an unclear promise to deliver everything.",
+    "dialogue": [
+      "Client: Can we add a forum before launch?",
+      "Designer: Not safely within this scope.",
+      "Client: Could we add a contact form instead?",
+      "Designer: Yes, provided that someone owns the inbox."
+    ],
+    "vocab": [
+      [
+        "scope",
+        "kapsam",
+        "объём работ",
+        "The forum is outside the current scope."
+      ],
+      [
+        "moderation",
+        "içerik denetimi",
+        "модерация",
+        "A forum requires moderation."
+      ],
+      [
+        "compromise",
+        "uzlaşma",
+        "компромисс",
+        "They record the compromise."
+      ],
+      [
+        "responsibility",
+        "sorumluluk",
+        "ответственность",
+        "Assign responsibility for the inbox."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Forum neden basit ek özellik sayılmıyor?",
+          "Почему форум не считают простым дополнением?"
+        ],
+        [
+          "It needs moderation and privacy work."
+        ],
+        [
+          "Ek sorumluluklar kapsamı değiştirir.",
+          "Дополнительные обязанности меняют объём."
+        ],
+        [
+          "It needs moderation and privacy work.",
+          "It has no users by definition.",
+          "It cannot exist on websites."
+        ]
+      ],
+      [
+        "mc",
+        [
+          "İletişim formunun koşulu ne?",
+          "Каково условие контактной формы?"
+        ],
+        [
+          "Someone must answer its messages."
+        ],
+        [
+          "Owner atanması somut koşuldur.",
+          "Назначение ответственного — конкретное условие."
+        ],
+        [
+          "Someone must answer its messages.",
+          "All checks must be removed.",
+          "The forum must launch first."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We can include it provided ___ someone answers it.",
+          "Дополните: We can include it provided ___ someone answers it."
+        ],
+        [
+          "that"
+        ],
+        [
+          "Provided that koşul kalıbıdır.",
+          "Provided that вводит условие."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: We will not proceed ___ the checks pass.",
+          "Дополните: We will not proceed ___ the checks pass."
+        ],
+        [
+          "unless"
+        ],
+        [
+          "Unless = gerekli koşul gerçekleşmezse.",
+          "Unless задаёт необходимое условие."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Unless the checks do not pass, we will stop. (kontroller geçmezse duracağız demek için)",
+      "If the checks do not pass, we will stop.",
+      "Unless anlamını ikinci olumsuzla tersine çevirme.",
+      "Не меняйте смысл unless вторым отрицанием."
+    ],
+    "writing": [
+      {
+        "tr": "Bir müşteriye kapsam yanıtı yaz: mevcut işler, yeni isteğin etkisi, koşullu alternatif ve ertelenen iş.",
+        "ru": "Напишите ответ клиенту: текущие задачи, влияние запроса, условная альтернатива и отложенная работа.",
+        "model": "The current version covers booking information. A forum needs additional moderation work. We can add a contact form provided that a team member handles replies. We suggest reviewing the forum after launch.",
+        "feedback_tr": "Sınırı açıkça belirtirken uygulanabilir alternatif ver.",
+        "feedback_ru": "При ясных границах предложите выполнимую альтернативу."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A charity asks a designer to add several features to an event website one week before launch. The designer explains that ticket information and accessible navigation are already in scope, but a new discussion forum would require moderation and privacy work. She offers to add a simple contact form provided that someone is responsible for answering it. The team agrees to postpone the forum. They record the decision, the reason and the owner of the contact inbox. This makes the compromise reviewable and prevents a polite conversation from becoming an unclear promise to deliver everything.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "register-and-tone",
+    "title": [
+      "Resmiyet ve tonu uyarlama",
+      "Адаптация регистра и тона"
+    ],
+    "outcome": [
+      "Aynı isteği farklı alıcılara uygun biçimde yazabilirim.",
+      "Могу адаптировать одну просьбу к разным адресатам."
+    ],
+    "rule": [
+      "Resmiyet yalnızca uzun sözcük seçmek değildir. Alıcıyla ilişki, amaç, kanal ve olası etki önemlidir. Could you ve I would appreciate daha dolaylı olabilir; aşırı dolaylılık da görevi belirsizleştirebilir.",
+      "Регистр зависит не только от длины слов, но и от отношений, цели, канала и последствий. Could you и I would appreciate смягчают просьбу; чрезмерная косвенность может скрыть задачу."
+    ],
+    "form": "Please send … / Could you send …? / I would appreciate …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Could you send the revised file by noon?",
+        "Güncellenmiş dosyayı öğlene kadar gönderir misiniz?",
+        "Не могли бы вы отправить исправленный файл к полудню?"
+      ],
+      [
+        "Thanks for checking this so quickly.",
+        "Bu kadar çabuk kontrol ettiğin için teşekkürler.",
+        "Спасибо за быструю проверку."
+      ],
+      [
+        "Please let me know if the deadline is not workable.",
+        "Son tarih uygun değilse lütfen haber verin.",
+        "Сообщите, если срок невыполним."
+      ]
+    ],
+    "reading": "An editor needs a corrected caption before a page can be published. To a close colleague, she writes a short message asking for the update by noon. To a new external contributor, she adds the context, the requested change and a clear deadline, then invites them to flag any difficulty. Both messages are polite and specific. Neither hides the deadline behind vague phrases such as 'whenever you have a moment' when a same-day response is actually necessary. The editor checks that a reader can identify the action without guessing what the sender really means.",
+    "dialogue": [
+      "Editor: Could you update the caption by noon?",
+      "Contributor: I can send it by one. Would that work?",
+      "Editor: Yes, provided I know by eleven.",
+      "Contributor: I’ll confirm this morning."
+    ],
+    "vocab": [
+      [
+        "caption",
+        "görsel açıklaması",
+        "подпись к изображению",
+        "The caption needs a correction."
+      ],
+      [
+        "contributor",
+        "katkı sağlayan kişi",
+        "автор материала",
+        "Ask the contributor for an update."
+      ],
+      [
+        "workable",
+        "uygulanabilir",
+        "выполнимый",
+        "Is this deadline workable?"
+      ],
+      [
+        "vague",
+        "belirsiz",
+        "расплывчатый",
+        "Avoid a vague deadline."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İki mesajın ortak özelliği ne?",
+          "Что общего у двух сообщений?"
+        ],
+        [
+          "A specific polite request"
+        ],
+        [
+          "Resmiyet farklı olsa da açıklık korunur.",
+          "При разном регистре сохраняется ясность."
+        ],
+        [
+          "A specific polite request",
+          "Identical length",
+          "No deadline"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Whenever you have a moment ne zaman yanıltıcı olabilir?",
+          "Когда whenever you have a moment вводит в заблуждение?"
+        ],
+        [
+          "When a same-day response is necessary"
+        ],
+        [
+          "İfade gerçek aciliyeti saklayabilir.",
+          "Фраза может скрыть срочность."
+        ],
+        [
+          "When a same-day response is necessary",
+          "When there is no deadline",
+          "When the message is truly optional"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I would ___ an update by noon.",
+          "Дополните: I would ___ an update by noon."
+        ],
+        [
+          "appreciate"
+        ],
+        [
+          "Would appreciate dolaylı istektir.",
+          "Would appreciate — косвенная просьба."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Could you ___ the revised file? (send)",
+          "Дополните: Could you ___ the revised file? (send)"
+        ],
+        [
+          "send"
+        ],
+        [
+          "Could sonrasında yalın fiil.",
+          "После could — исходная форма."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Send it whenever. (bugün öğlene kadar gerekiyorsa)",
+      "Could you send it by noon today?",
+      "Kibarlık için gerçek son tarihi gizleme.",
+      "Не скрывайте настоящий срок ради вежливости."
+    ],
+    "writing": [
+      {
+        "tr": "Aynı dosya isteğini bir arkadaşına ve yeni bir iş ortağına iki ayrı mesajla yaz. İkisinde de tarih açık olsun.",
+        "ru": "Напишите одну просьбу другу и новому партнёру двумя сообщениями, в обоих укажите срок.",
+        "model": "Hi Jo, could you send the file by noon? Thanks! Dear Ms Lee, we need the revised file for today’s layout. Could you send it by noon? Please let me know if this is not possible.",
+        "feedback_tr": "Ton farklı, istek ve son tarih tutarlı olmalı.",
+        "feedback_ru": "Тон разный, действие и срок одинаково ясны."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "An editor needs a corrected caption before a page can be published. To a close colleague, she writes a short message asking for the update by noon. To a new external contributor, she adds the context, the requested change and a clear deadline, then invites them to flag any difficulty. Both messages are polite and specific. Neither hides the deadline behind vague phrases such as 'whenever you have a moment' when a same-day response is actually necessary. The editor checks that a reader can identify the action without guessing what the sender really means.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "data-summary",
+    "title": [
+      "Veriyi temkinli özetleme",
+      "Осторожное описание данных"
+    ],
+    "outcome": [
+      "Sayıları doğru kapsamla karşılaştırıp sınırlamayı belirtebilirim.",
+      "Могу сравнить числа с правильным масштабом и отметить ограничения."
+    ],
+    "rule": [
+      "Increase by değişim miktarı, increase to yeni son düzeyi verir. Twice as many oran karşılaştırmasıdır. Yüzde puan ile yüzde artış aynı değildir. Hesapları ve paydaları belirt; dil tek başına istatistiksel çıkarım doğrulamaz.",
+      "Increase by — величина изменения, increase to — конечный уровень. Twice as many — отношение. Процентные пункты не равны процентному росту. Уточняйте расчёт и знаменатель; язык не подтверждает статистический вывод."
+    ],
+    "form": "increased from … to … / rose by … / twice as many",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "Attendance rose from forty to sixty.",
+        "Katılım kırktan altmışa çıktı.",
+        "Посещаемость выросла с сорока до шестидесяти."
+      ],
+      [
+        "It increased by twenty people.",
+        "Yirmi kişi arttı.",
+        "Она выросла на двадцать человек."
+      ],
+      [
+        "The data cover two events only.",
+        "Veriler yalnızca iki etkinliği kapsıyor.",
+        "Данные охватывают только два события."
+      ]
+    ],
+    "reading": "A fictional community club records attendance at two events. Forty people attended the first, and sixty attended the second. This is an increase of twenty people, or fifty per cent relative to the first event. The organiser also notes that the second event was free and held on a weekend, while the first charged a small fee on a weekday. She reports the rise accurately but does not claim that a new poster caused it. More than one condition changed, and two events are not enough to establish a reliable long-term trend.",
+    "dialogue": [
+      "Organiser: Attendance increased to sixty.",
+      "Member: So it increased by sixty?",
+      "Organiser: No, by twenty, from forty.",
+      "Member: And the different fee might have mattered too."
+    ],
+    "vocab": [
+      [
+        "relative to",
+        "-e göre",
+        "относительно",
+        "The change is measured relative to the first event."
+      ],
+      [
+        "trend",
+        "eğilim",
+        "тенденция",
+        "Two events do not establish a trend."
+      ],
+      [
+        "attendance",
+        "katılım",
+        "посещаемость",
+        "Attendance rose to sixty."
+      ],
+      [
+        "condition",
+        "koşul",
+        "условие",
+        "More than one condition changed."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Katılım kaç kişi arttı?",
+          "На сколько человек выросла посещаемость?"
+        ],
+        [
+          "Twenty"
+        ],
+        [
+          "60−40=20.",
+          "60−40=20."
+        ],
+        [
+          "Twenty",
+          "Sixty",
+          "Forty"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Poster etkisi neden kanıtlanmıyor?",
+          "Почему эффект плаката не доказан?"
+        ],
+        [
+          "Several conditions changed."
+        ],
+        [
+          "Karşılaştırmada tek değişken yok.",
+          "В сравнении изменился не один фактор."
+        ],
+        [
+          "Several conditions changed.",
+          "There was no increase.",
+          "The numbers are identical."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Attendance rose ___ forty to sixty.",
+          "Дополните: Attendance rose ___ forty to sixty."
+        ],
+        [
+          "from"
+        ],
+        [
+          "Başlangıç from, son to.",
+          "Начало — from, конец — to."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: It increased ___ twenty people.",
+          "Дополните: It increased ___ twenty people."
+        ],
+        [
+          "by"
+        ],
+        [
+          "Değişim miktarı by ile verilir.",
+          "Величина изменения вводится by."
+        ]
+      ]
+    ],
+    "mistake": [
+      "Attendance increased by sixty, from forty to sixty.",
+      "Attendance increased by twenty, from forty to sixty.",
+      "Son değerle artış miktarını karıştırma.",
+      "Не путайте конечное значение и прирост."
+    ],
+    "writing": [
+      {
+        "tr": "40’tan 60’a çıkan kurgusal katılımı üç biçimde anlat ve iki koşul farkını sınırlama olarak ekle.",
+        "ru": "Опишите рост с 40 до 60 тремя способами и добавьте различия условий как ограничение.",
+        "model": "Attendance rose from forty to sixty, an increase of twenty people or fifty per cent. However, the second event was free and held at the weekend, so the increase cannot be attributed to the poster alone.",
+        "feedback_tr": "Artış yüzdesinin ilk sayı üzerinden hesaplandığını kontrol et.",
+        "feedback_ru": "Проверьте, что процент роста рассчитан от исходного числа."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A fictional community club records attendance at two events. Forty people attended the first, and sixty attended the second. This is an increase of twenty people, or fifty per cent relative to the first event. The organiser also notes that the second event was free and held on a weekend, while the first charged a small fee on a weekday. She reports the rise accurately but does not claim that a new poster caused it. More than one condition changed, and two events are not enough to establish a reliable long-term trend.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "reported-requests",
+    "title": [
+      "İstek ve uyarıyı dolaylı aktarma",
+      "Косвенная передача просьб и предупреждений"
+    ],
+    "outcome": [
+      "Bir isteği, tavsiyeyi ve uyarıyı uygun fiille aktarabilirim.",
+      "Могу передать просьбу, совет и предупреждение с подходящим глаголом."
+    ],
+    "rule": [
+      "Ask/tell + kişi + to do; warn + kişi + not to do yapılarını öğren. Suggest + -ing veya suggest that … kullanılabilir; suggest someone to do çoğu standart kullanımda uygun değildir. Raporlama fiili niyeti değiştirmemeli.",
+      "Усвойте ask/tell + человек + to do и warn + человек + not to do. Suggest принимает -ing или that-придаточное; suggest someone to do обычно не подходит. Глагол передачи не должен менять намерение."
+    ],
+    "form": "asked us to / warned us not to / suggested checking",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "She asked us to wait.",
+        "Beklememizi istedi.",
+        "Она попросила нас подождать."
+      ],
+      [
+        "He warned me not to open the link.",
+        "Bağlantıyı açmamam için uyardı.",
+        "Он предупредил меня не открывать ссылку."
+      ],
+      [
+        "They suggested checking the address.",
+        "Adresi kontrol etmeyi önerdiler.",
+        "Они предложили проверить адрес."
+      ]
+    ],
+    "reading": "Before a volunteer trip, the coordinator asked everyone to confirm their arrival time. She suggested sharing only the information needed for transport, rather than posting full travel documents in the group chat. A participant later reported that she had 'ordered everyone to send passport copies'. The coordinator corrected this summary: she had requested arrival times and specifically warned people not to share unnecessary private documents. The group updated the message so that practical instructions and privacy advice were represented accurately. They also kept a link to the original announcement for anyone who needed to check the wording.",
+    "dialogue": [
+      "Participant: Did you tell us to send document copies?",
+      "Coordinator: No. I asked for arrival times.",
+      "Participant: What did you say about documents?",
+      "Coordinator: I warned people not to share unnecessary copies."
+    ],
+    "vocab": [
+      [
+        "coordinator",
+        "koordinatör",
+        "координатор",
+        "The coordinator sent instructions."
+      ],
+      [
+        "wording",
+        "ifade biçimi",
+        "формулировка",
+        "Check the original wording."
+      ],
+      [
+        "unnecessary",
+        "gereksiz",
+        "ненужный",
+        "Do not share unnecessary documents."
+      ],
+      [
+        "represent",
+        "doğru yansıtmak",
+        "представлять",
+        "Represent the request accurately."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Gerçekte hangi bilgi istendi?",
+          "Какую информацию запросили на самом деле?"
+        ],
+        [
+          "Arrival times"
+        ],
+        [
+          "Aktarılan mesaj ilk duyuruyla çelişiyor.",
+          "Пересказ противоречит объявлению."
+        ],
+        [
+          "Arrival times",
+          "Passport copies",
+          "Full travel documents"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Neden ilk duyuru bağlantısı tutuluyor?",
+          "Зачем сохраняют ссылку на объявление?"
+        ],
+        [
+          "To allow checking the wording"
+        ],
+        [
+          "Kaynak metin doğrulamayı kolaylaştırır.",
+          "Оригинал позволяет проверить формулировку."
+        ],
+        [
+          "To allow checking the wording",
+          "To collect private documents",
+          "To hide the correction"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: She asked us ___ wait.",
+          "Дополните: She asked us ___ wait."
+        ],
+        [
+          "to"
+        ],
+        [
+          "Ask + kişi + to do.",
+          "Ask + человек + to do."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: They suggested ___ the address. (check)",
+          "Дополните: They suggested ___ the address. (check)"
+        ],
+        [
+          "checking"
+        ],
+        [
+          "Suggest + -ing kullanılır.",
+          "После suggest возможно -ing."
+        ]
+      ]
+    ],
+    "mistake": [
+      "She suggested us to check.",
+      "She suggested that we check.",
+      "Suggest that … veya suggest checking kullan.",
+      "Используйте suggest that … или suggest checking."
+    ],
+    "writing": [
+      {
+        "tr": "Üç farklı duyuruyu aktar: bir istek, bir uyarı ve bir öneri. Anlamlarını değiştirme.",
+        "ru": "Передайте три объявления: просьбу, предупреждение и предложение, сохраняя смысл.",
+        "model": "The organiser asked us to arrive early. She warned us not to leave bags unattended. She suggested bringing a reusable bottle.",
+        "feedback_tr": "Raporlama fiili ile özgün niyet örtüşmeli.",
+        "feedback_ru": "Глагол передачи должен соответствовать исходному намерению."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "Before a volunteer trip, the coordinator asked everyone to confirm their arrival time. She suggested sharing only the information needed for transport, rather than posting full travel documents in the group chat. A participant later reported that she had 'ordered everyone to send passport copies'. The coordinator corrected this summary: she had requested arrival times and specifically warned people not to share unnecessary private documents. The group updated the message so that practical instructions and privacy advice were represented accurately. They also kept a link to the original announcement for anyone who needed to check the wording.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "ethical-review",
+    "title": [
+      "Bir kararın taraflarını değerlendirme",
+      "Оценка сторон решения"
+    ],
+    "outcome": [
+      "Bir kararın farklı kişilere etkisini dengeli tartışabilirim.",
+      "Могу взвешенно обсудить влияние решения на разных людей."
+    ],
+    "rule": [
+      "On the one hand/on the other hand iki bakış açısını düzenler; biri diğerinin aynısı olmamalı. Whereas karşıt cümlecikleri bağlar. Sonuçta hangi ölçüte öncelik verdiğini açıkla; iki tarafı sıralamak tek başına değerlendirme değildir.",
+      "On the one hand/on the other hand организуют разные стороны. Whereas связывает контрастные придаточные. В выводе объясните приоритет критерия: перечисление сторон ещё не оценка."
+    ],
+    "form": "On the one hand … / whereas … / On balance …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The change saves time, whereas the old system offers more personal help.",
+        "Değişiklik zaman kazandırırken eski sistem daha kişisel yardım sunuyor.",
+        "Изменение экономит время, тогда как старая система даёт больше личной помощи."
+      ],
+      [
+        "On balance, a gradual change seems preferable.",
+        "Genel değerlendirmede kademeli değişim daha uygun görünüyor.",
+        "В целом постепенный переход кажется предпочтительнее."
+      ],
+      [
+        "We need to consider who may be excluded.",
+        "Kimlerin dışarıda kalabileceğini düşünmeliyiz.",
+        "Нужно учесть, кто может оказаться исключён."
+      ]
+    ],
+    "reading": "A town office proposes moving all appointments to an online system. Supporters say the change could reduce waiting and make booking available outside office hours. Others point out that some residents lack reliable internet access or need help reading forms. The debate is not simply between progress and resistance: each side identifies a different practical need. A review group recommends an online option alongside telephone support during an initial period. They will track who uses each route and whether anyone has difficulty obtaining an appointment. The group plans to revisit the balance after evidence has been collected rather than assuming that equal availability on a website means equal access in practice.",
+    "dialogue": [
+      "Member A: Online booking would be convenient.",
+      "Member B: Yes, whereas some residents still need telephone help.",
+      "Member A: Could both routes remain available initially?",
+      "Member B: That would let us compare access fairly."
+    ],
+    "vocab": [
+      [
+        "excluded",
+        "dışarıda bırakılmış",
+        "исключённый",
+        "Some residents could be excluded."
+      ],
+      [
+        "gradual",
+        "kademeli",
+        "постепенный",
+        "A gradual change may be preferable."
+      ],
+      [
+        "resistance",
+        "direnç",
+        "сопротивление",
+        "Do not reduce every concern to resistance."
+      ],
+      [
+        "reliable",
+        "güvenilir",
+        "надёжный",
+        "Not everyone has reliable internet."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "İnceleme grubu ne öneriyor?",
+          "Что предлагает рабочая группа?"
+        ],
+        [
+          "Online booking with initial telephone support"
+        ],
+        [
+          "Öneri iki ihtiyacı birlikte ele alır.",
+          "Предложение учитывает обе потребности."
+        ],
+        [
+          "Online booking with initial telephone support",
+          "Immediate removal of all support",
+          "No booking system at all"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Hangi varsayımı reddediyor?",
+          "Какое предположение отвергают?"
+        ],
+        [
+          "Website availability always means equal access"
+        ],
+        [
+          "Biçimsel erişim pratik erişimle aynı değil.",
+          "Формальная доступность не равна фактической."
+        ],
+        [
+          "Website availability always means equal access",
+          "Online booking may save time",
+          "People have different needs"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: Online booking saves time, ___ phone support helps some users. (iki tarafı karşılaştır)",
+          "Дополните: Online booking saves time, ___ phone support helps some users. (сравните стороны)"
+        ],
+        [
+          "whereas"
+        ],
+        [
+          "Whereas karşıt cümlecikleri bağlar.",
+          "Whereas соединяет противопоставленные части."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: On ___, a gradual change seems preferable.",
+          "Дополните: On ___, a gradual change seems preferable."
+        ],
+        [
+          "balance"
+        ],
+        [
+          "On balance genel değerlendirme verir.",
+          "On balance вводит итоговую оценку."
+        ]
+      ]
+    ],
+    "mistake": [
+      "On the other hand, it is also convenient. (karşı görüş diye)",
+      "On the other hand, some users need support.",
+      "İki taraf gerçekten farklı gerekçeler sunmalı.",
+      "Стороны должны содержать разные аргументы."
+    ],
+    "writing": [
+      {
+        "tr": "Bir hizmetin dijitalleşmesi üzerine 140–180 sözcük yaz: iki yarar, erişim riski ve değerlendirme planı.",
+        "ru": "Напишите 140–180 слов о цифровизации услуги: две выгоды, риск доступа и план оценки.",
+        "model": "Online access may save time and allow booking after work. However, some residents need help. A gradual change with telephone support would allow the office to compare access before removing alternatives.",
+        "feedback_tr": "Sonuçta neden o dengeyi seçtiğini açıkla; model kısa bir iskelettir.",
+        "feedback_ru": "Объясните выбор баланса; модель лишь краткая схема."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "A town office proposes moving all appointments to an online system. Supporters say the change could reduce waiting and make booking available outside office hours. Others point out that some residents lack reliable internet access or need help reading forms. The debate is not simply between progress and resistance: each side identifies a different practical need. A review group recommends an online option alongside telephone support during an initial period. They will track who uses each route and whether anyone has difficulty obtaining an appointment. The group plans to revisit the balance after evidence has been collected rather than assuming that equal availability on a website means equal access in practice.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "article-summary",
+    "title": [
+      "Bir makaleyi farklı okura uyarlama",
+      "Адаптация статьи для другого читателя"
+    ],
+    "outcome": [
+      "Teknik bir açıklamayı ana anlamını koruyarak sadeleştirebilirim.",
+      "Могу упростить объяснение, сохранив основной смысл."
+    ],
+    "rule": [
+      "Mediation bir metni yalnız çevirmek değil, alıcı için anlamı erişilebilir kılmaktır. Uzun isim gruplarını aç, önemli terimi tanımla ve sınırı koru. Daha kolay dil kullanmak belirsizliği silmek anlamına gelmez.",
+      "Медиация — не только перевод, но и доступное объяснение адресату. Разверните длинные именные группы, поясните ключевой термин, сохраните ограничения. Простой язык не должен убирать неопределённость."
+    ],
+    "form": "In other words … / This means … / It does not mean …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "The result applies only to this sample.",
+        "Sonuç yalnız bu örnekleme uygulanır.",
+        "Результат относится только к этой выборке."
+      ],
+      [
+        "In other words, the comparison is limited.",
+        "Başka deyişle karşılaştırma sınırlı.",
+        "Иными словами, сравнение ограничено."
+      ],
+      [
+        "It does not mean that every user will benefit.",
+        "Bu, her kullanıcının yararlanacağı anlamına gelmez.",
+        "Это не значит, что выиграет каждый пользователь."
+      ]
+    ],
+    "reading": "An article describes a fictional trial of clearer signs in a museum. Visitors following one route made fewer wrong turns after the signs were changed. However, the trial covered only a quiet weekday and one section of the building. A volunteer prepares a short explanation for families planning a visit. She says that the new signs seemed helpful in the tested area, but that busy weekends and other floors were not studied. She avoids replacing this with 'nobody will get lost now'. Her version is shorter and uses everyday vocabulary, while preserving the original limits and the difference between an observed result and a guarantee.",
+    "dialogue": [
+      "Family member: Does the article say we cannot get lost?",
+      "Volunteer: No. The signs helped on one tested route.",
+      "Family member: What was not tested?",
+      "Volunteer: Busy weekends and the other floors."
+    ],
+    "vocab": [
+      [
+        "preserve",
+        "korumak",
+        "сохранять",
+        "Preserve the limit of the finding."
+      ],
+      [
+        "guarantee",
+        "garanti",
+        "гарантия",
+        "The result is not a guarantee."
+      ],
+      [
+        "route",
+        "güzergâh",
+        "маршрут",
+        "Only one route was tested."
+      ],
+      [
+        "clarity",
+        "açıklık",
+        "ясность",
+        "The new signs improved clarity."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Hangi koşul incelenmedi?",
+          "Какое условие не исследовали?"
+        ],
+        [
+          "Busy weekends"
+        ],
+        [
+          "Busy weekends kapsam dışındaydı.",
+          "Загруженные выходные не изучались."
+        ],
+        [
+          "Busy weekends",
+          "A quiet weekday",
+          "One route"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "İyi sadeleştirme neyi koruyor?",
+          "Что сохраняет хорошее упрощение?"
+        ],
+        [
+          "The limits of the result"
+        ],
+        [
+          "Özet daha kısa ama daha kesin olmamalı.",
+          "Краткость не должна усиливать уверенность."
+        ],
+        [
+          "The limits of the result",
+          "Every technical term unchanged",
+          "A promise nobody will get lost"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: In other ___, the comparison is limited.",
+          "Дополните: In other ___, the comparison is limited."
+        ],
+        [
+          "words"
+        ],
+        [
+          "In other words yeniden açıklamadır.",
+          "In other words вводит пояснение."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: This does not ___ everyone will benefit. (mean)",
+          "Дополните: This does not ___ everyone will benefit. (mean)"
+        ],
+        [
+          "mean"
+        ],
+        [
+          "Does not ardından yalın fiil.",
+          "После does not — исходная форма."
+        ]
+      ]
+    ],
+    "mistake": [
+      "The study proves nobody will get lost.",
+      "The study suggests the signs helped on the tested route.",
+      "Tek güzergâh bulgusunu herkese garantiye dönüştürme.",
+      "Не превращайте результат одного маршрута в гарантию для всех."
+    ],
+    "writing": [
+      {
+        "tr": "Metni İngilizceyi yeni öğrenen bir ziyaretçiye 80–100 sözcükle anlat. İki sınırlamayı koru.",
+        "ru": "Объясните текст посетителю с простым английским в 80–100 словах, сохранив два ограничения.",
+        "model": "The museum tried new signs on one route. People made fewer wrong turns on a quiet weekday. Other floors and busy weekends were not tested, so visitors may still need help.",
+        "feedback_tr": "Teknik sözcükleri azalt, kapsam sınırlarını azaltma.",
+        "feedback_ru": "Упростите термины, но не ограничения."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "An article describes a fictional trial of clearer signs in a museum. Visitors following one route made fewer wrong turns after the signs were changed. However, the trial covered only a quiet weekday and one section of the building. A volunteer prepares a short explanation for families planning a visit. She says that the new signs seemed helpful in the tested area, but that busy weekends and other floors were not studied. She avoids replacing this with 'nobody will get lost now'. Her version is shorter and uses everyday vocabulary, while preserving the original limits and the difference between an observed result and a guarantee.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  },
+  {
+    "slug": "regret-and-learning",
+    "title": [
+      "Pişmanlık ve öğrenilen ders",
+      "Сожаление и извлечённый урок"
+    ],
+    "outcome": [
+      "Geçmiş pişmanlığı ve gelecekteki davranışımı ayırabilirim.",
+      "Могу отделить сожаление о прошлом от будущего действия."
+    ],
+    "rule": [
+      "Wish/if only + past perfect geçmişe dönük pişmanlığı anlatır. Wish + past simple bugünkü istenmeyen duruma işaret edebilir. Would ile başkasının davranışının değişmesini isteme farklı anlam taşır.",
+      "Wish/if only + past perfect выражают сожаление о прошлом. Wish + past simple может описывать нежелательное настоящее. Wish + would часто относится к желаемому изменению поведения другого."
+    ],
+    "form": "I wish I had … / I wish I knew …",
+    "tip": [
+      "Kuralı ezberledikten sonra örnekleri değiştir: kişi, yer veya zamanı değiştir ama anlam ilişkisini koru.",
+      "После изучения правила измените лицо, место или время в примерах, сохраняя смысловые связи."
+    ],
+    "examples": [
+      [
+        "I wish I had asked earlier.",
+        "Keşke daha önce sorsaydım.",
+        "Жаль, что я не спросил(а) раньше."
+      ],
+      [
+        "I wish I knew the answer.",
+        "Keşke cevabı bilseydim.",
+        "Хотелось бы знать ответ."
+      ],
+      [
+        "Next time, I will ask for clarification.",
+        "Gelecek sefer açıklama isteyeceğim.",
+        "В следующий раз попрошу уточнить."
+      ]
+    ],
+    "reading": "At the end of a group project, Ravi feels frustrated because he agreed to a task without checking how much work it involved. He wishes he had asked more questions before accepting it. A colleague wishes she knew how to estimate the work better now. Their supervisor encourages them to separate regret from a practical next step: they can define the task, list assumptions and review the estimate together next time. The conversation does not remove the missed deadline, but it turns a general feeling of failure into a specific change they can try and evaluate.",
+    "dialogue": [
+      "Ravi: I wish I had asked about the workload.",
+      "Colleague: I wish I knew how to estimate it better.",
+      "Supervisor: What could you change next time?",
+      "Ravi: We could review the assumptions before agreeing."
+    ],
+    "vocab": [
+      [
+        "workload",
+        "iş yükü",
+        "объём работы",
+        "We underestimated the workload."
+      ],
+      [
+        "assumption",
+        "varsayım",
+        "предположение",
+        "List each assumption first."
+      ],
+      [
+        "estimate",
+        "tahmin etmek",
+        "оценивать",
+        "Estimate the work together."
+      ],
+      [
+        "clarification",
+        "açıklığa kavuşturma",
+        "уточнение",
+        "Ask for clarification before agreeing."
+      ]
+    ],
+    "checks": [
+      [
+        "mc",
+        [
+          "Ravi’nin pişmanlığı hangi zamanla ilgili?",
+          "К какому времени относится сожаление Рави?"
+        ],
+        [
+          "Before accepting the task"
+        ],
+        [
+          "Had asked geçmiş alternatifidir.",
+          "Had asked относится к прошлой альтернативе."
+        ],
+        [
+          "Before accepting the task",
+          "Only a plan for next year",
+          "An event that has not happened"
+        ]
+      ],
+      [
+        "mc",
+        [
+          "Önerilen somut değişim ne?",
+          "Какое изменение предлагают?"
+        ],
+        [
+          "Review assumptions before agreeing"
+        ],
+        [
+          "Duygudan uygulanabilir süreç adımına geçiliyor.",
+          "От чувства переходят к конкретной процедуре."
+        ],
+        [
+          "Review assumptions before agreeing",
+          "Pretend the deadline was met",
+          "Avoid every future project"
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I wish I ___ asked earlier.",
+          "Дополните: I wish I ___ asked earlier."
+        ],
+        [
+          "had"
+        ],
+        [
+          "Geçmiş pişmanlığı wish + past perfect.",
+          "Сожаление о прошлом: wish + past perfect."
+        ]
+      ],
+      [
+        "fill",
+        [
+          "Tamamla: I wish I ___ the answer now. (know)",
+          "Дополните: I wish I ___ the answer now. (know)"
+        ],
+        [
+          "knew"
+        ],
+        [
+          "Bugünkü varsayım için past biçim.",
+          "Для нынешнего желания — прошедшая форма."
+        ]
+      ]
+    ],
+    "mistake": [
+      "I wish I would have asked earlier.",
+      "I wish I had asked earlier.",
+      "Bu geçmiş pişmanlığında standart yapı had asked.",
+      "Для этого сожаления стандартно had asked."
+    ],
+    "writing": [
+      {
+        "tr": "Kurgusal bir proje için bir geçmiş pişmanlığı, bir bugünkü eksiklik ve bir sonraki adım yaz.",
+        "ru": "Для вымышленного проекта напишите сожаление о прошлом, нынешнюю трудность и следующий шаг.",
+        "model": "I wish I had clarified the task. I wish I knew how to estimate changes more accurately. Next time, I will review the assumptions with the team.",
+        "feedback_tr": "Geçmişi değiştirme isteğiyle bugünkü planı farklı kur.",
+        "feedback_ru": "Разделите желание изменить прошлое и нынешний план."
+      },
+      {
+        "tr": "Metindeki bilgiyi bir arkadaşına kendi cümlelerinle aktar. Kim, nerede ve ne yapıyor? Metinde olmayan bir ayrıntı ekleme.",
+        "ru": "Передайте другу информацию из текста своими словами: кто, где и что делает? Не добавляйте фактов.",
+        "model": "At the end of a group project, Ravi feels frustrated because he agreed to a task without checking how much work it involved. He wishes he had asked more questions before accepting it. A colleague wishes she knew how to estimate the work better now. Their supervisor encourages them to separate regret from a practical next step: they can define the task, list assumptions and review the estimate together next time. The conversation does not remove the missed deadline, but it turns a general feeling of failure into a specific change they can try and evaluate.",
+        "feedback_tr": "Model tek doğru cevap değildir. Kendi ifadeni kullan; olayları ve kişileri metne uygun tut.",
+        "feedback_ru": "Образец не является единственным ответом. Используйте свои слова, сохраняя факты и участников."
+      }
+    ]
+  }
+]

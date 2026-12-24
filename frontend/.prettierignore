@@ -1,0 +1,3 @@
+src/dev/fixtures/
+.next/
+src/lib/api/schema.d.ts

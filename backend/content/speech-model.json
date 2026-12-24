@@ -1,0 +1,10 @@
+{
+  "repository": "ggerganov/whisper.cpp",
+  "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+  "file": "ggml-base.en-q5_1.bin",
+  "sha256": "4baf70dd0d7c4247ba2b81fafd9c01005ac77c2f9ef064e00dcf195d0e2fdd2f",
+  "bytes": 59721011,
+  "runtime_revision": "2eeeba56e9edd762b4b38467bab96c2517163158",
+  "runtime_version": "1.8.3",
+  "license": "MIT"
+}

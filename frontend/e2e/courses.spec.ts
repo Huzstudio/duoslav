@@ -1,0 +1,91 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+import { register, onboard } from "./support/auth";
+import { closeDb, createLearner, setRole, signIn } from "./support/backend";
+
+test.afterAll(closeDb);
+test.beforeEach(() => test.skip(process.env.DUOSLAV_E2E_OFFICIAL_TESTS !== "true", "requires scripts/docker-e2e.sh's real expanded backend"));
+
+test("C1 provenance, dialogue rehearsal and private writing survive retry and independent review @mobile", async ({ page, browser, baseURL }, testInfo) => {
+  test.setTimeout(120_000);
+  await register(page);
+  await onboard(page);
+  const curriculum = await (await page.request.get("/api/v1/curriculum")).json();
+  const original = curriculum.lessons.filter((l: { id: string }) => l.id.startsWith("skills-"));
+  expect(original).toHaveLength(75);
+  for (const level of ["L0", "L1", "L2", "L3", "L4"]) expect(original.filter((l: { level: string }) => l.level === level)).toHaveLength(15);
+  const lesson = await (await page.request.get("/api/v1/lessons/skills-c1-capstone-briefing")).json();
+  expect(lesson.questions).toHaveLength(11);
+  expect(lesson.teaching.editorial_status).toBe("original_unreviewed");
+  expect(lesson.questions.every((q: Record<string, unknown>) => !("answers" in q) && !("explanation" in q))).toBe(true);
+  await page.goto("/lesson/skills-c1-capstone-briefing");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("C1 bütünleşik karar brifingi");
+  await expect(page.getByRole("heading", { name: "Başvuru kaynakları" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Council of Europe/ })).toHaveAttribute("href", /coe.int/);
+  await expect(page.getByRole("link", { name: "Sözlükte incele" }).first()).toHaveAttribute("href", /dictionary.cambridge.org/);
+  await page.getByRole("button", { name: "B yanıtlarını gizle" }).click();
+  await expect(page.getByText("B için kendi yanıtını oluştur").first()).toBeVisible();
+  await page.getByRole("button", { name: "B yanıt örneklerini göster" }).click();
+  await page.getByRole("link", { name: "Cevabını yaz", exact: true }).first().click();
+  await expect(page.getByRole("heading", { level: 1, name: "Yazma atölyesi" })).toBeVisible();
+  const text = `Synthetic writing ${Date.now()}: The portal trial should preserve a printed alternative. Current students value convenience, whereas potential learners may face access barriers. A named support contact should record unresolved requests. The recommendation should remain conditional on a review of who can use each route.`;
+  await page.getByLabel("Yazdığın metin", { exact: true }).fill(text);
+  const requests: Record<string, unknown>[] = [];
+  await page.route("**/api/v1/writing-submissions", async (route) => {
+    if (route.request().method() !== "POST") return route.continue();
+    requests.push(route.request().postDataJSON());
+    const actual = await route.fetch();
+    expect(actual.status()).toBe(200);
+    if (requests.length === 1) return route.abort("connectionreset");
+    return route.fulfill({ response: actual });
+  });
+  const before = await (await page.request.get("/api/v1/progress")).json();
+  await page.getByRole("button", { name: "İncelemeye gönder", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Tekrar dene", exact: true })).toBeVisible();
+  await expect(page.getByLabel("Yazdığın metin", { exact: true })).toHaveValue(text);
+  await page.getByRole("button", { name: "Tekrar dene", exact: true }).click();
+  await expect(page.getByRole("button", { name: "İncelemeye gönder", exact: true })).toBeDisabled();
+  expect(requests).toHaveLength(2);
+  expect(requests[0]).toEqual(requests[1]);
+  const mine = await (await page.request.get("/api/v1/writing-submissions")).json();
+  expect(mine.items).toHaveLength(1);
+  expect(mine.items[0]).toMatchObject({ text, status: "awaiting_human_review", xp_awarded: 0 });
+  const after = await (await page.request.get("/api/v1/progress")).json();
+  expect(after.xp).toBe(before.xp);
+  expect(after.completed_lesson_ids).toEqual(before.completed_lesson_ids);
+  const reviewer = await createLearner();
+  await setRole(reviewer.id, "admin");
+  const reviewContext = await browser.newContext();
+  await signIn(reviewContext, baseURL!, reviewer);
+  const staff = await reviewContext.newPage();
+  await staff.goto("/admin");
+  await staff.getByText("Yazı incelemeleri", { exact: true }).click();
+  const card = staff.getByTestId(`writing-review-${mine.items[0].id}`);
+  await expect(card.getByText(text, { exact: true })).toBeVisible();
+  await card.getByLabel("Güçlü yanlar", { exact: true }).fill("You clearly distinguish student preferences from access barriers.");
+  await card
+    .getByLabel("Geliştirilecek noktalar", { exact: true })
+    .fill("Develop the response to the requested length and explain how the review will be conducted.");
+  await card.getByLabel("Yeniden yazım örneği", { exact: true }).fill("The team should compare unresolved requests across both routes before wider adoption.");
+  await card.getByRole("button", { name: "Geri bildirimi kaydet" }).click();
+  await expect(card.getByText("Ekip üyesi inceledi")).toBeVisible();
+  await page.getByRole("button", { name: "Yenile", exact: true }).click();
+  await expect(page.getByText("You clearly distinguish student preferences from access barriers.")).toBeVisible();
+  const audit = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+  expect(audit.violations).toEqual([]);
+  await page.screenshot({ path: testInfo.outputPath("writing-reviewed.png"), fullPage: true, animations: "disabled" });
+  await reviewContext.close();
+});
+
+test("reading context stays visible during C1 questions and Russian teaching is localized @mobile", async ({ page, context, baseURL }, testInfo) => {
+  const learner = await createLearner("ru");
+  await signIn(context, baseURL!, learner);
+  await context.addCookies([{ name: "lingo_locale", value: "ru", url: baseURL! }]);
+  await page.goto("/lesson/skills-c1-qualified-claims");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ограничение утверждений силой данных");
+  await expect(page.getByRole("heading", { name: "Источники для изучения" })).toBeVisible();
+  await page.getByRole("button", { name: "Начать упражнения" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Каков главный результат правки?");
+  await expect(page.locator('section p[lang="en"]')).toContainText("A fictional evaluation compares attendance");
+  await page.screenshot({ path: testInfo.outputPath("c1-reading-ru.png"), fullPage: true, animations: "disabled" });
+});

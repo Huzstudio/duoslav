@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "model": "facebook/nllb-200-distilled-1.3B",
+  "revision": "7be3e24664b38ce1cac29b8aeed6911aa0cf0576",
+  "texts": {
+    "Good morning! What’s your name and where are you from?": {
+      "tr": "- Günaydın. Adın ne ve nerelisin?",
+      "ru": "Доброе утро! Как тебя зовут и откуда ты?"
+    },
+    "My name is Ali. I am from Turkey.": {
+      "tr": "Benim adım Ali. Ben Türkiye'denim.",
+      "ru": "Меня зовут Али. Я из Турции."
+    },
+    "Nice to meet you. Have you got any brothers or sisters?": {
+      "tr": "Tanıştığımıza memnun oldum. Kardeşlerin var mı?",
+      "ru": "Приятно познакомиться. У тебя есть братья или сестры?"
+    },
+    "Yes, I have got one brother. His name is Can.": {
+      "tr": "Evet, bir erkek kardeşim var. Adı Can.",
+      "ru": "Да, у меня есть брат. Его зовут Кан."
+    },
+    "Great. Can you speak English and German?": {
+      "tr": "- Harika, harika. İngilizce ve Almanca konuşabilir misin?",
+      "ru": "- Отлично. - Да. Вы говорите по-английски и по-немецки?"
+    },
+    "I can speak English, but I can’t speak German.": {
+      "tr": "İngilizce konuşabiliyorum ama Almanca konuşamıyorum.",
+      "ru": "Я могу говорить по-английски, но не по-немецки."
+    },
+    "Hello! What would you like?": {
+      "tr": "Merhaba! Merhaba! - Ne alırdınız?",
+      "ru": "Здравствуйте! Что бы вы хотели?"
+    },
+    "I’d like a coffee and some water, please.": {
+      "tr": "Bir kahve ve biraz su istiyorum, lütfen.",
+      "ru": "Я бы хотел кофе и немного воды, пожалуйста."
+    },
+    "Would you like a sandwich too?": {
+      "tr": "Sen de sandviç ister misin?",
+      "ru": "Вы тоже хотите сэндвич?"
+    },
+    "Yes, please. Have you got any cheese sandwiches?": {
+      "tr": "- Evet, lütfen. Peynirli sandviç var mı?",
+      "ru": "- Да, пожалуйста. У тебя есть сэндвичи с сыром?"
+    },
+    "Sorry, there aren’t any cheese sandwiches. There is some cake.": {
+      "tr": "Üzgünüm, peynirli sandviç yok. Biraz pasta var.",
+      "ru": "Простите, сэндвичей с сыром нет. Есть немного торта."
+    },
+    "No problem. I would like some cake, please.": {
+      "tr": "Sorun değil. Biraz pasta istiyorum, lütfen.",
+      "ru": "Никаких проблем. Я бы хотел немного торта, пожалуйста."
+    },
+    "Can I help you?": {
+      "tr": "Yardımcı olabilir miyim?",
+      "ru": "Я могу вам помочь?"
+    },
+    "Yes, please. Is there a bank near here?": {
+      "tr": "- Evet, lütfen. Buralarda bir banka var mı?",
+      "ru": "- Да, пожалуйста. Здесь поблизости есть банк?"
+    },
+    "Yes, there is. Go straight on and turn left at the park.": {
+      "tr": "Evet, var. Doğrudan git ve parkta sola dön.",
+      "ru": "Да, есть. Иди прямо и поворачивай влево в парке."
+    },
+    "Thank you! Is it on the left or on the right?": {
+      "tr": "- Teşekkür ederim. Solda mı yoksa sağda mı?",
+      "ru": "- Спасибо! Спасибо! Это слева или справа?"
+    },
+    "It’s on the right, next to the café. It opens at 9 o’clock on Monday.": {
+      "tr": "Sağda, kafenin yanında. Pazartesi günü saat 9'da açılıyor.",
+      "ru": "Это справа, рядом с кафе. Он открывается в понедельник в 9 часов."
+    },
+    "Great. I will go there on Monday at 9.": {
+      "tr": "- Harika, harika. Pazartesi günü 9'da oraya gideceğim.",
+      "ru": "- Отлично. - Да. Я поеду туда в понедельник в 9 часов."
+    },
+    "Hi! How was your weekend?": {
+      "tr": "- Merhaba. Hafta sonu nasıldı?",
+      "ru": "Здравствуйте! Как прошли выходные?"
+    },
+    "It was great! I went to the sea with my friends.": {
+      "tr": "Harikaydı! Arkadaşlarımla denize gittim.",
+      "ru": "Это было здорово! Я пошёл на море с друзьями."
+    },
+    "Nice! Did you swim?": {
+      "tr": "Çok güzel! Yüzüyor muydun?",
+      "ru": "Отлично! Ты плавала?"
+    },
+    "Yes, I did. The water wasn’t cold.": {
+      "tr": "- Evet, buldum. Su soğuk değildi.",
+      "ru": "Да, это так. Вода не была холодной."
+    },
+    "What did you eat there?": {
+      "tr": "Orada ne yedin?",
+      "ru": "Что вы там ели?"
+    },
+    "We ate fish and had ice cream.": {
+      "tr": "Balık yedik ve dondurma yedik.",
+      "ru": "Мы ели рыбу и мороженое."
+    },
+    "Which jacket do you like, the black one or the blue one?": {
+      "tr": "Hangi ceketten hoşlanıyorsun, siyah mı yoksa mavi mi?",
+      "ru": "Какой пиджак тебе нравится, черный или синий?"
+    },
+    "The blue one is nicer, but the black one is cheaper.": {
+      "tr": "Mavi daha güzel, ama siyah daha ucuzdur.",
+      "ru": "Синий красивее, но черный дешевле."
+    },
+    "This is our best jacket. It’s a beautiful Italian leather jacket.": {
+      "tr": "Bu en iyi ceketimiz. Güzel bir İtalyan deri ceket.",
+      "ru": "Это наша лучшая куртка. Это красивая итальянская кожаная куртка."
+    },
+    "It’s very nice. How much does it cost?": {
+      "tr": "Çok güzel. Ne kadardır?",
+      "ru": "Очень мило. Сколько это стоит?"
+    },
+    "It’s 200 euros. It’s the most expensive jacket in the shop.": {
+      "tr": "200 Euro. Dükkanın en pahalı ceketidir.",
+      "ru": "Это 200 евро. Это самая дорогая куртка в магазине."
+    },
+    "Sorry, I don’t have much money. I’ll take the black one.": {
+      "tr": "Üzgünüm, fazla param yok. Ben siyahı alayım.",
+      "ru": "Простите, у меня не так много денег. Я возьму черную."
+    },
+    "Hello. What’s the problem?": {
+      "tr": "Merhaba. Merhaba. Sorun nedir?",
+      "ru": "Здравствуйте. В чём проблема?"
+    },
+    "I have a headache and I’m feeling very tired.": {
+      "tr": "Başım ağrıyor ve çok yorgunum.",
+      "ru": "У меня болит голова и я чувствую себя очень усталым."
+    },
+    "You should rest and drink a lot of water. You mustn’t work this week.": {
+      "tr": "Dinlenmelisin ve çok su içmelisin. Bu hafta çalışmamalısın.",
+      "ru": "Тебе следует отдохнуть и пить много воды. Ты не должна работать на этой неделе."
+    },
+    "OK. So I don’t have to go to the office?": {
+      "tr": "- Tamam, tamam. Ofise gitmem mi gerekiyor?",
+      "ru": "Хорошо. Хорошо. Так что мне не нужно идти в офис?"
+    },
+    "That’s right. What are your plans for the weekend?": {
+      "tr": "Bu doğru. Hafta sonu için planların neler?",
+      "ru": "Вот так. Какие у тебя планы на выходные?"
+    },
+    "I’m going to stay at home and sleep a lot.": {
+      "tr": "Evde kalıp çok uyuyacağım.",
+      "ru": "Я останусь дома и буду много спать."
+    },
+    "Hey! Great to see you. You usually drink black tea, right? Why is there an espresso in front of you?": {
+      "tr": "Merhaba! Merhaba! Seni gördüğüme sevindim. Genelde siyah çay içersin, değil mi? Neden önünde bir espresso var?",
+      "ru": "Привет! Привет! Рада тебя видеть. Вы обычно пьете черный чай, да? Почему перед тобой эспрессо?"
+    },
+    "Yes, I usually drink tea, but today I am drinking coffee because I need energy.": {
+      "tr": "Evet, genelde çay içerim, ama bugün enerjiye ihtiyacım olduğu için kahve içiyorum.",
+      "ru": "Да, я обычно пью чай, но сегодня я пью кофе, потому что мне нужна энергия."
+    },
+    "Makes sense! By the way, what are your plans for Friday evening? Have you arranged anything?": {
+      "tr": "Mantıklı! Bu arada, cuma akşamı için planların ne? Bir şey ayarladın mı?",
+      "ru": "Это логично! Кстати, какие у тебя планы на пятницу вечером? Ты что-нибудь устроила?"
+    },
+    "Yes, we are meeting Anna at 7 p.m. The table is already booked.": {
+      "tr": "Evet, akşam 7'de Anna'yla buluşacağız. Masanın rezervasyonu tamam.",
+      "ru": "Да, мы встречаемся с Анной в 7 вечера. Столик уже забронирован."
+    },
+    "Oh, nice! Look at those dark clouds outside the window. Did you bring an umbrella?": {
+      "tr": "Oh, güzel! Pencerenin dışındaki karanlık bulutlara bak. Şemsiye getirdin mi?",
+      "ru": "Прекрасно! Посмотри на те темные облака за окном. Ты принёс зонтик?"
+    },
+    "No! Look at the sky — it is going to rain any minute.": {
+      "tr": "Hayır, hayır! Gökyüzüne bak, her an yağmur yağacak.",
+      "ru": "- Нет, нет! Посмотрите на небо  скоро будет дождь."
+    },
+    "Welcome back! Have you ever been to Italy before this trip?": {
+      "tr": "Hoş geldiniz! Bu yolculuktan önce hiç İtalya'ya gittin mi?",
+      "ru": "Добро пожаловать обратно! Вы когда-нибудь были в Италии до этой поездки?"
+    },
+    "Yes, I have been to Italy twice, and I went to Rome in 2022.": {
+      "tr": "Evet, İtalya'ya iki kez gittim ve 2022'de Roma'ya gittim.",
+      "ru": "Да, я был в Италии дважды, и я поехал в Рим в 2022 году."
+    },
+    "How was the flight yesterday? Did anything unusual happen?": {
+      "tr": "Dün uçuş nasıldı? Olağandışı bir şey oldu mu?",
+      "ru": "Как прошёл вчерашний рейс? Случилось что-то необычное?"
+    },
+    "I was reading a book when the plane suddenly hit turbulence.": {
+      "tr": "Uçak aniden türbülansa girdiğinde bir kitap okuyordum.",
+      "ru": "Я читал книгу, когда самолет вдруг попал в турбулентность."
+    },
+    "Where is your colleague Mark? Is he back in the office too?": {
+      "tr": "Meslektaşın Mark nerede? O da ofise mi döndü?",
+      "ru": "Где ваш коллега Марк? Он тоже вернулся в офис?"
+    },
+    "No, he isn’t here. He has gone to Madrid and comes back on Monday.": {
+      "tr": "Hayır, burada değil. Madrid'e gitti ve pazartesi günü geri geliyor.",
+      "ru": "Нет, его здесь нет. Он уехал в Мадрид и вернется в понедельник."
+    },
+    "Here are the keys to the apartment. Are there any strict building rules we need to know?": {
+      "tr": "Dairenin anahtarları burada. Bilmemiz gereken katı inşaat kuralları var mı?",
+      "ru": "Вот ключи от квартиры. Есть ли строгие строительные правила, которые мы должны знать?"
+    },
+    "Yes, you mustn’t smoke inside the building — it’s strictly forbidden.": {
+      "tr": "Evet, binanın içinde sigara içmek yasak.",
+      "ru": "Да, в здании нельзя курить, это строго запрещено."
+    },
+    "Got it. And what about cleaning the towels before we check out?": {
+      "tr": "- Anladım. - Tamam. Çıkmadan önce havluları temizlemeye ne dersin?",
+      "ru": "Понимаю. А как насчет уборки полотен перед выездом?"
+    },
+    "You don’t have to wash the towels; the cleaning service does it.": {
+      "tr": "Havluları yıkamak zorunda değilsiniz, temizlik hizmeti yapar.",
+      "ru": "Вам не нужно стирать полотенца, это сделает служба уборки."
+    },
+    "I have a terrible headache after the long drive. What do you advise?": {
+      "tr": "Uzun sürüşten sonra korkunç bir baş ağrım var. Ne tavsiye edersiniz?",
+      "ru": "У меня ужасная головная боль после долгой поездки. Что вы советуете?"
+    },
+    "You should take a rest and drink some water. Don’t look at your screen.": {
+      "tr": "Dinlenmelisin ve biraz su içmelisin. Ekrana bakma.",
+      "ru": "Тебе стоит отдохнуть и выпить воды. Не смотри на экран."
+    },
+    "Has the client seen the new security report yet?": {
+      "tr": "Müşteri yeni güvenlik raporunu gördü mü?",
+      "ru": "Клиент уже видел новый отчет о безопасности?"
+    },
+    "Yes, I have just sent it, and the files are being reviewed right now.": {
+      "tr": "Evet, az önce gönderdim ve dosyalar şu anda inceleniyor.",
+      "ru": "Да, я только что отправил его, и файлы сейчас просматриваются."
+    },
+    "When will we discuss the budget with the director?": {
+      "tr": "Bütçeyi müdürle ne zaman tartışacağız?",
+      "ru": "Когда мы обсудим бюджет с директором?"
+    },
+    "As soon as she finishes her meeting, we will call her.": {
+      "tr": "Toplantısı biter bitmez onu arayacağız.",
+      "ru": "Как только она закончит свою встречу, мы позвоним ей."
+    },
+    "Where do they manufacture these encrypted smartphones?": {
+      "tr": "Bu şifreli akıllı telefonları nerede üretiyorlar?",
+      "ru": "Где они производят эти зашифрованные смартфоны?"
+    },
+    "These devices are made in Korea, and the new model will be released next month.": {
+      "tr": "Bu cihazlar Kore'de üretiliyor ve yeni model gelecek ay piyasaya sürülecek.",
+      "ru": "Эти устройства изготовлены в Корее, и новая модель будет выпущена в следующем месяце."
+    },
+    "We need to buy equipment for the expedition. How much cash do we have left?": {
+      "tr": "Keşif için ekipman almalıyız. Ne kadar paramız kaldı?",
+      "ru": "Нам нужно купить оборудование для экспедиции. Сколько у нас осталось наличных?"
+    },
+    "We have a little money left, and there are a few backpacks in the store.": {
+      "tr": "Biraz paramız kaldı ve mağazada birkaç sırt çantamız var.",
+      "ru": "У нас осталось немного денег, и есть несколько рюкзаков в магазине."
+    },
+    "Which of these three jackets should we choose for the mountains?": {
+      "tr": "Dağlar için bu üç ceketten hangisini seçmeliyiz?",
+      "ru": "Какую из этих трех курт мы должны выбрать для гор?"
+    },
+    "The blue one is warmer than the grey one, but the black one is the best of all.": {
+      "tr": "Mavi gri'den daha sıcak, ama siyah en iyisidir.",
+      "ru": "Синий теплее, чем серый, но черный лучше всех."
+    },
+    "Can you carry this metal case by yourself?": {
+      "tr": "Bu metal kasayı tek başına taşıyabilir misin?",
+      "ru": "Ты можешь нести этот металлический чехол один?"
+    },
+    "No, it is too heavy for me to lift, and it isn’t small enough for my bag.": {
+      "tr": "Hayır, kaldıramayacağım kadar ağır ve çantam için yeterince küçük değil.",
+      "ru": "Нет, это слишком тяжело для меня поднять, и это не достаточно маленькое для моей сумки."
+    },
+    "Good morning. How long have you had this cough?": {
+      "tr": "- Merhaba. - Merhaba. Ne zamandır bu öksürüğün var?",
+      "ru": "- Доброе утро. - Привет. Как давно у вас этот кашель?"
+    },
+    "I have had it for four days, since last Thursday.": {
+      "tr": "Geçen Perşembe'den beri dört gündür elimde.",
+      "ru": "У меня он уже четыре дня, с прошлого четверга."
+    },
+    "What is this small bottle on the shelf for?": {
+      "tr": "Raftaki bu küçük şişe ne için?",
+      "ru": "Для чего эта маленькая бутылка на полке?"
+    },
+    "This spray is for treating a sore throat, and I came here to get a prescription.": {
+      "tr": "Bu sprey boğaz ağrısı için ve bir reçete almak için geldim.",
+      "ru": "Этот спрей для боли в горле, и я пришел сюда за рецептом."
+    },
+    "Make sure you follow the treatment plan carefully.": {
+      "tr": "Tedavi planını dikkatlice takip ettiğinizden emin olun.",
+      "ru": "Убедитесь, что вы тщательно соблюдаете план лечения."
+    },
+    "I promise to take the medicine, and I will avoid drinking cold water.": {
+      "tr": "İlacı alacağıma söz veriyorum ve soğuk su içmekten kaçınacağım.",
+      "ru": "Обещаю, что приму лекарство и не буду пить холодную воду."
+    },
+    "Tell me exactly what you saw when you arrived at the jewellery shop.": {
+      "tr": "Mücevher dükkanına geldiğinde tam olarak ne gördüğünü söyle.",
+      "ru": "Расскажите мне, что именно вы видели, когда прибыли в ювелирный магазин."
+    },
+    "When I arrived, the alarm was ringing because somebody had broken the window.": {
+      "tr": "Geldiğimde, alarm çalıyordu çünkü biri camı kırmıştı.",
+      "ru": "Когда я приехал, звонила сигнализация, потому что кто-то разбил окно."
+    },
+    "Did you see anyone inside the building?": {
+      "tr": "Binanın içinde birini gördünüz mü?",
+      "ru": "Вы видели кого-нибудь внутри здания?"
+    },
+    "No, I didn’t see anybody inside; there was nobody in the hall.": {
+      "tr": "Hayır, içeride kimseyi görmedim, koridorda kimse yoktu.",
+      "ru": "Нет, я никого не видел внутри, в коридоре никого не было."
+    },
+    "We need to check the phone logs. Ask the receptionist who made the emergency call.": {
+      "tr": "Telefon kayıtlarını kontrol etmeliyiz. Acil çağrıyı yapan resepsiyonistten sorun.",
+      "ru": "Нам нужно проверить телефонные записи. Спросите у секретарши, кто сделал экстренный звонок."
+    },
+    "Who called the police, and who did the manager speak to?": {
+      "tr": "Polisi kim aradı ve müdürle kim konuştu?",
+      "ru": "Кто вызвал полицию, и с кем разговаривал менеджер?"
+    },
+    "Yesterday the director said: “I will sign the contract tomorrow.” What did he tell you?": {
+      "tr": "Dün müdür dedi ki: \"Yarın sözleşmeyi imzalayacağım\". Sana ne söyledi?",
+      "ru": "Вчера директор сказал: \"Я подпишу контракт завтра\". Что он тебе сказал?"
+    },
+    "He told me that he would sign the contract the next day.": {
+      "tr": "Bana sözleşmeyi ertesi gün imzalayacağını söyledi.",
+      "ru": "Он сказал мне, что подпишет контракт на следующий день."
+    },
+    "And what did the security officer ask you at the gate?": {
+      "tr": "Güvenlik memuru kapıda sana ne sordu?",
+      "ru": "И о чем вас спросил охранник у ворот?"
+    },
+    "She asked me where I worked and whether I had my ID card.": {
+      "tr": "Bana nerede çalıştığımı ve kimliğim olup olmadığını sordu.",
+      "ru": "Она спросила, где я работаю и есть ли у меня удостоверение личности."
+    },
+    "If they offered you a transfer to the Geneva office right now, what would you do?": {
+      "tr": "Sana şu anda Cenevre ofisine nakil teklif etselerdi ne yapardın?",
+      "ru": "Если бы они предложили тебе перевод в Женевский офис прямо сейчас, что бы ты сделал?"
+    },
+    "If I were in that position, I would accept the offer immediately.": {
+      "tr": "Ben onun yerinde olsaydım, teklifi hemen kabul ederdim.",
+      "ru": "Если бы я был на его месте, я бы немедленно принял предложение."
+    }
+  }
+}
